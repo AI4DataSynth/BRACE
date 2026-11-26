@@ -1,7 +1,7 @@
 \section{Problem Formulation}
 \label{sec:problem}
 
-A panel tracks $N$ banks $\mathcal{V} = \{1, \dots, N\}$ over quarters $t = 1, \dots, T$ (Table~\ref{tab:data}), with ratios $\mathbf{x}_{i,t} \in \mathbb{R}^d$ ($d{=}70$), ordinal grade $y_{i,t} \in \{1, \dots, K\}$ ($K{=}4$) re-cut quarterly, and minimum-density network $\mathcal{G}_t = (\mathcal{V}, \mathcal{E}_t)$~\cite{anand2015filling}. Under DPTAP's protocol~\cite{tang2025dptap}, quarter $t$ reveals balanced support $\mathcal{S}_t \subset \mathcal{V}$ of $n_t = \min(100, m_t)$ banks/class from a random half of $\mathcal{V}$ ($|\mathcal{S}_t|{=}400$ from 2019Q4 onward; $292$--$372$ in 2019Q1--Q3), leaving $\mathcal{Q}_t = \mathcal{V} \setminus \mathcal{S}_t$ undisclosed. Predictors observe:
+A panel tracks $N$ banks $\mathcal{V} = \{1, \dots, N\}$ over quarters $t = 1, \dots, T$ (Table~\ref{tab:data}), with ratios $\mathbf{x}_{i,t} \in \mathbb{R}^d$ ($d{=}70$), ordinal grade $y_{i,t} \in \{1, \dots, K\}$ ($K{=}4$; agency-derived, ML-imputed, and quarterly re-ranked in AI4Risk~\cite{interbank_repo}), and minimum-density network $\mathcal{G}_t = (\mathcal{V}, \mathcal{E}_t)$~\cite{anand2015filling}. Under DPTAP's protocol~\cite{tang2025dptap}, quarter $t$ reveals balanced support $\mathcal{S}_t \subset \mathcal{V}$ of $n_t = \min(100, m_t)$ banks/class from a random half of $\mathcal{V}$ ($|\mathcal{S}_t|{=}400$ from 2019Q4 onward; $292$--$372$ in 2019Q1--Q3), leaving $\mathcal{Q}_t = \mathcal{V} \setminus \mathcal{S}_t$ undisclosed. Predictors observe:
 \begin{equation}
 \mathcal{I}_t = \big\{\mathbf{x}_{i,s},\, y_{i,s} : i \in \mathcal{V},\, s \le t-1\big\} \cup \big\{y_{i,t} : i \in \mathcal{S}_t\big\},
 \label{eq:info}
@@ -10,7 +10,7 @@ plus $\mathcal{G}_{t-1}$ when graph views are enabled (omitted by baseline BRACE
 
 \begin{table}[tb]
 \centering
-\caption{\textbf{Banking panels span skewed agency grades and uniform quartiles.} Interbank and external U.S.\ Call Report summary.}
+\caption{\textbf{Banking panels span skewed agency-derived grades and uniform quartiles.} Interbank and external U.S.\ Call Report summary.}
 \label{tab:data}
 \input{tables/tab_data}
 \end{table}

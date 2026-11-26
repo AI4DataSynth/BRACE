@@ -106,7 +106,7 @@ def data_table() -> str:
         r"Source & AI4Risk & U.S.\ Call Reports & U.S.\ Call Reports \\",
         r"Banks / features & 4,548 / 70 & 5,657 / 70 & 4,887 / 70 \\",
         r"Years (dev / test) & 2016--23 (19--22 / 23) & 2008--14 (-- / 11--14) & 2012--18 (-- / 15--18) \\",
-        r"Rating rule & Agency grades (re-cut) & Composite quartiles & Composite quartiles \\",
+        r"Rating rule & \makecell[t]{Agency-derived, imputed,\\quarterly re-ranked} & Composite quartiles & Composite quartiles \\",
         r"Class shares (\%) & $\approx$17 / 36 / 34 / 12 & 25 / 25 / 25 / 25 & 25 / 25 / 25 / 25 \\",
         r"Quarterly change (\%) & 15--69 & 17--30 & 21--29 \\",
         r"Support / query & $\le$400 / $\approx$4,150 & 400 / 5,257 & 400 / 4,487 \\",
@@ -253,7 +253,7 @@ def heldout_table(H: dict, vs_pub18_23: dict) -> str:
     lo18 = vs_pub18_23["min_d"]
     v18 = vs_pub18_23["verdict"]
     lines.append(
-        f"Published + hetero/spec.\\ GNNs\\textsuperscript{{\\textdagger}} & {vs_pub18_23['arms']} & "
+        f"Published + ind./hetero/spec.\\ GNNs\\textsuperscript{{\\textdagger}} & {vs_pub18_23['arms']} & "
         f"{pts(m18, True)} & {k18}/9 & {pts(lo18, True)} & {v18} \\\\"
     )
     lines += [r"\bottomrule", r"\end{tabular}"]
