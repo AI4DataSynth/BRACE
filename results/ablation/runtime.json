@@ -1,0 +1,190 @@
+{
+ "run": "results/raw/runs/fdic_y2023_20260928_023517/pulled",
+ "producers": {
+  "BRACE, CPU components": {
+   "2019": {
+    "seconds": 2085.5,
+    "device": "cpu"
+   },
+   "2020": {
+    "seconds": 1106.7,
+    "device": "cpu"
+   },
+   "2021": {
+    "seconds": 1185.5,
+    "device": "cpu"
+   },
+   "2022": {
+    "seconds": 1163.4,
+    "device": "cpu"
+   },
+   "2023": {
+    "seconds": 1111.5,
+    "device": "cpu"
+   }
+  },
+  "BRACE, TabPFN components": {
+   "2019": {
+    "seconds": 1462.4,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2020": {
+    "seconds": 1490.4,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2021": {
+    "seconds": 1445.3,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2022": {
+    "seconds": 1453.1,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2023": {
+    "seconds": 1367.2,
+    "device": "NVIDIA A800 80GB PCIe"
+   }
+  },
+  "TabPFN v2, lag": {
+   "2019": {
+    "seconds": 67.4,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2020": {
+    "seconds": 68.7,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2021": {
+    "seconds": 63.0,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2022": {
+    "seconds": 62.8,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2023": {
+    "seconds": 62.0,
+    "device": "NVIDIA A800 80GB PCIe"
+   }
+  },
+  "TabPFN v2, sl": {
+   "2019": {
+    "seconds": 42.3,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2020": {
+    "seconds": 44.7,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2021": {
+    "seconds": 42.5,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2022": {
+    "seconds": 38.7,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2023": {
+    "seconds": 38.8,
+    "device": "NVIDIA A800 80GB PCIe"
+   }
+  },
+  "TabPFN v2, hs1": {
+   "2019": {
+    "seconds": 214.4,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2020": {
+    "seconds": 204.5,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2021": {
+    "seconds": 205.2,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2022": {
+    "seconds": 202.4,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2023": {
+    "seconds": 203.1,
+    "device": "NVIDIA A800 80GB PCIe"
+   }
+  },
+  "TabPFN v2, hs2": {
+   "2019": {
+    "seconds": 426.9,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2020": {
+    "seconds": 412.4,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2021": {
+    "seconds": 409.9,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2022": {
+    "seconds": 419.3,
+    "device": "NVIDIA A800 80GB PCIe"
+   },
+   "2023": {
+    "seconds": 403.3,
+    "device": "NVIDIA A800 80GB PCIe"
+   }
+  },
+  "support-set and pooled models": {
+   "2019": {
+    "seconds": 270.8,
+    "device": "cpu"
+   },
+   "2020": {
+    "seconds": 320.2,
+    "device": "cpu"
+   },
+   "2021": {
+    "seconds": 297.2,
+    "device": "cpu"
+   },
+   "2022": {
+    "seconds": 282.4,
+    "device": "cpu"
+   },
+   "2023": {
+    "seconds": 304.9,
+    "device": "cpu"
+   }
+  },
+  "v4": {
+   "2019": {
+    "seconds": 227.1,
+    "device": "cpu"
+   },
+   "2020": {
+    "seconds": 279.5,
+    "device": "cpu"
+   },
+   "2021": {
+    "seconds": 286.0,
+    "device": "cpu"
+   },
+   "2022": {
+    "seconds": 291.7,
+    "device": "cpu"
+   },
+   "2023": {
+    "seconds": 298.8,
+    "device": "cpu"
+   }
+  }
+ },
+ "brace_stacking": {
+  "seconds": 56.3,
+  "episodes": 180
+ },
+ "cpu_threads": {
+  "OMP_NUM_THREADS": "4",
+  "OPENBLAS_NUM_THREADS": "4",
+  "MKL_NUM_THREADS": "4"
+ }
+}

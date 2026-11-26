@@ -1,0 +1,37 @@
+{
+  "status": "FROZEN",
+  "frozen_epoch": 1795074662.0085764,
+  "architecture_name": "BRACE-Ultra (BRACE-v4)",
+  "selected_pool_key": "CF_TFM10_BRACE_Ultra",
+  "selection_protocol": "Protocol S development cross-fitting (seeds 0..2 on Amazon/YelpChi/T-Finance, seed 0 200k-val on T-Social; ZERO test labels)",
+  "selected_components": [
+    "TabPFNv2-ego",
+    "TabPFNv2-rel_lowpass",
+    "TabPFNv2-spec_wavelet",
+    "TabPFNv2-joint_fusion",
+    "TabPFNv25-rel_lowpass",
+    "TabPFNv25-spec_wavelet",
+    "TabPFNv25-joint_fusion",
+    "LimiX16M-rel_lowpass",
+    "LimiX16M-spec_wavelet",
+    "LimiX16M-joint_fusion"
+  ],
+  "n_components": 10,
+  "s_dev_metrics_summary": {
+    "mean_4ds_train_val_dev_score": 0.9172936685519504,
+    "mean_4ds_train_val_comp3": 0.8850134030378282,
+    "mean_4ds_train_only_comp3": 0.8708880070370738,
+    "mean_4ds_dual_comp3": 0.877950705037451,
+    "pacb_finding": "Full-context single-pass TFM + post-hoc exact BCTS outperformed 5-bag PACB across T-Social and T-Finance while running 3.5x faster; PACB excluded.",
+    "lr_et_finding": "Pure Bayesian Cross-Foundation TFM pool outperformed LR(class_weight=None)/ET-anchored pools by +1.1 to +3.7 pp on small-sample Train-Only OOF; LR retained only as an explicit ablation arm."
+  },
+  "s_dev_screening_sha256": "161cf186db0f4f476195d52d09d6466720d92961629bc6bac8c8fed55af7af92",
+  "code_sha256": {
+    "views_v4.py": "0b3abe979853a03b0e5a953b243f3d2e78631b11994120d5a535772d18cfd5b2",
+    "models_v4.py": "280f4698f3d75ec9a2f8399c91422a8b750a692f26ed4e9747a2ff7fe43c7ea5",
+    "solver_v4.py": "6a20e503fd595f03371ba91e1e020d28a1781594de76714267e1e5c4a7f62aea",
+    "metrics_v4.py": "6dd582764503787fd672fc04d762870c1ef037767f0f41fa50e049b0d1259df0",
+    "run_formal_v4.py": "2406d6f2c7d5435dded228c8f67a59a28e85414bad400aecb846bc98f9fb0874",
+    "verify_v4.py": "8b018264c1b33d2175b64f8fd9616fb02da3b0f9e02b80daebb842dcf1126151"
+  }
+}

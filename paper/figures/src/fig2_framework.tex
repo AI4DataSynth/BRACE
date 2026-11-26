@@ -1,0 +1,150 @@
+\documentclass[border=0pt]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{amsmath,amssymb,bm}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,fit,backgrounds,calc,decorations.pathreplacing}
+
+\definecolor{ink}{HTML}{1F1F1D}
+\definecolor{muted}{HTML}{5F5E5A}
+\definecolor{panel}{HTML}{F6F5F2}
+\definecolor{edge}{HTML}{8A8984}
+\definecolor{hist}{HTML}{2A78D6}
+\definecolor{pfn}{HTML}{0F8A62}
+\definecolor{brace}{HTML}{D1342F}
+\definecolor{flow}{HTML}{0B4F8A}
+\definecolor{cA}{HTML}{C6DBEF}
+\definecolor{cB}{HTML}{6BAED6}
+\definecolor{cC}{HTML}{2171B5}
+\definecolor{cD}{HTML}{08306B}
+
+% Page width = \textwidth of Springer LNCS (347.124 pt = 12.2000 cm), included at 1:1.
+\def\FIGW{12.2000}
+\def\FIGH{6.85}
+\hyphenpenalty=10000
+\exhyphenpenalty=10000
+
+\begin{document}
+\sffamily\footnotesize
+\begin{tikzpicture}[
+  x=1cm, y=1cm, line cap=round,
+  panelbox/.style={draw=edge, fill=panel, rounded corners=4pt, line width=0.5pt},
+  ptitle/.style={anchor=north west, font=\sffamily\footnotesize\bfseries, text=ink, inner sep=0pt},
+  note/.style={font=\sffamily\scriptsize, text=muted, align=center, inner sep=1pt},
+  hbox/.style={draw=hist, fill=hist!9, rounded corners=2.5pt, line width=0.6pt, align=center,
+               inner sep=2pt, text=ink, font=\sffamily\scriptsize, minimum height=0.52cm},
+  pbox/.style={draw=pfn, fill=pfn!9, rounded corners=2.5pt, line width=0.6pt, align=center,
+               inner sep=2pt, text=ink, font=\sffamily\scriptsize, minimum height=0.52cm},
+  sbox/.style={draw=brace, fill=brace!7, rounded corners=2.5pt, line width=0.6pt, align=center,
+               inner sep=2pt, text=ink, font=\sffamily\scriptsize, minimum width=2.18cm, minimum height=0.76cm},
+  arr/.style={-{Stealth[length=3.4pt,width=2.8pt]}, line width=0.65pt, draw=flow},
+  wire/.style={line width=0.65pt, draw=flow},
+  cell/.style={draw=white, line width=0.35pt, minimum size=0.17cm, inner sep=0pt},
+]
+\useasboundingbox (0,0) rectangle (\FIGW,\FIGH);
+
+% ---------------------------------------------------------------- panels
+\draw[panelbox] (0.02,2.46) rectangle (3.56,\FIGH-0.02);
+\draw[panelbox] (3.72,2.46) rectangle (\FIGW-0.02,\FIGH-0.02);
+\draw[panelbox] (0.02,0.02) rectangle (\FIGW-0.02,2.26);
+
+\node[ptitle] at (0.14,\FIGH-0.14) {(a) Information at $t$};
+\node[ptitle] at (3.86,\FIGH-0.14) {(b) Stage 1: cross-fitted multi-view posteriors};
+\node[ptitle] at (0.36,2.12) {(c) Stage 2: certified mixing, recalibration, prior adaptation, and decoding};
+
+% ---------------------------------------------------------------- (a) inputs
+\foreach \c in {0,...,4} {
+  \foreach \r in {0,...,5} {
+    \pgfmathsetmacro{\shade}{int(mod(\r*7+\c*3,4))}
+    \ifcase\shade \def\col{cA}\or \def\col{cB}\or \def\col{cC}\or \def\col{cD}\fi
+    \node[cell, fill=\col] at (0.32+\c*0.19, 6.12-\r*0.19) {};
+  }
+}
+\foreach \r/\col in {0/cB,2/cD,4/cA} {
+  \node[cell, fill=\col] at (1.58, 6.12-\r*0.19) {};
+}
+\foreach \r in {1,3,5} {
+  \node[cell, fill=white, draw=edge, densely dashed] at (1.58, 6.12-\r*0.19) {};
+}
+\draw[decorate, decoration={brace, amplitude=2pt, mirror}, draw=muted, line width=0.4pt]
+  (0.23,5.00) -- node[below=2pt, note] {$\le t{-}1$} (1.18,5.00);
+\node[note, anchor=north] at (1.58,4.98) {$t$};
+\node[note, anchor=west, align=left] at (1.82,5.92) {support $\mathcal{S}_t$};
+\node[note, anchor=west, align=left] at (1.82,5.36) {query $\mathcal{Q}_t$};
+
+\node[note, anchor=north west, align=left, text width=3.2cm] at (0.16,4.48)
+  {All $N$ banks observed up to $t{-}1$; partial ratings $\mathcal{S}_t$ at $t$.};
+
+\begin{scope}[shift={(0.84,3.16)}]
+  \foreach \a/\b in {0/1,1/2,2/3,0/3,1/4,3/4,2/4} {
+    \draw[edge, line width=0.45pt] ({0.40*cos(90+72*\a)},{0.40*sin(90+72*\a)}) --
+                                    ({0.40*cos(90+72*\b)},{0.40*sin(90+72*\b)});
+  }
+  \foreach \a/\col in {0/cA,1/cC,2/cB,3/cD,4/cB} {
+    \fill[\col, draw=white, line width=0.35pt] ({0.40*cos(90+72*\a)},{0.40*sin(90+72*\a)}) circle (0.085);
+  }
+  \draw[brace, line width=0.95pt] (-0.52,-0.48) -- (0.52,0.48);
+  \draw[brace, line width=0.95pt] (-0.52,0.48) -- (0.52,-0.48);
+\end{scope}
+\node[note, anchor=west, align=left] at (1.50,3.16) {estimated bank\\[-1pt]graph: omitted\\[-1pt](Ultra: spectral\\[-1pt]\& relation views)};
+
+% ---------------------------------------------------------------- (b) history route
+\node[hbox, minimum width=1.80cm] (ppool) at (4.90,6.00) {$P_{\mathrm{pool}}$ (HGB)};
+\node[hbox, minimum width=1.80cm] (prec)  at (4.90,5.38) {$P_{\mathrm{rec}}$ (decay)};
+\node[hbox, minimum width=1.80cm] (plgb)  at (4.90,4.76) {$P_{\mathrm{lgb}}$ (LGBM)};
+
+\node[hbox, minimum width=1.92cm] (ahead) at (7.62,5.72) {$A(H)$: $\phi^{\mathrm{lev}}, \bm{\ell}_H$};
+\node[hbox, minimum width=1.92cm] (rhead) at (7.62,5.02) {$R(H)$: $\bm{\ell}_H, \mathbf{e}_{y_{t-1}}$};
+
+\coordinate (hjoin) at (6.20,5.38);
+\draw[wire] (ppool.east) -- ++(0.18,0) |- (hjoin);
+\draw[wire] (plgb.east) -- ++(0.18,0) |- (hjoin);
+\draw[wire] (prec.east) -- (hjoin);
+\draw[arr] (hjoin) -- ++(0.20,0) |- (ahead.west);
+\draw[arr] (hjoin) -- ++(0.20,0) |- (rhead.west);
+
+\node[hbox, minimum width=1.66cm] (out5) at (10.46,5.38) {\textbf{5 posteriors}\\[-1pt]fixes cutoff drift};
+\draw[arr] (ahead.east) -- ++(0.20,0) |- (out5.west);
+\draw[arr] (rhead.east) -- ++(0.20,0) |- (out5.west);
+
+% ---------------------------------------------------------------- (b) TFM route
+\node[pbox, minimum width=1.80cm] (csup) at (4.90,3.86) {Context $\mathcal{S}_t$};
+\node[pbox, minimum width=1.80cm] (chis) at (4.90,3.20) {History $\mathcal{D}^{\mathrm{H}}_t$};
+\node[pbox, minimum width=1.96cm] (tfm)  at (7.62,3.53) {Frozen TFMs: v2\\[-1pt](Ultra: +v2.5/LimiX)};
+\node[pbox, minimum width=1.66cm] (out4) at (10.46,3.53) {\textbf{TFM views}\\[-1pt]fixes scarce $\mathcal{S}_t$};
+
+\coordinate (pjoin) at (6.20,3.53);
+\draw[wire] (csup.east) -- ++(0.18,0) |- (pjoin);
+\draw[wire] (chis.east) -- ++(0.18,0) |- (pjoin);
+\draw[arr] (pjoin) -- (tfm.west);
+\draw[arr] (tfm.east) -- (out4.west);
+
+\node[note, anchor=south west, align=left] at (3.88,2.56)
+  {5-fold OOF on $\mathcal{S}_t$ + full-$\mathcal{S}_t$ inference for query posteriors.};
+
+% ---------------------------------------------------------------- (c) stage 2 horizontal pipeline
+\node[sbox] (mix)  at (1.52,1.25) {\textbf{1. Mix (KKT)}\\[1pt]$\bar p = \sum_m \hat w_m p_m$};
+\node[sbox] (bcts) at (4.14,1.25) {\textbf{2. Recalibrate}\\[1pt]$\tilde p \propto \bar p^{\,1/T} e^{b_k}$};
+\node[sbox] (em)   at (6.76,1.25) {\textbf{3. Adapt prior}\\[1pt]MAP-EM $\pi^{c}$};
+\node[sbox] (dec)  at (9.38,1.25) {\textbf{4. Decode F1}\\[1pt]$\log \tilde p_{ik} + \lambda_k$};
+\node[draw=brace, fill=brace, text=white, rounded corners=2.5pt, inner sep=2.5pt,
+      align=center, font=\sffamily\scriptsize\bfseries, minimum height=0.76cm] (yhat) at (11.42,1.25)
+      {Ratings\\[-1pt]of $\mathcal{Q}_t$};
+
+\draw[arr] (mix) -- (bcts);
+\draw[arr] (bcts) -- (em);
+\draw[arr] (em) -- (dec);
+\draw[arr] (dec) -- (yhat);
+
+\node[note, text width=2.48cm] at (1.52,0.46) {\textbf{gates noisy views}\\[-1pt]OOF $\mathcal{S}_t + (t{-}1)$ pool};
+\node[note, text width=2.48cm] at (4.14,0.46) {\textbf{fixes miscalibration}\\[-1pt]BCTS $(T, \mathbf{b})$ on OOF};
+\node[note, text width=2.48cm] at (6.76,0.46) {\textbf{fixes label shift}\\[-1pt]$\mathcal{S}_t \to \mathcal{Q}_t$ prior $\pi^c$};
+\node[note, text width=2.48cm] at (9.38,0.46) {\textbf{aligns Macro-F1}\\[-1pt]soft-count F1 ascent};
+
+% ---------------------------------------------------------------- cross-panel connectors
+\draw[arr] (3.56,5.38) -- (3.88,5.38);
+\draw[arr] (3.56,3.53) -- (3.88,3.53);
+\draw[wire] (out5.east) -- (11.84,5.38) -- (11.84,2.36) -- (0.18,2.36) -- (0.18,1.25);
+\draw[wire] (out4.east) -- (11.84,3.53);
+\draw[arr] (0.18,1.25) -- (mix.west);
+\end{tikzpicture}
+\end{document}

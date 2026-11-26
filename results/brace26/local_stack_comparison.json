@@ -1,0 +1,15 @@
+{
+  "status": "passed",
+  "predictions_exact": 144,
+  "prediction_mismatches": 0,
+  "server_arrays_sha256": "fe2c5112d473a7cae4f32630c628a9c6ee8ba8a55dc6f5e8993ac7b835f8e832",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "transfer_files_verified": 55,
+  "transfer_manifest_sha256": "4300a6fd2ca026caf555d719c8e0abcf600e32d57aad88fcf9ebeba7d18635e5",
+  "server_record_sha256": "463f0353cb5783545cb7b6c0e84df7ebc65166932296d1c8006da2730c4f259b"
+}

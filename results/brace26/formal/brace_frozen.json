@@ -1,0 +1,5580 @@
+{
+  "stage": "stack",
+  "mode": "frozen",
+  "years": [
+    2019,
+    2020,
+    2021,
+    2022
+  ],
+  "components": [
+    "SLP0",
+    "SLPr",
+    "M2_0",
+    "M2r",
+    "TabPFN-lag",
+    "TabPFN-sl",
+    "TabPFN-hs1",
+    "Gplain",
+    "TabPFN-hssl"
+  ],
+  "episodes": {
+    "2019Q1__0__43": {
+      "mf1": 0.6648714099009532,
+      "acc": 0.7555076628352491,
+      "pred_sha256": "be805e7ad8dc4a82559f8ec2140433d2d53abe27fdad19bee56eff4dd82767ec",
+      "weights": [
+        0.0,
+        0.0,
+        0.04055319040623716,
+        0.0,
+        0.9205900011071775,
+        0.0,
+        0.0,
+        0.0,
+        0.038856808486585376
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.011968662693285559,
+        "objective": -0.6193869820980953,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9943589231085581,
+        "bias": [
+          0.0,
+          0.004743691459602662,
+          0.01751717146227325,
+          -0.033366374415475505
+        ],
+        "nit": 12,
+        "grad": 5.791986065235844e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": false
+    },
+    "2019Q1__0__44": {
+      "mf1": 0.6603930446081326,
+      "acc": 0.7438154138915318,
+      "pred_sha256": "67761e85cfefccd7c0f0777c6119fd1418404e81ac6ebe20f5b09f0780b8b504",
+      "weights": [
+        0.07454319363259307,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.8383316906330808,
+        0.0,
+        0.0,
+        0.08712511573432624
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.385926537040177e-09,
+        "kkt_rest": -0.005909934182854126,
+        "objective": -0.5586605730036386,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9952643859401542,
+        "bias": [
+          0.0,
+          0.037047753152356956,
+          -0.08114409423464923,
+          -0.10988046548678221
+        ],
+        "nit": 11,
+        "grad": 8.571205895236593e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": false
+    },
+    "2019Q1__0__45": {
+      "mf1": 0.6674727738572018,
+      "acc": 0.7437917860553964,
+      "pred_sha256": "017c7b2084a6fe05245cfd32d4bad574c01fd5d7276d0e9641eff361b038afe1",
+      "weights": [
+        0.07534291324534292,
+        0.0,
+        0.0,
+        0.0,
+        0.8284857766483886,
+        0.04980916196821025,
+        0.0,
+        0.013740955499814515,
+        0.03262119263824374
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.9006353702575325e-11,
+        "kkt_rest": -0.005877259205015362,
+        "objective": -0.5695454016871075,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0072455002766225,
+        "bias": [
+          0.0,
+          0.02653784720921675,
+          0.011042258764184782,
+          -0.18973865728119846
+        ],
+        "nit": 11,
+        "grad": 3.729963063551625e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": false
+    },
+    "2019Q1__1__43": {
+      "mf1": 0.6666726949704449,
+      "acc": 0.7569444444444444,
+      "pred_sha256": "70720e8934529ed25e42c35ec297c7abcabdbb65d0287c726fb51ec7625745f9",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.002868064628138524,
+        0.9338047485747075,
+        0.0,
+        0.0,
+        0.03584397957071905,
+        0.02748320722643497
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 0.0,
+        "kkt_rest": -0.0022695864877901872,
+        "objective": -0.6245257561486389,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0137574539447398,
+        "bias": [
+          0.0,
+          -0.003827997593932429,
+          0.00027893352382025327,
+          -0.02518846951784398
+        ],
+        "nit": 12,
+        "grad": 5.9966380966984545e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": false
+    },
+    "2019Q1__1__44": {
+      "mf1": 0.6585578637577489,
+      "acc": 0.7454804947668887,
+      "pred_sha256": "c68dbf34d27892771cb3a3d4ca0ce4794e09e04add56a17cb2ab8e7b95591cba",
+      "weights": [
+        0.0,
+        0.07537480652962918,
+        0.0,
+        0.0,
+        0.0,
+        0.9246251934703709,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.220446049250313e-16,
+        "kkt_rest": -0.0001921836224501039,
+        "objective": -0.558903863020316,
+        "support_size": 2
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0035853836795343,
+        "bias": [
+          0.0,
+          0.08004793714086239,
+          -0.004374170701194417,
+          -0.047959599428115694
+        ],
+        "nit": 11,
+        "grad": 1.1396853025116144e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": false
+    },
+    "2019Q1__1__45": {
+      "mf1": 0.6679897006624848,
+      "acc": 0.7497612225405922,
+      "pred_sha256": "39138d643b2b7030019b588a2ce6f89f92554218b76b95dd5e7d20da9414a80f",
+      "weights": [
+        0.026267324867028652,
+        0.0,
+        0.0,
+        0.0,
+        0.7484670206353546,
+        0.181819928484198,
+        0.0,
+        0.04344572601341881,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.005232313796677768,
+        "objective": -0.5670990806995019,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0010065530358454,
+        "bias": [
+          0.0,
+          0.04501238535686452,
+          0.03468484099824495,
+          -0.19518418384436292
+        ],
+        "nit": 12,
+        "grad": 5.739432958515328e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": false
+    },
+    "2019Q1__2__43": {
+      "mf1": 0.655729480054686,
+      "acc": 0.7535919540229885,
+      "pred_sha256": "75c3295dc2de6d92f41227f8c8ddf17201091d4076b0e2ef903c244d2ae972e2",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.03460431395181912,
+        0.8312496991264389,
+        0.0,
+        0.0,
+        0.0,
+        0.1341459869217421
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.676259379721159e-13,
+        "kkt_rest": -0.002622075595678286,
+        "objective": -0.6247707344184897,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9939129557130881,
+        "bias": [
+          0.0,
+          0.033761328480757524,
+          0.015114542938370834,
+          0.0014857677288471556
+        ],
+        "nit": 11,
+        "grad": 2.0484864855258383e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": false
+    },
+    "2019Q1__2__44": {
+      "mf1": 0.6556813335027653,
+      "acc": 0.7450047573739296,
+      "pred_sha256": "4dc3469dca86826bb3e78c14131b1a0ec59c013ff7371bd8466857d4aab4ffad",
+      "weights": [
+        0.0,
+        0.07286737306137776,
+        0.0,
+        0.0,
+        0.3853509153472042,
+        0.5345655637622165,
+        0.0,
+        0.0,
+        0.0072161478292015755
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.3306690738754696e-16,
+        "kkt_rest": -0.0026609863462132566,
+        "objective": -0.5611950491765975,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.015452750763157,
+        "bias": [
+          0.0,
+          0.06648229001483551,
+          -0.028687779558869652,
+          -0.010592621854001867
+        ],
+        "nit": 10,
+        "grad": 4.132094830479402e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": false
+    },
+    "2019Q1__2__45": {
+      "mf1": 0.669273122504065,
+      "acc": 0.7526265520534862,
+      "pred_sha256": "e4bff18624a626ad894b5c5c5b7017504f15a73530d821d04d18b5a97bb490ee",
+      "weights": [
+        0.035164087365300675,
+        0.0,
+        0.0,
+        0.0,
+        0.7067389571371069,
+        0.19629046629105099,
+        0.0,
+        0.05215742437812889,
+        0.009649064828412731
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.443143382573453e-08,
+        "kkt_rest": -0.014176700839413248,
+        "objective": -0.5713075730004157,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9923345714681503,
+        "bias": [
+          0.0,
+          0.05937150083727529,
+          0.06380894587815936,
+          -0.11351721723750216
+        ],
+        "nit": 9,
+        "grad": 3.79471165089045e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": false
+    },
+    "2019Q2__0__43": {
+      "mf1": 0.7599369569941714,
+      "acc": 0.8294258373205742,
+      "pred_sha256": "6d5bbdaf74ce1917b627d06009f95f482a007f5190bbc9a5d9a2a05d64f172d0",
+      "weights": [
+        0.0,
+        0.013534003767601645,
+        0.0,
+        0.0,
+        0.13936323563572367,
+        0.1760739333180732,
+        0.6656857782526543,
+        0.005343049025947251,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.771561172376096e-16,
+        "kkt_rest": -0.0028311455156526666,
+        "objective": -0.5451557927748474,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0503272126507988,
+        "bias": [
+          0.0,
+          0.08408380684771971,
+          0.04650432616004028,
+          0.3134411992087255
+        ],
+        "nit": 11,
+        "grad": 8.139347023135465e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q2__0__44": {
+      "mf1": 0.7555346138737107,
+      "acc": 0.8334116541353384,
+      "pred_sha256": "c57eab98eaf3f43f852c37bdb9fd7c30db293e7afcb4c118c5cc083e8276a490",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3796166218348516,
+        0.6203833781651484,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.771561172376096e-16,
+        "kkt_rest": -0.00017792400936944563,
+        "objective": -0.5385285746209644,
+        "support_size": 2
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0136432535853894,
+        "bias": [
+          0.0,
+          0.1318979427695069,
+          0.21623964627695386,
+          0.5079106701655665
+        ],
+        "nit": 10,
+        "grad": 4.005191951422242e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q2__0__45": {
+      "mf1": 0.7599179787918873,
+      "acc": 0.8281844106463878,
+      "pred_sha256": "d8d1cba466aefa0f3e917ba04b74d51f1b56fb87673edcea8708a8d958ef56a0",
+      "weights": [
+        0.01302739873595386,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.34564522839823664,
+        0.6413273728658095,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.0006823118780993065,
+        "objective": -0.5117786664240813,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9507604035092664,
+        "bias": [
+          0.0,
+          0.04144029950209952,
+          -0.05853716340579379,
+          0.3003071188482968
+        ],
+        "nit": 12,
+        "grad": 1.0532521035888642e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2019Q2__1__43": {
+      "mf1": 0.7561578309938102,
+      "acc": 0.8299043062200957,
+      "pred_sha256": "800688838a6ed2911dcc22d21c2a5128e0a71f0eb1354c6cc5bde2dbed707ae7",
+      "weights": [
+        0.0,
+        0.019240737681731228,
+        0.0,
+        0.0,
+        0.1738617792414371,
+        0.15044308930157038,
+        0.5735700011391185,
+        0.0,
+        0.08288439263614293
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.3306690738754696e-16,
+        "kkt_rest": -0.005217407171128063,
+        "objective": -0.5461879230342652,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.044597696943639,
+        "bias": [
+          0.0,
+          0.0836134288485771,
+          -0.006106095929009799,
+          0.28207333934062895
+        ],
+        "nit": 12,
+        "grad": 1.530502103450705e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q2__1__44": {
+      "mf1": 0.7579174776462151,
+      "acc": 0.8341165413533834,
+      "pred_sha256": "be3061237136ef9808705a2c5af0d00b899071548534f6ca39f6a515fc42d9e3",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4269453438065789,
+        0.55359811552785,
+        0.0,
+        0.019456540665571134
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.30190533301311e-10,
+        "kkt_rest": -0.0049958069721567355,
+        "objective": -0.5390593181828534,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0047222320977967,
+        "bias": [
+          0.0,
+          0.12643335296212702,
+          0.14538873854933926,
+          0.4725095397568365
+        ],
+        "nit": 13,
+        "grad": 3.159932783384465e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q2__1__45": {
+      "mf1": 0.7559656197577438,
+      "acc": 0.8255703422053232,
+      "pred_sha256": "02409ec8d3f81e6888522a4c3cba108ba4825b6775ae0715642274ccdfce1076",
+      "weights": [
+        0.0010202623940059165,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3408522477950632,
+        0.6581274898109309,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.004057961181512804,
+        "objective": -0.5092533878858987,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.942144579153669,
+        "bias": [
+          0.0,
+          0.02249336832467303,
+          -0.15230875882068212,
+          0.2326520295749998
+        ],
+        "nit": 12,
+        "grad": 2.504300216352068e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2019Q2__2__43": {
+      "mf1": 0.761044452845413,
+      "acc": 0.8291866028708134,
+      "pred_sha256": "86c5ca978d001dc85c2a4956ca960dde20689eccf67b8e8c926a2871c48d879b",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.14515194829461975,
+        0.1771157077073295,
+        0.667645347059139,
+        0.01008699693891179,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.3042478208546981e-09,
+        "kkt_rest": -0.0030459094394700292,
+        "objective": -0.5426517104006991,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0478616979638842,
+        "bias": [
+          0.0,
+          0.06283371245562458,
+          -0.005398166391756332,
+          0.31991270784063836
+        ],
+        "nit": 12,
+        "grad": 2.9767239983157466e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2019Q2__2__44": {
+      "mf1": 0.7560426929745232,
+      "acc": 0.8343515037593985,
+      "pred_sha256": "198ff5f4b5d358c4c8ec580b410e9dfd46c1af9b44a4afd9f69a9dcca0b84209",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3195990166381976,
+        0.6804009833618024,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 9.992007221626409e-16,
+        "kkt_rest": -0.001641415085497755,
+        "objective": -0.5359976766008965,
+        "support_size": 2
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0286670406101845,
+        "bias": [
+          0.0,
+          0.16495135729244517,
+          0.25372869586802005,
+          0.6441674288771442
+        ],
+        "nit": 10,
+        "grad": 1.683132491493163e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2019Q2__2__45": {
+      "mf1": 0.756414202760425,
+      "acc": 0.8291349809885932,
+      "pred_sha256": "c456710284f742495ee29d77d256ca5ae70b1243802ee307bd3f012d34237a49",
+      "weights": [
+        0.000839476999553497,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3082201776167542,
+        0.6233051213281275,
+        0.0,
+        0.06763522405556487
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.993605777301127e-15,
+        "kkt_rest": -0.0008294726531155039,
+        "objective": -0.51016169066354,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.951592109974484,
+        "bias": [
+          0.0,
+          0.03143959892615259,
+          -0.10999500024116593,
+          0.2899621259976394
+        ],
+        "nit": 12,
+        "grad": 2.1765790848149273e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2019Q3__0__43": {
+      "mf1": 0.6667118778723287,
+      "acc": 0.721958174904943,
+      "pred_sha256": "a9f26864a4142c98087f28dd85e095fc81ca5e64641dc2105060d894e62d5c57",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.10597211673413787,
+        0.0,
+        0.7118084344818923,
+        0.0,
+        0.18221944878396984
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1102230246251565e-15,
+        "kkt_rest": -0.0027758268892636995,
+        "objective": -0.5815213627866135,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.1635396926674222,
+        "bias": [
+          0.0,
+          0.018046276507416737,
+          0.06018658827023288,
+          0.19553009430868176
+        ],
+        "nit": 11,
+        "grad": 5.064820091105204e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q3__0__44": {
+      "mf1": 0.6565594451373993,
+      "acc": 0.7126654064272212,
+      "pred_sha256": "f7a68f17f13c3f96c29d2419373d3858f31e5463e181382fd5caccac398c6b4d",
+      "weights": [
+        0.0,
+        0.010389769550126356,
+        0.0,
+        0.0,
+        0.18395385451557275,
+        0.0,
+        0.8039876765239493,
+        0.0016686994103515468,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.3322676295501878e-15,
+        "kkt_rest": -0.0001774463740589205,
+        "objective": -0.5137971833903916,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0134102155055207,
+        "bias": [
+          0.0,
+          -0.07566192362265665,
+          -0.1458931185682783,
+          0.10711933415545818
+        ],
+        "nit": 13,
+        "grad": 3.310189933726045e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q3__0__45": {
+      "mf1": 0.6524990107937219,
+      "acc": 0.7058128544423441,
+      "pred_sha256": "fb7d466bdc2e78a6a392f70ad6949c6d022db1cbbf75353844c0bc102c2e439d",
+      "weights": [
+        0.04119723223446693,
+        0.03944976228622015,
+        0.0,
+        0.0,
+        0.24428041158183741,
+        0.0,
+        0.6750725938974755,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.005731730359425313,
+        "objective": -0.5148437999264225,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0001614393308214,
+        "bias": [
+          0.0,
+          0.010163378667457326,
+          -0.054327250439180255,
+          0.054982364721567374
+        ],
+        "nit": 14,
+        "grad": 9.356647102888496e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2019Q3__1__43": {
+      "mf1": 0.6551336563273007,
+      "acc": 0.7193441064638784,
+      "pred_sha256": "3b8f7e8096f5197499e50ccb76349037d9ef5bee5f017335ed908cf87b6a6b38",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.07248012961486401,
+        0.011934688669087765,
+        0.8145725395867904,
+        0.0,
+        0.10101264212925795
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.218847493575595e-15,
+        "kkt_rest": -0.015788328256371886,
+        "objective": -0.5802050688719746,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.150263643120426,
+        "bias": [
+          0.0,
+          0.005145475494995455,
+          0.032145417508374276,
+          0.15481175880651668
+        ],
+        "nit": 10,
+        "grad": 3.756469489483336e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q3__1__44": {
+      "mf1": 0.6626290453928892,
+      "acc": 0.7159735349716446,
+      "pred_sha256": "ca4da05d78b51d0864da803e0d1f6040f3f96cf219ab6665b94256681330cc4e",
+      "weights": [
+        0.0,
+        0.029522620651916298,
+        0.0,
+        0.0,
+        0.18367128216381867,
+        0.0,
+        0.7046752074825172,
+        0.0,
+        0.0821308897017479
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.884981308350689e-15,
+        "kkt_rest": -0.0013904308941581345,
+        "objective": -0.5133872160788375,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.990037166388114,
+        "bias": [
+          0.0,
+          -0.09493536250492238,
+          -0.20635215737567822,
+          0.06021859241348816
+        ],
+        "nit": 11,
+        "grad": 3.294184198397564e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q3__1__45": {
+      "mf1": 0.6580604226374732,
+      "acc": 0.7098298676748582,
+      "pred_sha256": "a87998152d0692f3cde37e1c809c0b1905ace100a82bd0f3c4507b64d0244cb3",
+      "weights": [
+        0.06924382083438665,
+        0.0,
+        0.0,
+        0.0,
+        0.24662454763888797,
+        0.0,
+        0.6841316315267254,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.771561172376096e-16,
+        "kkt_rest": -0.0009617191187443197,
+        "objective": -0.516846626661973,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9992446069937391,
+        "bias": [
+          0.0,
+          0.0014299280013576926,
+          -0.07066103313782016,
+          0.04860871618023889
+        ],
+        "nit": 14,
+        "grad": 5.732508168986863e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q3__2__43": {
+      "mf1": 0.6684536427052656,
+      "acc": 0.719106463878327,
+      "pred_sha256": "4e22203328d77e7699cf7fd133352499ee63301d20a7e690675875e3d9c83c8f",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.044434884903734435,
+        0.0,
+        0.6869507359734536,
+        0.0,
+        0.268614379122812
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.3322676295501878e-15,
+        "kkt_rest": -0.0028550769971806833,
+        "objective": -0.5806424871651703,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.148503319654505,
+        "bias": [
+          0.0,
+          0.005819430121805724,
+          0.019116876673873632,
+          0.20763476922057844
+        ],
+        "nit": 11,
+        "grad": 3.0842070811631363e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q3__2__44": {
+      "mf1": 0.6644649011106704,
+      "acc": 0.7166824196597353,
+      "pred_sha256": "fac73b8d898a3659bff747685150215ffa0a7a9cb11002aefc576a0af783cee5",
+      "weights": [
+        0.0,
+        0.02199542342446273,
+        0.0,
+        0.0,
+        0.20107060299682544,
+        0.0,
+        0.6268304793744934,
+        0.0,
+        0.15010349420421853
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -7.13514732408882e-06,
+        "objective": -0.5181632712565742,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0075556257060558,
+        "bias": [
+          0.0,
+          -0.10748971946169912,
+          -0.19099085466351426,
+          0.11320593302558386
+        ],
+        "nit": 11,
+        "grad": 2.8550614102713576e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q3__2__45": {
+      "mf1": 0.6508143285141993,
+      "acc": 0.7062854442344045,
+      "pred_sha256": "b425de55162ae00036811283bf6740c0bb85a085d90f2a1f3ba7111b1d818fa2",
+      "weights": [
+        0.05986080570357989,
+        0.0,
+        0.0,
+        0.0,
+        0.20127647016638262,
+        0.0,
+        0.7388627241300375,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.7459367285255212e-12,
+        "kkt_rest": -0.0024823879272672933,
+        "objective": -0.5149094523477529,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0037449159965883,
+        "bias": [
+          0.0,
+          0.023420144932745357,
+          -0.028041241983674296,
+          0.1362755447412419
+        ],
+        "nit": 13,
+        "grad": 2.541592384036785e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2019Q4__0__43": {
+      "mf1": 0.6693484847591671,
+      "acc": 0.6588717454194792,
+      "pred_sha256": "ebb23187ff0b5851d6aaf422567a9c5fdb71039cf8e4ca6257dc21b48a01d3a2",
+      "weights": [
+        0.03416604349016001,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1620931540837454,
+        0.8037408024260946,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.7333690038867644e-11,
+        "kkt_rest": -0.003409086151717311,
+        "objective": -0.6564357041221208,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.051498461464297,
+        "bias": [
+          0.0,
+          0.04861540289331844,
+          0.042873674592156207,
+          -0.05295883305283448
+        ],
+        "nit": 13,
+        "grad": 5.007156516668998e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q4__0__44": {
+      "mf1": 0.657295829193304,
+      "acc": 0.6644165863066538,
+      "pred_sha256": "654a78aa27616c6cc6369cd29d73a24941bdf795ff15fa31efcbde9f8ce5e8c5",
+      "weights": [
+        0.010644054393331635,
+        0.0,
+        0.0,
+        0.0,
+        0.226165954748245,
+        0.21847279119025673,
+        0.5447171996681668,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.656502181736414e-10,
+        "kkt_rest": -0.0004408710904815205,
+        "objective": -0.6626583546569808,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9986744041802414,
+        "bias": [
+          0.0,
+          0.1519008964749843,
+          0.22741112994416934,
+          0.21124193430931612
+        ],
+        "nit": 11,
+        "grad": 3.593443084370171e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2019Q4__0__45": {
+      "mf1": 0.6579783694831612,
+      "acc": 0.6764705882352942,
+      "pred_sha256": "336f2be5fbcbbdd757734e403327e379c6f7b68c42bfd58cf02bbec007b39d3b",
+      "weights": [
+        0.0,
+        0.1253854836835263,
+        0.0,
+        0.0,
+        0.026391928673909604,
+        0.010237687197831294,
+        0.6470274267552951,
+        0.0,
+        0.19095747368943766
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1102230246251565e-15,
+        "kkt_rest": -0.00823200107847133,
+        "objective": -0.6548224192215171,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.045945986527293,
+        "bias": [
+          0.0,
+          0.07568062994970921,
+          0.12193760352126241,
+          0.024980234906852784
+        ],
+        "nit": 12,
+        "grad": 1.1836853549412885e-08,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2019Q4__1__43": {
+      "mf1": 0.6662354438559892,
+      "acc": 0.6540501446480231,
+      "pred_sha256": "8b95b363d3a6ec1e1495429b30ecc79700e874997e0143534ff596b34c0d0b15",
+      "weights": [
+        0.031122000319913124,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.22795885035324961,
+        0.7409191493268373,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.006311192930236076,
+        "objective": -0.6553394075285781,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.027012523617739,
+        "bias": [
+          0.0,
+          0.10311659826119156,
+          0.14299171272084127,
+          0.11314378303196898
+        ],
+        "nit": 12,
+        "grad": 3.722269259876717e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q4__1__44": {
+      "mf1": 0.6576156288869103,
+      "acc": 0.6612825458052073,
+      "pred_sha256": "aff4a9fb8e3992eee9f54906ff0bf6aa3bfaacb74efb7ac8b17225c1ae84d9b1",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.14938582271944276,
+        0.2521561452901898,
+        0.5984580319903675,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 5.551115123125783e-16,
+        "kkt_rest": -0.0044395448180547525,
+        "objective": -0.6601753316997476,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9893508868801352,
+        "bias": [
+          0.0,
+          0.15138397770307999,
+          0.2279347657115166,
+          0.26582052050985805
+        ],
+        "nit": 12,
+        "grad": 1.2272029031504638e-08,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2019Q4__1__45": {
+      "mf1": 0.6541005630749185,
+      "acc": 0.6735776277724205,
+      "pred_sha256": "5ddc581e9b120e14f7a12c747be85383f3d89aa07d633cf4daa8591f847617dc",
+      "weights": [
+        0.0,
+        0.11072420125461113,
+        0.0,
+        0.0,
+        0.0,
+        0.035035646397327445,
+        0.7184835409519257,
+        0.0,
+        0.1357566113961357
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.951594689828198e-13,
+        "kkt_rest": -0.0025055339473158966,
+        "objective": -0.6533221739134659,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0299315593897536,
+        "bias": [
+          0.0,
+          0.08124566207631448,
+          0.14846029349395123,
+          0.09152423143509467
+        ],
+        "nit": 12,
+        "grad": 4.721043137148383e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2019Q4__2__43": {
+      "mf1": 0.6704859033653547,
+      "acc": 0.6588717454194792,
+      "pred_sha256": "aa2d61c0fe176623b84cb4d08cfc7e1258e0e64f7c909d00a2626dfe08fb5fd6",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.03329910575884082,
+        0.0,
+        0.26277250415909226,
+        0.7039283900820669,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.0010856740047947566,
+        "objective": -0.6599807103412522,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.005196602766186,
+        "bias": [
+          0.0,
+          0.13425260566807462,
+          0.15501599489680296,
+          0.10507316159454819
+        ],
+        "nit": 12,
+        "grad": 1.4506096194036311e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2019Q4__2__44": {
+      "mf1": 0.6595019081894596,
+      "acc": 0.6646576663452266,
+      "pred_sha256": "faa23dc6b256946b470443e0fb4ab274fd876b6af838fa4996f0f34d211dc986",
+      "weights": [
+        0.001366072250630002,
+        0.0,
+        0.0,
+        0.0,
+        0.09522927991054311,
+        0.3474384049901944,
+        0.5559662428486325,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.0037576269707274568,
+        "objective": -0.6628370530495097,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9809704345709075,
+        "bias": [
+          0.0,
+          0.18076168784596175,
+          0.240916058422793,
+          0.25234486720215915
+        ],
+        "nit": 11,
+        "grad": 4.713884488945369e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2019Q4__2__45": {
+      "mf1": 0.6470070108665116,
+      "acc": 0.670443587270974,
+      "pred_sha256": "b5d17829df14761df751a7a1643e50cc49b4387a80482fae3bcf62adf9992472",
+      "weights": [
+        0.0,
+        0.09076392310462812,
+        0.0,
+        0.0,
+        0.0,
+        0.07900434563803908,
+        0.6358884426351226,
+        0.0,
+        0.1943432886222103
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.2850809305575694e-09,
+        "kkt_rest": -0.0009468974115096618,
+        "objective": -0.655857980685463,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0240441943681171,
+        "bias": [
+          0.0,
+          0.1272688432986598,
+          0.15554585892575376,
+          0.09764428504021337
+        ],
+        "nit": 12,
+        "grad": 3.916907670760655e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q1__0__43": {
+      "mf1": 0.6054329978645169,
+      "acc": 0.5730472516875603,
+      "pred_sha256": "7c49caa52fbabf17385ef33be15c451f3cd1bed131f7c6d9f9a76874d7807ff0",
+      "weights": [
+        0.10540065469059999,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.24312697117454846,
+        0.6514723741348516,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.4432899320127035e-14,
+        "kkt_rest": -0.0002018277522066736,
+        "objective": -0.7301054898063783,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.089542469977574,
+        "bias": [
+          0.0,
+          -0.1532798862416373,
+          -0.13934112614794517,
+          -0.02861794010346571
+        ],
+        "nit": 12,
+        "grad": 7.381464908203047e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 0.0,
+      "both_rows": true
+    },
+    "2020Q1__0__44": {
+      "mf1": 0.6109559785464679,
+      "acc": 0.5781099324975892,
+      "pred_sha256": "e2eb2efc34a7cfe9d0c71d708666ac2d0655e42921ab26a7c8ae13955b48391a",
+      "weights": [
+        0.020274846701874315,
+        0.0,
+        0.0,
+        0.0,
+        0.05607456092665489,
+        0.2950595916812974,
+        0.6134402173836676,
+        0.015150783306505738,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.327471962526033e-15,
+        "kkt_rest": -0.0002176668727135178,
+        "objective": -0.7234950302025587,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.1277845813592928,
+        "bias": [
+          0.0,
+          -0.1530675780320367,
+          -0.24512445748189918,
+          -0.18643981516230365
+        ],
+        "nit": 12,
+        "grad": 5.168918691331894e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2020Q1__0__45": {
+      "mf1": 0.5950360999841032,
+      "acc": 0.5629218900675024,
+      "pred_sha256": "6bd5c33e9a732be3d5a52c675e7d3f522e4818a5b3bd2caf1cce11fd2f4a6227",
+      "weights": [
+        0.04882184508620611,
+        0.018398534342972506,
+        0.004931883358922886,
+        0.0,
+        0.23605201293505448,
+        0.0,
+        0.4849353531690651,
+        0.0,
+        0.20686037110777886
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.9968028886505635e-15,
+        "kkt_rest": -0.0025484090448123498,
+        "objective": -0.7093090066143014,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9915046933064391,
+        "bias": [
+          0.0,
+          0.01020054580266802,
+          -0.039477547501811934,
+          0.06470730787350265
+        ],
+        "nit": 13,
+        "grad": 1.39834554525875e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q1__1__43": {
+      "mf1": 0.6117881513422168,
+      "acc": 0.5807618129218901,
+      "pred_sha256": "6906b1c9894ecd130394fef18265d9c8b0c93b267faa38c66a64ebc479c5500e",
+      "weights": [
+        0.0,
+        0.09169186361180941,
+        0.0,
+        0.04156811700550936,
+        0.07639681239280814,
+        0.25909285520436715,
+        0.5312503517855061,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.002134043622863846,
+        "objective": -0.7296749785052913,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.072012234550911,
+        "bias": [
+          0.0,
+          -0.11284497075579224,
+          -0.10519633886490182,
+          0.011754173718301578
+        ],
+        "nit": 13,
+        "grad": 9.535771106942679e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2020Q1__1__44": {
+      "mf1": 0.6122374158258591,
+      "acc": 0.5800385728061717,
+      "pred_sha256": "da5e7190d48ddbc9c0ff3f7d6bffb9f755c17bb4b3a91cf5c262672187c4f0f0",
+      "weights": [
+        0.0,
+        0.02645219890259354,
+        0.0,
+        0.0,
+        0.028780119205020955,
+        0.38350033214015267,
+        0.5468694010807685,
+        0.014397948671464355,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.2214452499724757e-11,
+        "kkt_rest": -0.0001174276502551308,
+        "objective": -0.7232552625376407,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.1261078203275456,
+        "bias": [
+          0.0,
+          -0.13863839852386903,
+          -0.2377946507082937,
+          -0.13505186562491
+        ],
+        "nit": 12,
+        "grad": 7.108002648382871e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 0.0,
+      "both_rows": true
+    },
+    "2020Q1__1__45": {
+      "mf1": 0.5982895510554271,
+      "acc": 0.5643683702989393,
+      "pred_sha256": "aad1094fd1221d1b420877e967047ece10ecc6014810095f2d140754bd3540a2",
+      "weights": [
+        0.012400940240565312,
+        0.06042994274137491,
+        0.012505597750404818,
+        0.0,
+        0.260340680012333,
+        0.0,
+        0.4295396938248418,
+        0.0,
+        0.22478314543048017
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.3988810110276972e-14,
+        "kkt_rest": -0.0019264321892884517,
+        "objective": -0.7093060584386054,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9864777894991601,
+        "bias": [
+          0.0,
+          0.03523940250256135,
+          -0.04015410082049995,
+          0.09516062432680729
+        ],
+        "nit": 12,
+        "grad": 3.507088083484766e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2020Q1__2__43": {
+      "mf1": 0.608771700070623,
+      "acc": 0.5797974927675988,
+      "pred_sha256": "3b50466df005930c2f92a02ace1157277c77c4a995fe3bcc52b50f2ca4e3b81f",
+      "weights": [
+        0.0,
+        0.12303536555010805,
+        0.0,
+        0.0,
+        0.09460405707862822,
+        0.23811357642791678,
+        0.544247000943347,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.356239730578636e-10,
+        "kkt_rest": -0.0009639351801796758,
+        "objective": -0.7308557827738541,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0828131674320933,
+        "bias": [
+          0.0,
+          -0.16136722923401936,
+          -0.14577808361323855,
+          -0.0364257670653823
+        ],
+        "nit": 12,
+        "grad": 4.955176646595118e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2020Q1__2__44": {
+      "mf1": 0.612075703223828,
+      "acc": 0.5793153326904532,
+      "pred_sha256": "db348e8c4b8951d28d69e1b5acd64ef4f9f0b3b149beed1ff9c9cba9dc9f00ea",
+      "weights": [
+        0.0,
+        0.06260918872626868,
+        0.0,
+        0.0,
+        0.12786753237153733,
+        0.2801314584356854,
+        0.5251588809904232,
+        0.004232939476085537,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1679546219056647e-13,
+        "kkt_rest": -8.849625078788392e-05,
+        "objective": -0.7245966870781964,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.111852512393495,
+        "bias": [
+          0.0,
+          -0.15759421444559954,
+          -0.23185251400769138,
+          -0.15681160944626793
+        ],
+        "nit": 12,
+        "grad": 3.3505094542286466e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 30.0,
+      "both_rows": true
+    },
+    "2020Q1__2__45": {
+      "mf1": 0.5987027424781066,
+      "acc": 0.5658148505303761,
+      "pred_sha256": "3c116ba0eddf0e34de5387f7f65c3a78b555576750e0643c56cde468d36e2b2b",
+      "weights": [
+        0.06345571484430265,
+        0.001975622113359124,
+        0.005259675484482329,
+        0.0,
+        0.25644529252807674,
+        0.0,
+        0.3388513946265895,
+        0.0,
+        0.3340123004031896
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.0022765663101378397,
+        "objective": -0.7095654369216767,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9967266588798211,
+        "bias": [
+          0.0,
+          -0.017056657277602947,
+          -0.04522818545257188,
+          0.04628351204225514
+        ],
+        "nit": 11,
+        "grad": 5.553298814037907e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2020Q2__0__43": {
+      "mf1": 0.6942731499116228,
+      "acc": 0.6824975891996142,
+      "pred_sha256": "ef4849430bdeea5871571977ba35a9e1516c3f09ddcba9519551ec4b98cc11a9",
+      "weights": [
+        0.0,
+        0.009067419245966208,
+        0.0,
+        0.0,
+        0.20471456687778952,
+        0.0,
+        0.0,
+        0.04691780333655869,
+        0.7393002105396856
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.5013440207999338e-09,
+        "kkt_rest": -0.0017316840960712732,
+        "objective": -0.6485163414786623,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8977139390100798,
+        "bias": [
+          0.0,
+          -0.16867920092953279,
+          -0.19263350573988652,
+          -0.09855286261688116
+        ],
+        "nit": 12,
+        "grad": 2.537598989445222e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q2__0__44": {
+      "mf1": 0.7024637289268998,
+      "acc": 0.6909353905496625,
+      "pred_sha256": "caa9caf053d3367af42bbc7b5b7e123f5b01b20fb4d1a21f7128359c8410c1fc",
+      "weights": [
+        0.0,
+        0.07444899446554067,
+        0.0,
+        0.0033276216880967673,
+        0.09488349263153018,
+        0.0,
+        0.1769368343645202,
+        0.03357913463177749,
+        0.6168239222185348
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.706084742016174e-10,
+        "kkt_rest": -0.004290852346767293,
+        "objective": -0.6613930108131064,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8543098516117789,
+        "bias": [
+          0.0,
+          -0.038833853049693244,
+          -0.06983559040117285,
+          0.08240682583489572
+        ],
+        "nit": 13,
+        "grad": 6.007506844372115e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q2__0__45": {
+      "mf1": 0.7070725746838638,
+      "acc": 0.6899710703953713,
+      "pred_sha256": "92fb21c7ba2bd7a82c523d6681a6698d5318d39864e98b3601ba0f21d097d2c7",
+      "weights": [
+        0.0,
+        0.04364822642444104,
+        0.0,
+        0.0,
+        0.06879397854565224,
+        0.2720391583702459,
+        0.4089591472676128,
+        0.0,
+        0.2065594893920482
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.4432899320127035e-15,
+        "kkt_rest": -0.00015801196500841996,
+        "objective": -0.684045605826942,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9074340439768048,
+        "bias": [
+          0.0,
+          -0.1163401643109394,
+          -0.06881148395313272,
+          -0.010384988615363721
+        ],
+        "nit": 11,
+        "grad": 3.5989161981499554e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2020Q2__1__43": {
+      "mf1": 0.6952762584498744,
+      "acc": 0.6837029893924783,
+      "pred_sha256": "c6812451b1409ae5ad83c22ceb7687b704ee4ce2f762d19c709763d92ca4a56a",
+      "weights": [
+        0.0,
+        0.010497137549202746,
+        0.0,
+        0.0,
+        0.24724425974633488,
+        0.0,
+        0.041729313933063325,
+        0.045249374645775615,
+        0.6552799141256234
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1102230246251565e-15,
+        "kkt_rest": -0.0003637014211239631,
+        "objective": -0.6492966111635591,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8866403876574891,
+        "bias": [
+          0.0,
+          -0.10281462747456008,
+          -0.1800394802647856,
+          -0.0635814451367991
+        ],
+        "nit": 14,
+        "grad": 1.3172889223841158e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q2__1__44": {
+      "mf1": 0.7031655429082684,
+      "acc": 0.6882835101253616,
+      "pred_sha256": "4e503b64ed3f3c4feba44a62d5e524c275f89ad7c347d8d7c3fa7efae9b664e2",
+      "weights": [
+        0.0,
+        0.08810640040405705,
+        0.0,
+        0.02155091417365143,
+        0.15701732194703807,
+        0.0,
+        0.20298840266075854,
+        0.013222527762404629,
+        0.5171144330520904
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.0027252242969501017,
+        "objective": -0.661903313898387,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8614922983305867,
+        "bias": [
+          0.0,
+          0.0025414738835006635,
+          -0.08203755705049051,
+          0.07602516701811675
+        ],
+        "nit": 11,
+        "grad": 8.083310312333863e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q2__1__45": {
+      "mf1": 0.7039405896983004,
+      "acc": 0.6880424300867888,
+      "pred_sha256": "c5304232654d745ada99a491317441a0da9a2fadc6efebcca293d755df96b3f0",
+      "weights": [
+        0.01997151384913738,
+        0.011317028164094346,
+        0.0,
+        1.6174795353870527e-05,
+        0.08693782687996861,
+        0.3219778125579042,
+        0.49936238632503904,
+        0.0,
+        0.060417257428502534
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.001294816833810275,
+        "objective": -0.6841352999902667,
+        "support_size": 7
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9234877735528102,
+        "bias": [
+          0.0,
+          -0.08442531372368081,
+          -0.07791627164153238,
+          -0.02423416781266033
+        ],
+        "nit": 12,
+        "grad": 1.0396123730155992e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2020Q2__2__43": {
+      "mf1": 0.6964886695658496,
+      "acc": 0.6839440694310511,
+      "pred_sha256": "606de2e32f26a8f7751408cfb435d841750405f606b98b5273f23e3bcabe5f63",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.04467971112324807,
+        0.19567179017380273,
+        0.0,
+        0.011562608635791484,
+        0.026249488496556683,
+        0.721836401570601
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.042810365310288e-14,
+        "kkt_rest": -0.0030163389217836567,
+        "objective": -0.6477480318314706,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8854472833544969,
+        "bias": [
+          0.0,
+          -0.07826923554363362,
+          -0.08505129325574817,
+          -0.002392203302396937
+        ],
+        "nit": 13,
+        "grad": 7.607897668296026e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2020Q2__2__44": {
+      "mf1": 0.7072540072818121,
+      "acc": 0.6950337512054002,
+      "pred_sha256": "9dbccc5a5af0383f031ad12ffbf7843fd04f5c6ad740613d58c56c34a42f9658",
+      "weights": [
+        0.0,
+        0.12742002275773287,
+        0.0,
+        0.0,
+        0.08317260902573123,
+        0.0,
+        0.21744604723416422,
+        0.016562915141367273,
+        0.5553984058410045
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 9.472422846101836e-13,
+        "kkt_rest": -0.0019348248445517635,
+        "objective": -0.6593913978148668,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8559577909780454,
+        "bias": [
+          0.0,
+          0.04187685985097553,
+          0.03911421174749219,
+          0.16396146638407252
+        ],
+        "nit": 13,
+        "grad": 3.5642560807907526e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q2__2__45": {
+      "mf1": 0.7051986900918676,
+      "acc": 0.6926229508196722,
+      "pred_sha256": "fc31059c29a9e317f3bea7fa0650f99650227acf37360efeb74c54acc507fdfc",
+      "weights": [
+        0.0,
+        0.056130169776327364,
+        0.0,
+        0.0,
+        0.1162133679639659,
+        0.26532404617901423,
+        0.40323761565679644,
+        0.0,
+        0.15909480042389598
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.0028535556810060925,
+        "objective": -0.6843208115409444,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9254470350818406,
+        "bias": [
+          0.0,
+          -0.09263392551736276,
+          -0.039349452107816894,
+          0.02332995626316995
+        ],
+        "nit": 11,
+        "grad": 4.260499905069866e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q3__0__43": {
+      "mf1": 0.6572357781548542,
+      "acc": 0.6841851494696239,
+      "pred_sha256": "170877062207ce2b2214f8aa39b7f0e706df2d23849b8426224c80b9cc31403c",
+      "weights": [
+        0.08053923872644266,
+        0.0,
+        0.0,
+        0.0,
+        0.22959246240069422,
+        0.0,
+        0.33890012817889914,
+        0.0,
+        0.35096817069396397
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.3322676295501878e-15,
+        "kkt_rest": -0.0014532590623873576,
+        "objective": -0.6291860968644474,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0110708909961086,
+        "bias": [
+          0.0,
+          -0.045482853868265435,
+          -0.05491248822491158,
+          0.03042033240176768
+        ],
+        "nit": 12,
+        "grad": 2.1502577438539005e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q3__0__44": {
+      "mf1": 0.652719459598567,
+      "acc": 0.6526036644165863,
+      "pred_sha256": "a11d527b1dd270ae13e1ed6f4c7722971de90e1a619bfaf590d53bd1ad53a9d8",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.07038962758025016,
+        0.2327840905200161,
+        0.0,
+        0.6968262818997338
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.0017623219507841847,
+        "objective": -0.6349751951274808,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0765962809840377,
+        "bias": [
+          0.0,
+          -0.12610617469590607,
+          -0.24353439401427326,
+          -0.05097087665573975
+        ],
+        "nit": 12,
+        "grad": 1.8899401498819173e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q3__0__45": {
+      "mf1": 0.6432458382128823,
+      "acc": 0.6374156219864995,
+      "pred_sha256": "e84bc8930824fcff1b73441462dbf2fe3326fe1541b398240114645697efa898",
+      "weights": [
+        0.018809306033604815,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.15180837593567725,
+        0.059365453549445044,
+        0.0,
+        0.7700168644812729
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.0014803369535447697,
+        "objective": -0.6269593376297203,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0396159082605816,
+        "bias": [
+          0.0,
+          -0.17409997119014298,
+          -0.2522215896838963,
+          -0.16078812338443935
+        ],
+        "nit": 11,
+        "grad": 2.8359772538783064e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2020Q3__1__43": {
+      "mf1": 0.6581201813930566,
+      "acc": 0.6858727097396335,
+      "pred_sha256": "8702b32b2ea1d3d74d86930bc2299ccf66dbfd248cbe7b29adcf563e2644d86e",
+      "weights": [
+        0.08369586004410175,
+        0.0,
+        0.0,
+        0.0018536639230050114,
+        0.2588449133159833,
+        0.0,
+        0.29077845415581105,
+        0.0,
+        0.36482710856109896
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 5.551115123125783e-16,
+        "kkt_rest": -0.0011736425097149672,
+        "objective": -0.6289192859262595,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.010578656960476,
+        "bias": [
+          0.0,
+          -0.029493432913967336,
+          -0.05866738908869669,
+          0.04214871353656963
+        ],
+        "nit": 13,
+        "grad": 2.5783033518519266e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q3__1__44": {
+      "mf1": 0.6558326728100854,
+      "acc": 0.6562198649951784,
+      "pred_sha256": "ccee63dc1084319571aa7493b82a8d3e6a56a9f3134eeea55570579790e0930d",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.11703395697229262,
+        0.31083063087876905,
+        0.0,
+        0.5721354121489384
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.002390437475857987,
+        "objective": -0.6349737055548761,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0677020124574041,
+        "bias": [
+          0.0,
+          -0.07838002396923295,
+          -0.18722536777722348,
+          -0.0003704759314904854
+        ],
+        "nit": 13,
+        "grad": 1.570040136393341e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q3__1__45": {
+      "mf1": 0.6465865960132386,
+      "acc": 0.639344262295082,
+      "pred_sha256": "b9c1b265c53a6f9b0c3eede9a05cf6bf039a4141b4bfa61be4a1ee0f37153df0",
+      "weights": [
+        0.019539752972199377,
+        0.012508545812611247,
+        0.0,
+        0.0,
+        0.0,
+        0.14053306389092884,
+        0.2899798001420597,
+        0.0,
+        0.5374388371822009
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.460876112943879e-13,
+        "kkt_rest": -0.004094624484507925,
+        "objective": -0.629873245379814,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0429216976999531,
+        "bias": [
+          0.0,
+          -0.1610074139811679,
+          -0.24901840727252747,
+          -0.14655890406874852
+        ],
+        "nit": 13,
+        "grad": 8.707512710003085e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2020Q3__2__43": {
+      "mf1": 0.6591869428421808,
+      "acc": 0.6853905496624879,
+      "pred_sha256": "9f308e65b2c763d1b87dfc58507b8b337937cfb07585027130e13a6b5be15d1e",
+      "weights": [
+        0.017635181967792058,
+        0.0,
+        0.0,
+        0.06443047597392423,
+        0.24165984714656574,
+        0.0,
+        0.3862835112318938,
+        0.0,
+        0.2899909836798242
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.0006560669359024773,
+        "objective": -0.6282065328634134,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0316299632265178,
+        "bias": [
+          0.0,
+          -0.03955336592819899,
+          -0.03971556415288258,
+          0.023533429476281814
+        ],
+        "nit": 13,
+        "grad": 3.28159226407007e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q3__2__44": {
+      "mf1": 0.6541393132795539,
+      "acc": 0.6518804243008679,
+      "pred_sha256": "2fc1ce3dd3d8be7bc61737df7ba543a428a53bd2caf8c90ee53f0d61e6884633",
+      "weights": [
+        0.0,
+        0.0208252137918477,
+        0.0,
+        0.03303761608320062,
+        0.04198669529331489,
+        0.0,
+        0.24745310042036955,
+        0.0,
+        0.6566973744112673
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.001652322164300002,
+        "objective": -0.6337776824021907,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0608129966837196,
+        "bias": [
+          0.0,
+          -0.0781280094839075,
+          -0.17417608666758969,
+          -0.03209803042442337
+        ],
+        "nit": 12,
+        "grad": 2.67527996359717e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q3__2__45": {
+      "mf1": 0.6405224011372318,
+      "acc": 0.633076181292189,
+      "pred_sha256": "23ab3bd6adf4241f1e2febd003e5500f62f96d851160e63011cbc5902b11dad0",
+      "weights": [
+        0.03716365056730076,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.18031467873347035,
+        0.23689923595149173,
+        0.0,
+        0.5456224347477372
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-15,
+        "kkt_rest": -0.0026721387433532584,
+        "objective": -0.6270352712306924,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0418226625859819,
+        "bias": [
+          0.0,
+          -0.11595690484824939,
+          -0.18533584405007367,
+          -0.13746011361615812
+        ],
+        "nit": 12,
+        "grad": 5.217075930776697e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2020Q4__0__43": {
+      "mf1": 0.6756603484116382,
+      "acc": 0.71648987463838,
+      "pred_sha256": "3151ef9e9eed169cc5936ab560a92bfd323041d938b770954848737c8f4c4fa2",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.030391361462053717,
+        0.0,
+        0.0,
+        0.9129753548041267,
+        0.040820522226056456,
+        0.015812761507763146
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.0032043569109962977,
+        "objective": -0.6533634444230002,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0633962229732796,
+        "bias": [
+          0.0,
+          -0.26484817389041077,
+          -0.2756513059119673,
+          0.0023781348717632125
+        ],
+        "nit": 13,
+        "grad": 4.071496605065834e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q4__0__44": {
+      "mf1": 0.6794112252284183,
+      "acc": 0.7237222757955641,
+      "pred_sha256": "b6ac647eb152a1966b271514b0f8e286b68c2b16c4a3147ef2eec73171f4260c",
+      "weights": [
+        0.0,
+        0.011822235657576174,
+        0.0,
+        0.0,
+        0.21066289593664436,
+        0.0,
+        0.7461845803496793,
+        0.0,
+        0.03133028805610016
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.8183679268731794e-14,
+        "kkt_rest": -0.0023967904316544164,
+        "objective": -0.6412504513896827,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0317343914204824,
+        "bias": [
+          0.0,
+          -0.23622693924327037,
+          -0.23145561719950758,
+          -0.034442546318227185
+        ],
+        "nit": 12,
+        "grad": 2.216434377613069e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q4__0__45": {
+      "mf1": 0.6773502596430327,
+      "acc": 0.7107039537126326,
+      "pred_sha256": "43945fa0e4ba38455b30c270415c3f301265ef29e6f601997d1a3632e6821f2d",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.12608520650661062,
+        0.564434572667892,
+        0.0,
+        0.30948022082549753
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.008270034748735333,
+        "objective": -0.6597123453737264,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.048931056883124,
+        "bias": [
+          0.0,
+          -0.3314190262601534,
+          -0.2719117397401306,
+          -0.06311543711369692
+        ],
+        "nit": 12,
+        "grad": 2.2034420076154625e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q4__1__43": {
+      "mf1": 0.675433677262125,
+      "acc": 0.7217936354869817,
+      "pred_sha256": "0b929acd3f7076401e4e64b0489f73edaa9e1704716f07d0578586b7ae1619bc",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.07628858769035184,
+        0.0,
+        0.0,
+        0.8091404280207719,
+        0.006808123493531686,
+        0.1077628607953447
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.638467139741806e-12,
+        "kkt_rest": -6.713711910755205e-05,
+        "objective": -0.6521386014690342,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0464744606035747,
+        "bias": [
+          0.0,
+          -0.2812154893433276,
+          -0.30984885626469627,
+          0.00126531916179678
+        ],
+        "nit": 12,
+        "grad": 8.055111461744216e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q4__1__44": {
+      "mf1": 0.6780410985674304,
+      "acc": 0.7251687560270009,
+      "pred_sha256": "51d3d5944756fa81498f4613d2f9815d9ca64cbd8a7ba77481d66ba20489f5c8",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.20484920928100855,
+        0.0,
+        0.66939666211975,
+        0.0,
+        0.12575412859924148
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.0015156407851025788,
+        "objective": -0.6424025546532147,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0272168997399205,
+        "bias": [
+          0.0,
+          -0.2483355012155614,
+          -0.2919948590331582,
+          -0.032879215358220366
+        ],
+        "nit": 12,
+        "grad": 1.2035493152606052e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q4__1__45": {
+      "mf1": 0.677253245347936,
+      "acc": 0.712632594021215,
+      "pred_sha256": "9884a2131c9d347d164d55da6b38183642ac80124bdd139a6c780dedb9c2b7bf",
+      "weights": [
+        0.01573992351855063,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.06455924216522929,
+        0.6560418320289959,
+        0.0,
+        0.2636590022872241
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.220446049250313e-15,
+        "kkt_rest": -0.004553008143670878,
+        "objective": -0.6585727767093255,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.037760449372524,
+        "bias": [
+          0.0,
+          -0.37306705330318085,
+          -0.3575508854153107,
+          -0.06848490099911653
+        ],
+        "nit": 14,
+        "grad": 3.089415485588165e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q4__2__43": {
+      "mf1": 0.6761996256485052,
+      "acc": 0.7208293153326905,
+      "pred_sha256": "b76a7a0b30075f79ab64a6a0679efccb0c24fd10aae320047f544a28abc295bc",
+      "weights": [
+        0.0,
+        0.04665916010425613,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7729658667808964,
+        0.02727305864050604,
+        0.1531019144743416
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.3306690738754696e-14,
+        "kkt_rest": -0.00021279746574998093,
+        "objective": -0.6501996245032259,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0430341659998341,
+        "bias": [
+          0.0,
+          -0.3166167745318857,
+          -0.34302856152407196,
+          -0.06615764651451778
+        ],
+        "nit": 12,
+        "grad": 1.0296844074045284e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q4__2__44": {
+      "mf1": 0.6766636274816821,
+      "acc": 0.7232401157184185,
+      "pred_sha256": "e16072e47a6c13ada48775b0906b0ff585af8925d188c41cd37bfb2a856fc160",
+      "weights": [
+        0.0,
+        0.016743692590707147,
+        0.0,
+        0.0,
+        0.19069668577743373,
+        0.0,
+        0.6196261767722493,
+        0.0,
+        0.1729334448596099
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.198823759324569e-10,
+        "kkt_rest": -7.006134030773659e-05,
+        "objective": -0.6419017899469831,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0227311175659504,
+        "bias": [
+          0.0,
+          -0.2735171922779677,
+          -0.3003511757121858,
+          -0.08546735460705265
+        ],
+        "nit": 11,
+        "grad": 1.4388565604606917e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2020Q4__2__45": {
+      "mf1": 0.6784640079872165,
+      "acc": 0.7128736740597879,
+      "pred_sha256": "ad8513a0ea4ba98b0f35db8e555a251f95088bc4f0e2580771a0d950fa596ed1",
+      "weights": [
+        0.006052268732105985,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0925397704784953,
+        0.5762156717321266,
+        0.0,
+        0.3251922890572722
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.2074786443226913e-11,
+        "kkt_rest": -0.008921360577471282,
+        "objective": -0.6580722806213499,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0397208721410978,
+        "bias": [
+          0.0,
+          -0.37446404057626137,
+          -0.3481092186735923,
+          -0.12305174887760216
+        ],
+        "nit": 12,
+        "grad": 9.320302033661898e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q1__0__43": {
+      "mf1": 0.7076846431614506,
+      "acc": 0.7989392478302797,
+      "pred_sha256": "9af1da35d1e6ce2bdc4ed495fd3c83ef73d34820d392d042ae3d2ed6138a8589",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.09953429129904146,
+        0.0,
+        0.723155621424319,
+        0.17731008727663963,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.0001887141543939208,
+        "objective": -0.6827831085961213,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9487860324357091,
+        "bias": [
+          0.0,
+          -0.04282532169806099,
+          -0.11290585152222153,
+          0.05148954763041914
+        ],
+        "nit": 9,
+        "grad": 1.5073706555657366e-09,
+        "message": "ABNORMAL: "
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q1__0__44": {
+      "mf1": 0.7039524726644402,
+      "acc": 0.7695274831243973,
+      "pred_sha256": "5d1a2c30118f6cdc602942845fc0bbaf589eb2de2ae2e522f4c58a9ba01ad8e9",
+      "weights": [
+        0.0,
+        0.14413753658342573,
+        0.0,
+        0.0,
+        0.1687385276251684,
+        0.0,
+        0.64193404617705,
+        0.045189889614355924,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.270800741361768e-09,
+        "kkt_rest": -0.0009463723467206808,
+        "objective": -0.6672498077789788,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9235813242571104,
+        "bias": [
+          0.0,
+          -0.2057609283297525,
+          -0.27338850304151563,
+          0.004386065414944553
+        ],
+        "nit": 12,
+        "grad": 1.3992857005952148e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 1000.0,
+      "both_rows": true
+    },
+    "2021Q1__0__45": {
+      "mf1": 0.7173262816256604,
+      "acc": 0.7921890067502411,
+      "pred_sha256": "32f0c10e48f599c190f7121a490238bdac17636d8301c380af8034363727d3d2",
+      "weights": [
+        0.0,
+        0.08197566215696579,
+        0.0,
+        0.0,
+        0.0,
+        0.13933368424281659,
+        0.6848065264129413,
+        0.09388412718727628,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.6645352591003757e-15,
+        "kkt_rest": -0.002620886556229718,
+        "objective": -0.6745221784275206,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9759842347476129,
+        "bias": [
+          0.0,
+          -0.149077987524449,
+          -0.18663526829316776,
+          -0.015252663061460378
+        ],
+        "nit": 12,
+        "grad": 9.852224656946033e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q1__1__43": {
+      "mf1": 0.7109608702374585,
+      "acc": 0.8025554484088717,
+      "pred_sha256": "4219bd92ba7d81eff0249fae380454487a07f62a933753dbbc1268e550c85014",
+      "weights": [
+        0.015942682762309784,
+        0.0,
+        0.0,
+        0.0,
+        0.023620281112646385,
+        0.0,
+        0.7951365360921786,
+        0.16530050003286537,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.002587169649147514,
+        "objective": -0.6775641940186041,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.928130359226846,
+        "bias": [
+          0.0,
+          0.024386255159938988,
+          -0.06424021248743567,
+          0.06352037895322642
+        ],
+        "nit": 13,
+        "grad": 2.3778720095388173e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q1__1__44": {
+      "mf1": 0.7037790017700625,
+      "acc": 0.7719382835101254,
+      "pred_sha256": "6f075fe307dd64c0f1d765a5cad738cd766a153c231ef375925abe78ba2d10e8",
+      "weights": [
+        0.0,
+        0.23628397775575927,
+        0.0,
+        0.0,
+        0.0,
+        0.08521854108160436,
+        0.6784974811626363,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.0018918424823477498,
+        "objective": -0.6624622156705585,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.915649041925758,
+        "bias": [
+          0.0,
+          -0.1199682933835969,
+          -0.2269856049480187,
+          0.011510010580267002
+        ],
+        "nit": 10,
+        "grad": 1.5530221233366406e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q1__1__45": {
+      "mf1": 0.7187478632585147,
+      "acc": 0.7941176470588235,
+      "pred_sha256": "1ae955d594b526c12ba0d12e054004a3486377a6bb71d96d7ecb13719c5694d1",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.10751170119191662,
+        0.7561675568191922,
+        0.13632074198889108,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.9984014443252818e-15,
+        "kkt_rest": -0.00016167063459882058,
+        "objective": -0.6724408287580642,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9876535331246834,
+        "bias": [
+          0.0,
+          -0.1104859055175014,
+          -0.1689753603673887,
+          -0.019900808353356534
+        ],
+        "nit": 9,
+        "grad": 3.7049431226344486e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q1__2__43": {
+      "mf1": 0.7095371589130736,
+      "acc": 0.8013500482160077,
+      "pred_sha256": "c83472ff743ecf2f6f077c184ff5f682412535d09811907ec15cd750c82c6840",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.1250620807052826,
+        0.0,
+        0.7129722417048054,
+        0.16196567758991204,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.0028905891412476237,
+        "objective": -0.6768711617108667,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9409848745874536,
+        "bias": [
+          0.0,
+          -0.020016518810294714,
+          -0.08265800964762637,
+          0.08761083778798942
+        ],
+        "nit": 12,
+        "grad": 3.788783246845071e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q1__2__44": {
+      "mf1": 0.7021970636100707,
+      "acc": 0.7680810028929604,
+      "pred_sha256": "bd237799c748f5c88fa796637033007254dda3bf6cde1c8c87a55b4fcbb60ef3",
+      "weights": [
+        0.004037318692766756,
+        0.1474088679328873,
+        0.0,
+        0.0,
+        0.0,
+        0.18024827302223287,
+        0.6395082869721539,
+        0.02879725337995919,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.199040866595169e-14,
+        "kkt_rest": -0.0015640947437455255,
+        "objective": -0.6645532130014246,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9293156382623153,
+        "bias": [
+          0.0,
+          -0.22819994256077306,
+          -0.31439640720704753,
+          0.009493026846200897
+        ],
+        "nit": 11,
+        "grad": 2.081071209455998e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 1000.0,
+      "both_rows": true
+    },
+    "2021Q1__2__45": {
+      "mf1": 0.7213295168962629,
+      "acc": 0.7967695274831244,
+      "pred_sha256": "d5d701cd585a1621a371c962e8c52c991d3779083a52eccde2bb959b666f8396",
+      "weights": [
+        0.0,
+        0.03264755124189979,
+        0.0,
+        0.0,
+        0.0,
+        0.11389843769387147,
+        0.7429599852251095,
+        0.11049402583911919,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.3322676295501878e-15,
+        "kkt_rest": -0.0006052365472795085,
+        "objective": -0.6731198803566063,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9921705622093502,
+        "bias": [
+          0.0,
+          -0.17665968448107042,
+          -0.20433076320160198,
+          -0.01644036685021536
+        ],
+        "nit": 13,
+        "grad": 1.1294404021686404e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q2__0__43": {
+      "mf1": 0.7126481356144689,
+      "acc": 0.726374156219865,
+      "pred_sha256": "77c4c34d522413e7f16bfb501d2d74f452b2e034c68fd9546076bd5b673e562e",
+      "weights": [
+        0.1275049999138569,
+        0.07051359014289617,
+        0.0,
+        0.0,
+        0.040809495763021425,
+        0.0,
+        0.7534894326003605,
+        0.007682481579865188,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.4887424626408574e-11,
+        "kkt_rest": -0.006048532738193835,
+        "objective": -0.6271417238134541,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9860332716542947,
+        "bias": [
+          0.0,
+          -0.009687610617261888,
+          0.024746233714873136,
+          -0.003899025138843975
+        ],
+        "nit": 11,
+        "grad": 9.625572797589826e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2021Q2__0__44": {
+      "mf1": 0.7215395193177034,
+      "acc": 0.7314368370298939,
+      "pred_sha256": "1776f9a39800cd53b7586ea18e5ead8a6efa28847d28a4dacf43d63a926ccd4f",
+      "weights": [
+        0.05171999177753544,
+        0.0,
+        0.0,
+        0.0,
+        0.005819525618169512,
+        0.0,
+        0.8901377321363816,
+        0.0523227504679135,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.002680443202832783,
+        "objective": -0.6250803354587945,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9740385092158044,
+        "bias": [
+          0.0,
+          -0.03847642562513673,
+          0.01063259358924977,
+          -0.046476383729285406
+        ],
+        "nit": 12,
+        "grad": 3.92752576981899e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2021Q2__0__45": {
+      "mf1": 0.7160373485400341,
+      "acc": 0.7299903567984571,
+      "pred_sha256": "e4281a18e570065772153dceef2e8fcc751fa3c1c0e7add913bd59adf849eaf8",
+      "weights": [
+        0.0,
+        0.0,
+        0.045962865824457196,
+        0.0,
+        0.1569274941361123,
+        0.0,
+        0.6967043815019358,
+        0.10040525853749477,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.002588604939622763,
+        "objective": -0.6523631030481574,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9831220201311572,
+        "bias": [
+          0.0,
+          0.016289633870405554,
+          0.04895326756673235,
+          0.047341099351733265
+        ],
+        "nit": 12,
+        "grad": 1.447585017577158e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2021Q2__1__43": {
+      "mf1": 0.7069631794193376,
+      "acc": 0.7251687560270009,
+      "pred_sha256": "93bd995ec3a157bc4a30cc30dd0abbb5e2db4b596f148756e7d26f57ac8eb690",
+      "weights": [
+        0.06785778820595469,
+        0.09881830556117106,
+        0.0,
+        0.0,
+        0.04650566399380529,
+        0.0,
+        0.7642115931815459,
+        0.022606649057523232,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.2602809341142347e-12,
+        "kkt_rest": -0.008491389147891826,
+        "objective": -0.6261730661219193,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9795290262062333,
+        "bias": [
+          0.0,
+          -0.03399037287880777,
+          -0.032323492673448154,
+          -0.01715584764304849
+        ],
+        "nit": 13,
+        "grad": 1.6102471657767573e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2021Q2__1__44": {
+      "mf1": 0.7131247789560904,
+      "acc": 0.7258919961427194,
+      "pred_sha256": "188b0b23d5ab9a4f319011b1a362b0904b20da84cb2c7f67863ab9a13b190359",
+      "weights": [
+        0.030814393239793902,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.9538171070667428,
+        0.015368499693463234,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.00022565530237184106,
+        "objective": -0.616719422209964,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9622271261004249,
+        "bias": [
+          0.0,
+          -0.0933122984485892,
+          -0.07894940424876941,
+          -0.05108595273372771
+        ],
+        "nit": 11,
+        "grad": 1.2865285538707408e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2021Q2__1__45": {
+      "mf1": 0.7169978228718461,
+      "acc": 0.7304725168756027,
+      "pred_sha256": "dcf6462b9e10067058eda1d18460bace6099aca10ab3486271321b590dcf9588",
+      "weights": [
+        0.039392389286645124,
+        0.0,
+        0.037953071463274375,
+        0.0,
+        0.1371772697997598,
+        0.0,
+        0.6923912820103063,
+        0.0930859874400144,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.510436303282404e-12,
+        "kkt_rest": -0.006337853710631558,
+        "objective": -0.64940254874342,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9702822979735127,
+        "bias": [
+          0.0,
+          0.009356289659370923,
+          0.03523470489292372,
+          0.08119064711269894
+        ],
+        "nit": 11,
+        "grad": 2.3272129570288112e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q2__2__43": {
+      "mf1": 0.7040342130068895,
+      "acc": 0.7225168756027001,
+      "pred_sha256": "d03e9a2d5b52f9f3b003dd7644f889cfa1c6467017993d2d7f4fbb268b8b37c8",
+      "weights": [
+        0.04718351913576941,
+        0.12297610226238696,
+        0.0,
+        0.0,
+        0.10398651525683235,
+        0.0,
+        0.6958567557449502,
+        0.029997107600061176,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.771561172376096e-16,
+        "kkt_rest": -0.006200010338202722,
+        "objective": -0.6258050192114795,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9832636089191491,
+        "bias": [
+          0.0,
+          -0.05461112628117211,
+          -0.02169309286932802,
+          -0.010928326201003364
+        ],
+        "nit": 10,
+        "grad": 5.436488640381677e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2021Q2__2__44": {
+      "mf1": 0.7136407198192621,
+      "acc": 0.7268563162970106,
+      "pred_sha256": "f05961755e6c48f401549d89bc4d62139d04bf1a7612b0fbf427fd49c8ba4b81",
+      "weights": [
+        0.08285564767350868,
+        0.0,
+        0.02880006561878392,
+        0.0,
+        0.0,
+        0.0,
+        0.8883442867077075,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 9.992007221626409e-16,
+        "kkt_rest": -0.0002522396150919093,
+        "objective": -0.6187913694389646,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9486973596959442,
+        "bias": [
+          0.0,
+          -0.08465212785491032,
+          -0.028035005105788904,
+          0.0026327159380492
+        ],
+        "nit": 11,
+        "grad": 1.2595052723193213e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2021Q2__2__45": {
+      "mf1": 0.7139429496808505,
+      "acc": 0.7285438765670202,
+      "pred_sha256": "adffab27f810c57eb9213c455b689fa56ceacf1c168da3b50c0ef511d641589a",
+      "weights": [
+        0.0,
+        0.028972139330227763,
+        0.05502803449770371,
+        0.0,
+        0.18224902286227213,
+        0.0,
+        0.671803697671441,
+        0.061947105638355496,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.0472512574087887e-13,
+        "kkt_rest": -0.0027856360448501594,
+        "objective": -0.6477963900677586,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9776470341424228,
+        "bias": [
+          0.0,
+          0.015599865857869061,
+          0.04923486069323169,
+          0.09985267627019788
+        ],
+        "nit": 12,
+        "grad": 3.169865308146253e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2021Q3__0__43": {
+      "mf1": 0.6869667290331681,
+      "acc": 0.7818225650916104,
+      "pred_sha256": "3badd8cf8c1d9f738455a97e7473fa3e52945adc057a1b2339bc4a8c95e9194c",
+      "weights": [
+        0.0,
+        0.24409351926033354,
+        0.013834678423223525,
+        0.04609093082153631,
+        0.06622560305118626,
+        0.0,
+        0.5321571752768025,
+        0.020257258475463884,
+        0.07734083469145396
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.3322676295501878e-15,
+        "kkt_rest": -0.004566509367253113,
+        "objective": -0.6752715200674346,
+        "support_size": 7
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0037737687211814,
+        "bias": [
+          0.0,
+          -0.17435651048040515,
+          -0.14357543024376004,
+          -0.04126149110580324
+        ],
+        "nit": 12,
+        "grad": 1.0602581939581773e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q3__0__44": {
+      "mf1": 0.6678807312243241,
+      "acc": 0.7601253616200578,
+      "pred_sha256": "95528b8835878215393e057f0ae4211d33d09bc1619e95febf915376842f7ff9",
+      "weights": [
+        0.0,
+        0.0,
+        0.0510151005889137,
+        0.07884336302008993,
+        0.015069096392491373,
+        0.0,
+        0.6265695608710334,
+        0.2285028791274716,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.6539169467886268e-09,
+        "kkt_rest": -0.0009345300012226776,
+        "objective": -0.6465689381401291,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9484397665439764,
+        "bias": [
+          0.0,
+          -0.19103180975160197,
+          -0.09092226865237239,
+          0.07803399920246715
+        ],
+        "nit": 13,
+        "grad": 3.5132553898360535e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q3__0__45": {
+      "mf1": 0.6929120347088593,
+      "acc": 0.7856798457087754,
+      "pred_sha256": "de968ca6a063180bf101ce38d1f759d48282c3d21896b9ee3c5a08cdc6a1f2ee",
+      "weights": [
+        0.0,
+        0.2477192524469372,
+        0.0,
+        0.0,
+        0.19448526401253913,
+        0.0,
+        0.4403811454910089,
+        0.11741433804951479,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.3306690738754696e-15,
+        "kkt_rest": -0.0014386596252697892,
+        "objective": -0.6653273585052628,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9450493171429867,
+        "bias": [
+          0.0,
+          -0.0875968184962907,
+          -0.09813842769125339,
+          0.023627731593853663
+        ],
+        "nit": 12,
+        "grad": 4.2326428747010437e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q3__1__43": {
+      "mf1": 0.6847037252697167,
+      "acc": 0.7789296046287367,
+      "pred_sha256": "50f51485a6097203b6acf5cbf83d69b4183a864f36ad7b1150329f3f0bd7d887",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.2395845061384542,
+        0.07787198558733759,
+        0.0,
+        0.6038979943742432,
+        0.04769070699804215,
+        0.030954806901923086
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 5.551115123125783e-16,
+        "kkt_rest": -1.7599771263254738e-05,
+        "objective": -0.676397704775877,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0054398054039477,
+        "bias": [
+          0.0,
+          -0.17537388326845085,
+          -0.13045894598773253,
+          -0.029009141742431944
+        ],
+        "nit": 9,
+        "grad": 1.159334225758207e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q3__1__44": {
+      "mf1": 0.6692832825766262,
+      "acc": 0.759884281581485,
+      "pred_sha256": "26b955f59548e6dcbefca63e52790104862f7dfdb5d5f224e317175e3865af66",
+      "weights": [
+        0.0,
+        0.0,
+        0.014038213552240155,
+        0.13940919810946376,
+        0.013451319049534238,
+        0.0,
+        0.621156714606019,
+        0.21194455468274292,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.220446049250313e-16,
+        "kkt_rest": -0.0031559558629343787,
+        "objective": -0.6460749449905872,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9496420166657874,
+        "bias": [
+          0.0,
+          -0.1885266982974683,
+          -0.07770465855820717,
+          0.08160367550179635
+        ],
+        "nit": 14,
+        "grad": 6.281064450446725e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q3__1__45": {
+      "mf1": 0.6937630238299007,
+      "acc": 0.7868852459016393,
+      "pred_sha256": "bd8b50c0692ab8d4007a68e186a7d0b777aac96cfde1cda63d5b03af972c7d86",
+      "weights": [
+        0.0,
+        0.23422663140464667,
+        0.0,
+        0.027639225387185957,
+        0.18291369485806688,
+        0.0,
+        0.4547392491073499,
+        0.10048119924275052,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1863843241144423e-12,
+        "kkt_rest": -0.005335724276543274,
+        "objective": -0.6646251099613996,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9478418859224377,
+        "bias": [
+          0.0,
+          -0.06754915094567775,
+          -0.08532223431742753,
+          0.029536445287570774
+        ],
+        "nit": 12,
+        "grad": 3.516237005815165e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q3__2__43": {
+      "mf1": 0.6899749101277218,
+      "acc": 0.7813404050144648,
+      "pred_sha256": "3fdedb8403a911b079fd3af8e32c70e0a80e2bc910b2fb4498861e147edb0451",
+      "weights": [
+        0.0,
+        0.0,
+        0.03615471123062939,
+        0.13010642090269034,
+        0.0991521882721708,
+        0.0,
+        0.5959747768788696,
+        0.09775659990484396,
+        0.040855302810796065
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.001331332388025519,
+        "objective": -0.6781045481010591,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0072074901094075,
+        "bias": [
+          0.0,
+          -0.14820817094179933,
+          -0.12775467386512784,
+          -0.030185648051144303
+        ],
+        "nit": 10,
+        "grad": 5.136654448144318e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q3__2__44": {
+      "mf1": 0.6654518909067245,
+      "acc": 0.757473481195757,
+      "pred_sha256": "b150e9054ea39037baa7e83d705590b4d061856dbd8712b53729754c605e071a",
+      "weights": [
+        0.0,
+        0.0,
+        0.025319836765714646,
+        0.09249488865580661,
+        0.026975667900722245,
+        0.0,
+        0.6100795467268099,
+        0.24513005995094667,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.3306690738754696e-16,
+        "kkt_rest": -0.001054383336909881,
+        "objective": -0.6453339837536579,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9547394621246448,
+        "bias": [
+          0.0,
+          -0.16874124046644776,
+          -0.08528616784104086,
+          0.05507458122949288
+        ],
+        "nit": 11,
+        "grad": 9.922786648342702e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q3__2__45": {
+      "mf1": 0.6964432950357806,
+      "acc": 0.7883317261330762,
+      "pred_sha256": "2641102f2d1e77a8be8e305272fcd93d032505f71f4b8b2fcdc309df810b3d2f",
+      "weights": [
+        0.0,
+        0.22639913377096066,
+        0.0,
+        0.025782720065670412,
+        0.23594806523338727,
+        0.0,
+        0.38142063875049254,
+        0.1304494421794891,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.008243842437700044,
+        "objective": -0.665417841007694,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9415559215990764,
+        "bias": [
+          0.0,
+          -0.044227014049014,
+          -0.061721806996814836,
+          0.03426496486338445
+        ],
+        "nit": 10,
+        "grad": 4.104173953536975e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__0__43": {
+      "mf1": 0.7223954788694941,
+      "acc": 0.8199132111861138,
+      "pred_sha256": "7a2da8576fa8593c38c341a7831fc9a2c9a45dd62bf28534e3b3700cf307d92f",
+      "weights": [
+        0.0,
+        0.24845448599812614,
+        0.0,
+        0.0,
+        0.15630632325747945,
+        0.0,
+        0.4264120989143835,
+        0.07414511392121392,
+        0.0946819779087971
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.757618660671369e-10,
+        "kkt_rest": -0.00448493639494385,
+        "objective": -0.6623039649213138,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9440965316007205,
+        "bias": [
+          0.0,
+          -0.053104791979210565,
+          0.04475953568497333,
+          0.10963375780206806
+        ],
+        "nit": 11,
+        "grad": 1.7172744584854904e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__0__44": {
+      "mf1": 0.7183651579838849,
+      "acc": 0.8182256509161041,
+      "pred_sha256": "0b7eae0e08e6034a09641627d3d686d97fd3a39274b44b68178864ca97934431",
+      "weights": [
+        0.0,
+        0.36125135096251637,
+        0.0,
+        0.0,
+        0.05458893664526649,
+        0.0,
+        0.4356847779990233,
+        0.045888536560441916,
+        0.10258639783275199
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.005046561540293482,
+        "objective": -0.6446410519940284,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8828527818275594,
+        "bias": [
+          0.0,
+          -0.14510303403057945,
+          -0.05951108180628661,
+          0.12372205104348909
+        ],
+        "nit": 12,
+        "grad": 5.671622318927788e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__0__45": {
+      "mf1": 0.7128476121252872,
+      "acc": 0.8114754098360656,
+      "pred_sha256": "76c7267622949bf8720f6ad48833e6c3ef11dc386f496bbdada01ebb603685ce",
+      "weights": [
+        0.0,
+        0.22422060031753602,
+        0.0,
+        0.1183629821731882,
+        0.0,
+        0.0,
+        0.39520103190187705,
+        0.14341154464850597,
+        0.11880384095889275
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1102230246251565e-15,
+        "kkt_rest": -0.005748709765621363,
+        "objective": -0.6650479496257476,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9484023956252022,
+        "bias": [
+          0.0,
+          -0.025292573449103992,
+          -0.011549497840317328,
+          0.08546852535548886
+        ],
+        "nit": 12,
+        "grad": 3.131355008753992e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__1__43": {
+      "mf1": 0.7235379633004648,
+      "acc": 0.8216007714561234,
+      "pred_sha256": "e6ca3addc0a4bd39ca4bf0eb886c1b54dc162732df25a8b4e18b6692546d212b",
+      "weights": [
+        0.0,
+        0.2706277318172296,
+        0.0,
+        0.0,
+        0.12687791110366994,
+        0.0,
+        0.46008800532823607,
+        0.05145946379819416,
+        0.0909468879526703
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.5543122344752192e-15,
+        "kkt_rest": -0.006314712696247393,
+        "objective": -0.6599461580116465,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9515637155474669,
+        "bias": [
+          0.0,
+          -0.027874417381007488,
+          0.02172675678371795,
+          0.08263837732377348
+        ],
+        "nit": 11,
+        "grad": 4.864934638435207e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__1__44": {
+      "mf1": 0.7173826554263938,
+      "acc": 0.8167791706846673,
+      "pred_sha256": "dddd2c7ca9dcc5eb860e737acc7a13a18fb3541b40b3317dca16281e0ffb48c3",
+      "weights": [
+        0.003309825440122887,
+        0.3220305010014355,
+        0.0,
+        0.0,
+        0.03945958169828873,
+        0.0,
+        0.4957032666673674,
+        0.047351232977196504,
+        0.0921455922155891
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.771561172376096e-16,
+        "kkt_rest": -0.007382128658626863,
+        "objective": -0.6434377011648589,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8949667671963881,
+        "bias": [
+          0.0,
+          -0.09433577701454578,
+          -0.06581597174032447,
+          0.10736828538421056
+        ],
+        "nit": 11,
+        "grad": 3.007198094896077e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__1__45": {
+      "mf1": 0.7124832211286587,
+      "acc": 0.8117164898746384,
+      "pred_sha256": "cba796f1c0819b10db09af8f9f4502f325f3619e004b186f75ce3a5550a63fa9",
+      "weights": [
+        0.0,
+        0.18055552398076088,
+        0.0,
+        0.1557699323909114,
+        0.0,
+        0.0,
+        0.39160682648926554,
+        0.12999648131546723,
+        0.1420712358235951
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.3100189256174417e-12,
+        "kkt_rest": -0.008106221669202829,
+        "objective": -0.6632651625920165,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9397570832854634,
+        "bias": [
+          0.0,
+          0.001968959287845686,
+          -0.02605441971329128,
+          0.10276712396671545
+        ],
+        "nit": 12,
+        "grad": 1.0717260759407488e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__2__43": {
+      "mf1": 0.7279841759237975,
+      "acc": 0.8237704918032787,
+      "pred_sha256": "1c3fb3ecc3655bfe5205d1036f8244cd021c52735850d983ec2868e0cdc5b0e4",
+      "weights": [
+        0.0,
+        0.3017966716655105,
+        0.010139119611813225,
+        0.0,
+        0.13450396570868486,
+        0.0,
+        0.4154574882429469,
+        0.04335936311761351,
+        0.09474339165343093
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.28967972254668e-12,
+        "kkt_rest": -0.001936492874585194,
+        "objective": -0.6592493959370709,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9369976748892702,
+        "bias": [
+          0.0,
+          -0.04186081993897619,
+          0.017438831703911053,
+          0.10521167972033202
+        ],
+        "nit": 11,
+        "grad": 1.9465584051863057e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__2__44": {
+      "mf1": 0.7190061090747206,
+      "acc": 0.8177434908389586,
+      "pred_sha256": "c2882e06fdc2aea080d064ea7d249b6261c64b025211658f0f6762ed53971d81",
+      "weights": [
+        0.0,
+        0.3193131580635041,
+        0.0,
+        0.0,
+        0.06543777024766693,
+        0.0,
+        0.5247233033971302,
+        0.05134610757379272,
+        0.03917966071790606
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 5.551115123125783e-16,
+        "kkt_rest": -0.006244677494290252,
+        "objective": -0.6444762233678293,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.88397048165773,
+        "bias": [
+          0.0,
+          -0.13358417903190062,
+          -0.10648742425256598,
+          0.10376040586156841
+        ],
+        "nit": 12,
+        "grad": 1.0154136212414677e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2021Q4__2__45": {
+      "mf1": 0.7148933343800986,
+      "acc": 0.8138862102217936,
+      "pred_sha256": "efdeb1b1f4c7c866b0c2ef4126b2f4140250b6f72d62dfd655749b2b75ea1865",
+      "weights": [
+        0.0,
+        0.11397069962568289,
+        0.0,
+        0.1930562087908437,
+        0.0,
+        0.0,
+        0.4141673821948931,
+        0.15180625986792376,
+        0.1269994495206566
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.010529820565759351,
+        "objective": -0.66704357287517,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.947491265813158,
+        "bias": [
+          0.0,
+          -0.041246763107832624,
+          -0.03892812664714226,
+          0.09460832596682987
+        ],
+        "nit": 11,
+        "grad": 3.467889697194443e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q1__0__43": {
+      "mf1": 0.7768580002967148,
+      "acc": 0.8449855351976856,
+      "pred_sha256": "a770f3f7382573de922d758461802b34cf1b891cb706a8afe616d1785b27484e",
+      "weights": [
+        0.0,
+        0.22953142654935013,
+        0.0,
+        0.0,
+        0.0,
+        0.005469781894129923,
+        0.34745500689739445,
+        0.0,
+        0.41754378465912545
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 9.992007221626409e-16,
+        "kkt_rest": -0.004071887011127928,
+        "objective": -0.5483061302436921,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8988348136018998,
+        "bias": [
+          0.0,
+          -0.24713752644073214,
+          -0.07273652876807936,
+          0.1292226307787287
+        ],
+        "nit": 13,
+        "grad": 2.584669210029129e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q1__0__44": {
+      "mf1": 0.7790724479453067,
+      "acc": 0.8476374156219865,
+      "pred_sha256": "904362ba47d53f5682304af8c31ec8a334e8bdab2559c341a9a5638f0d3ee503",
+      "weights": [
+        0.0,
+        0.09012551675897791,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3625671750544347,
+        0.07280661400361464,
+        0.4745006941829728
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.160014886016143e-10,
+        "kkt_rest": -0.004463660614813847,
+        "objective": -0.5853461886090959,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9263258306267532,
+        "bias": [
+          0.0,
+          -0.29080521514022345,
+          -0.15569333295633458,
+          0.08135069664550582
+        ],
+        "nit": 10,
+        "grad": 1.9736226191425928e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q1__0__45": {
+      "mf1": 0.7785498738858323,
+      "acc": 0.8478784956605593,
+      "pred_sha256": "69f925cf39a206c5312478560ead6793346af0ab6ce6e7a607e3c9fa32b5c8e1",
+      "weights": [
+        0.0,
+        0.08739928500153242,
+        0.0,
+        0.0,
+        0.0,
+        0.02340258164469296,
+        0.4571319978952727,
+        0.03058534939601237,
+        0.40148078606248966
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.2493118478905672e-13,
+        "kkt_rest": -8.413234090609567e-05,
+        "objective": -0.6009690343034565,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9858739208870043,
+        "bias": [
+          0.0,
+          -0.3122041758942823,
+          -0.12631299201357507,
+          0.075870439581451
+        ],
+        "nit": 11,
+        "grad": 4.0251062979599524e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q1__1__43": {
+      "mf1": 0.7725865781169214,
+      "acc": 0.843297974927676,
+      "pred_sha256": "e7f8bed35a5cbceaa6298efd86c43172120a22c48ea9158d2dae83e669d9e7d4",
+      "weights": [
+        0.0,
+        0.24977317713226815,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3747215404930169,
+        0.0,
+        0.375505282374715
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.771561172376096e-16,
+        "kkt_rest": -0.0010076611056685225,
+        "objective": -0.5454287279081536,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.8970587684732225,
+        "bias": [
+          0.0,
+          -0.22332556322379762,
+          -0.09430645142863489,
+          0.08297856373990647
+        ],
+        "nit": 11,
+        "grad": 3.140999852901388e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q1__1__44": {
+      "mf1": 0.7747393115499936,
+      "acc": 0.84450337512054,
+      "pred_sha256": "f5b252add1d0e72aeb82912f46c6341cfbc9b9556e2bb50c5f5f8dc0edee250e",
+      "weights": [
+        0.0,
+        0.1257337866165677,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3670461391215492,
+        0.051969997549351526,
+        0.45525007671253165
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.968447627120895e-11,
+        "kkt_rest": -0.0028492973255441756,
+        "objective": -0.5859361846876634,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9347192134455389,
+        "bias": [
+          0.0,
+          -0.28952423150306894,
+          -0.16077188719650634,
+          0.043354238287250324
+        ],
+        "nit": 10,
+        "grad": 7.1555343575669e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q1__1__45": {
+      "mf1": 0.7732696971939232,
+      "acc": 0.8454676952748312,
+      "pred_sha256": "4023596c6a9a28590764c1187f503867caa7c51e2076ef0755ff5a63448fcf63",
+      "weights": [
+        0.0,
+        0.031806061477324975,
+        0.0,
+        0.0,
+        0.03809782048623425,
+        0.0,
+        0.547983925424013,
+        0.03668297918806162,
+        0.3454292134243661
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.5543122344752192e-15,
+        "kkt_rest": -0.0012410135305593872,
+        "objective": -0.597770792483931,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0029695219871668,
+        "bias": [
+          0.0,
+          -0.3107524843225557,
+          -0.1369687030085686,
+          0.046417244431277455
+        ],
+        "nit": 12,
+        "grad": 2.6982335274047086e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q1__2__43": {
+      "mf1": 0.7706060947797064,
+      "acc": 0.8423336547733847,
+      "pred_sha256": "ead847f2062b219c3c48329dc25c6056eb47629bea8874a36c70f7cca0b14a79",
+      "weights": [
+        0.0,
+        0.22863754568457453,
+        0.0,
+        0.0,
+        0.0,
+        0.018888730593500658,
+        0.3824585479141473,
+        0.0,
+        0.3700151758077776
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.003456658349587083,
+        "objective": -0.5463172749100719,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9048790228600064,
+        "bias": [
+          0.0,
+          -0.23919298932831104,
+          -0.0807365323425672,
+          0.12183871328496255
+        ],
+        "nit": 11,
+        "grad": 3.4103601261826415e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q1__2__44": {
+      "mf1": 0.7731778479327169,
+      "acc": 0.8440212150433944,
+      "pred_sha256": "643ef12f37981388291fdda03c81c51d6f345fe66b9c58936318ddb85f3b0905",
+      "weights": [
+        0.0,
+        0.1075421408606151,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3702189475325158,
+        0.060510975545988825,
+        0.46172793606088036
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.077094548752939e-11,
+        "kkt_rest": -0.002918503119466065,
+        "objective": -0.5836219978730628,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9277360270287041,
+        "bias": [
+          0.0,
+          -0.3021382134860912,
+          -0.17959068490119243,
+          0.07509389954006523
+        ],
+        "nit": 11,
+        "grad": 2.516154168699658e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q1__2__45": {
+      "mf1": 0.777510796854112,
+      "acc": 0.8481195756991321,
+      "pred_sha256": "10781f26fdaa9982daf8be723fe5ced99fe89a6938d0466db49c5f66152d83fc",
+      "weights": [
+        0.0,
+        0.03517466307208537,
+        0.0,
+        0.0,
+        0.024736443004416013,
+        0.01678146768361505,
+        0.5029134357556135,
+        0.05251115347347577,
+        0.3678828370107942
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1102230246251565e-15,
+        "kkt_rest": -0.0049038371369307665,
+        "objective": -0.5988204187548025,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9892310223490102,
+        "bias": [
+          0.0,
+          -0.3060560158081493,
+          -0.1543932388292115,
+          0.0726685983930922
+        ],
+        "nit": 13,
+        "grad": 1.6734410259613209e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q2__0__43": {
+      "mf1": 0.773148608820885,
+      "acc": 0.8536644165863067,
+      "pred_sha256": "b08fd6cf7eded30ac70996e557ded2dcb636bcbf0dde2f8081a1a2b81041f477",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6850714509627368,
+        0.00020865071260763287,
+        0.3147198983246556
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.0024666319898685174,
+        "objective": -0.4799528291914088,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.03744886805556,
+        "bias": [
+          0.0,
+          0.08789304307919875,
+          0.17490989681289215,
+          0.2554814489160604
+        ],
+        "nit": 11,
+        "grad": 1.8094473283699536e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q2__0__44": {
+      "mf1": 0.7715695324795737,
+      "acc": 0.8558341369334619,
+      "pred_sha256": "82fbffeec342cb267d3b24cb8ad3993f03758496820d10b4f66a2e11d408f9ed",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.015083036008420805,
+        0.9504406224248255,
+        0.03447634156675373,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.8331560148208155e-12,
+        "kkt_rest": -0.002569119163232214,
+        "objective": -0.4616937673736721,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0166178675743656,
+        "bias": [
+          0.0,
+          0.03491464203550865,
+          0.02905479900411608,
+          0.18180520074080797
+        ],
+        "nit": 11,
+        "grad": 2.393770527746647e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q2__0__45": {
+      "mf1": 0.7833133366531484,
+      "acc": 0.8613789778206364,
+      "pred_sha256": "63b3aea91fc99be9cf9fe6e69bb7b3e4b5cc04914a3614c1bc770a1355fd0673",
+      "weights": [
+        0.016128255442972195,
+        0.0,
+        0.0,
+        0.0,
+        0.04447659541563869,
+        0.0,
+        0.7818761538130585,
+        0.0,
+        0.1575189953283307
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.771561172376096e-16,
+        "kkt_rest": -0.0024692111120322435,
+        "objective": -0.45917072924658203,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.029582548343837,
+        "bias": [
+          0.0,
+          0.06508504803348013,
+          -0.01253946854176793,
+          0.23119650941903816
+        ],
+        "nit": 12,
+        "grad": 1.2703576873442124e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q2__1__43": {
+      "mf1": 0.7762599651230127,
+      "acc": 0.8565573770491803,
+      "pred_sha256": "d0a31ad94c66fbddfe290204cce035c06c43f993d9eb848502254fede843efb4",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.606883021952601,
+        0.012590818296616273,
+        0.3805261597507828
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1102230246251565e-15,
+        "kkt_rest": -0.003780129865022297,
+        "objective": -0.47968057045045515,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0440757050698315,
+        "bias": [
+          0.0,
+          0.03541065269767801,
+          0.16879788712893065,
+          0.26371878219857137
+        ],
+        "nit": 12,
+        "grad": 7.499568347611999e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q2__1__44": {
+      "mf1": 0.7743847662942652,
+      "acc": 0.8558341369334619,
+      "pred_sha256": "0970067db238af5434e0d5440f3fc4f549b982d3e2ef0f47b5d7820b27b299dc",
+      "weights": [
+        0.0,
+        0.03738302084076042,
+        0.0,
+        0.0,
+        0.0,
+        0.03734487622135908,
+        0.9046621683365778,
+        0.015849595418263335,
+        0.004760339183039518
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.24167384444263e-12,
+        "kkt_rest": -0.002212150100220467,
+        "objective": -0.4607615123837007,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0165620764856953,
+        "bias": [
+          0.0,
+          -0.056705196265809436,
+          0.050328746598913454,
+          0.2155336316056706
+        ],
+        "nit": 12,
+        "grad": 3.3614662112100154e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q2__1__45": {
+      "mf1": 0.7831124097400386,
+      "acc": 0.8601735776277725,
+      "pred_sha256": "148387e2a4b451d7ea17945d77582f8043e0c84a5198ca374ac7679c4f7f7f74",
+      "weights": [
+        0.037522421968742295,
+        0.0,
+        0.0,
+        0.0,
+        0.024509231212481712,
+        0.0,
+        0.8286618666300242,
+        0.0,
+        0.10930648018875176
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 4.440892098500626e-16,
+        "kkt_rest": -0.0075604497235435275,
+        "objective": -0.45624271294830443,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.021933016989047,
+        "bias": [
+          0.0,
+          0.02649545493682512,
+          -0.0001548755668940573,
+          0.2873618493524949
+        ],
+        "nit": 12,
+        "grad": 8.158575548715966e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q2__2__43": {
+      "mf1": 0.7641204358180873,
+      "acc": 0.8505303760848602,
+      "pred_sha256": "f8809a22ceaf6409018edf6b1c4e603e8070e08190b6919e72b8ff017f05f7e6",
+      "weights": [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.5731157424765587,
+        0.012761961094333921,
+        0.41412229642910736
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.549516567451064e-15,
+        "kkt_rest": -0.0030795425760650197,
+        "objective": -0.48198226817679257,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0430004652160767,
+        "bias": [
+          0.0,
+          0.03291781646616276,
+          0.17333706438595037,
+          0.2905625131804567
+        ],
+        "nit": 12,
+        "grad": 9.523721439982968e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q2__2__44": {
+      "mf1": 0.7735966099567361,
+      "acc": 0.8553519768563163,
+      "pred_sha256": "2fb544c43564dd3dd664f9c1c1a1bfbc62a8fbd2de4f14e7fb591eec0c030847",
+      "weights": [
+        0.0,
+        0.0,
+        0.03017345241530961,
+        0.0,
+        0.0,
+        0.04344280921357003,
+        0.9263837383711204,
+        0.0,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1102230246251565e-15,
+        "kkt_rest": -0.00086554388297444,
+        "objective": -0.46038980313226724,
+        "support_size": 3
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0079511137467707,
+        "bias": [
+          0.0,
+          -0.04931138996385987,
+          0.08271768740279828,
+          0.2480900490609896
+        ],
+        "nit": 11,
+        "grad": 7.232207025699887e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q2__2__45": {
+      "mf1": 0.7840725060411664,
+      "acc": 0.8596914175506268,
+      "pred_sha256": "5ebdc5096c031b43141a22528006f94f2367d8bcc19d1e0ed30f19bdbec8d7dd",
+      "weights": [
+        0.004617118343168852,
+        0.0,
+        0.0,
+        0.0,
+        0.06359334914565622,
+        0.0,
+        0.8004125656007139,
+        0.0,
+        0.13137696691046102
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.567634910770721e-13,
+        "kkt_rest": -0.00964123949606599,
+        "objective": -0.45762678937341433,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0392380315331646,
+        "bias": [
+          0.0,
+          -0.012084712537776314,
+          0.019124199843860355,
+          0.28787674695299553
+        ],
+        "nit": 11,
+        "grad": 7.47638123025944e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__0__43": {
+      "mf1": 0.7891061734765532,
+      "acc": 0.8741562198649951,
+      "pred_sha256": "cbab1909e8bbb353bfbf02bd8748fdf2a97eb62307d9938801132e7e61a36974",
+      "weights": [
+        0.11934236253599217,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7575311683693315,
+        0.03448055813270607,
+        0.08864591096197018
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.006476191543622556,
+        "objective": -0.4709130362206247,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0197634060033554,
+        "bias": [
+          0.0,
+          -0.2664745101919816,
+          -0.22222532846696486,
+          0.2204480858724513
+        ],
+        "nit": 15,
+        "grad": 1.3043039046289403e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__0__44": {
+      "mf1": 0.7803290399902145,
+      "acc": 0.874397299903568,
+      "pred_sha256": "1dbdf0641fa3f5963db1ef93a45f23dc3c4ef8b9d89f0bad67181f136056872c",
+      "weights": [
+        0.0,
+        0.09816721705783192,
+        0.0,
+        0.041218193384572374,
+        0.08541650286272862,
+        0.0,
+        0.6725381203826228,
+        0.10265996631224421,
+        0.0
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.0003949304154924338,
+        "objective": -0.463605596625204,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9810375955551689,
+        "bias": [
+          0.0,
+          -0.03728059132949352,
+          -0.04750891684489947,
+          0.21338853973066246
+        ],
+        "nit": 13,
+        "grad": 2.5834294760163605e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__0__45": {
+      "mf1": 0.7748779472910892,
+      "acc": 0.8741562198649951,
+      "pred_sha256": "3008a6d76f1121f15af00981a59025fd448270be7890b6a46be01da0fb389e98",
+      "weights": [
+        0.0,
+        0.06343893254828747,
+        0.0,
+        0.0,
+        0.09482777375688889,
+        0.0,
+        0.6052268538816228,
+        0.05737208430523497,
+        0.17913435550796594
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.1419838408244232e-09,
+        "kkt_rest": -4.8710368116711145e-05,
+        "objective": -0.4669227322813873,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9670390059890173,
+        "bias": [
+          0.0,
+          -0.17800064454758943,
+          -0.14783099009308573,
+          0.36394273041098013
+        ],
+        "nit": 11,
+        "grad": 4.081161783167772e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__1__43": {
+      "mf1": 0.7889300943409852,
+      "acc": 0.8741562198649951,
+      "pred_sha256": "5e02446833db3b9308b037be6cb468f12d143f3e81211cc9a9bad050c2a6ace5",
+      "weights": [
+        0.1359677346122481,
+        0.04026519189482795,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.7866094517296388,
+        0.005877008338408886,
+        0.031280613424876265
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.002050813330298107,
+        "objective": -0.46891014460812247,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0203800661316829,
+        "bias": [
+          0.0,
+          -0.2796048417161912,
+          -0.24840957643248376,
+          0.16614683523410964
+        ],
+        "nit": 14,
+        "grad": 1.602498251571826e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__1__44": {
+      "mf1": 0.782798763036731,
+      "acc": 0.8760848601735777,
+      "pred_sha256": "4a4598953e376d787689385a9446935da155187f3f0a7553be118c61978475ce",
+      "weights": [
+        0.1317178630124468,
+        0.0435486256305716,
+        0.0,
+        0.0,
+        0.09803397526218166,
+        0.0,
+        0.6865236158784738,
+        0.03492009801387833,
+        0.005255822202447852
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.0009996553040608758,
+        "objective": -0.46407941055650864,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9879252216547395,
+        "bias": [
+          0.0,
+          -0.041385804045721966,
+          -0.0631153393393093,
+          0.21688919420014535
+        ],
+        "nit": 12,
+        "grad": 1.4137381803419613e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__1__45": {
+      "mf1": 0.775145399026404,
+      "acc": 0.8751205400192864,
+      "pred_sha256": "2328e19c94c4c05c714cf077dfa354579077a878c7c6dd45b777a1b280b8ccc7",
+      "weights": [
+        0.0,
+        0.09698246532148395,
+        0.007776474912177801,
+        0.0,
+        0.09584161382483504,
+        0.0,
+        0.6839711826525019,
+        0.03960988556885902,
+        0.07581837772014233
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.98743285454384e-11,
+        "kkt_rest": -0.0008740309033941074,
+        "objective": -0.46575741844148033,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9733289389134366,
+        "bias": [
+          0.0,
+          -0.17186387977727838,
+          -0.15299642875751351,
+          0.31687764633277815
+        ],
+        "nit": 12,
+        "grad": 2.2051908760736173e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__2__43": {
+      "mf1": 0.7888964432414818,
+      "acc": 0.8760848601735777,
+      "pred_sha256": "c5adc480e4826e1c9463aca179cdb5fd61cc639faaccca250387ec20388fae9f",
+      "weights": [
+        0.07990833771820162,
+        0.009616417917604954,
+        0.0,
+        0.011453791666407488,
+        0.0,
+        0.0,
+        0.7315807816425038,
+        0.06710571363746669,
+        0.10033495741781535
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 2.220446049250313e-15,
+        "kkt_rest": -0.008877486672009272,
+        "objective": -0.472959714783645,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.025287630739632,
+        "bias": [
+          0.0,
+          -0.26176983486269917,
+          -0.1903909065711685,
+          0.23261361752921123
+        ],
+        "nit": 12,
+        "grad": 3.230747520901618e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__2__44": {
+      "mf1": 0.7782992262204066,
+      "acc": 0.8753616200578592,
+      "pred_sha256": "8f78785c13252a7656f1ab56291b13aefcdefb2aec3c8820580eb7c743fad419",
+      "weights": [
+        0.12812145751949927,
+        0.0,
+        0.024328017264554403,
+        0.0,
+        0.11372826574674336,
+        0.0,
+        0.6442456698363317,
+        0.05292405651321427,
+        0.036652533119657056
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 8.881784197001252e-16,
+        "kkt_rest": -0.0035767795524870305,
+        "objective": -0.4662341389308072,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9741167498467412,
+        "bias": [
+          0.0,
+          -0.048251827260862315,
+          -0.042487734929251585,
+          0.24998279928875936
+        ],
+        "nit": 12,
+        "grad": 5.4920072396075215e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q3__2__45": {
+      "mf1": 0.7750650847580164,
+      "acc": 0.8741562198649951,
+      "pred_sha256": "0e7c47dad332be76e61b6fd108cbaec1400238350af954481f6e984f1d98d6c0",
+      "weights": [
+        0.0,
+        0.10340208899366825,
+        0.04660466064958224,
+        0.0,
+        0.1318850658383312,
+        0.0,
+        0.5356369130222918,
+        0.004498716929274191,
+        0.17797255456685246
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.5543122344752192e-15,
+        "kkt_rest": -0.0021821777312579504,
+        "objective": -0.4688379552872583,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9693104158205006,
+        "bias": [
+          0.0,
+          -0.1604709634157004,
+          -0.11614206376064216,
+          0.3547390081375693
+        ],
+        "nit": 14,
+        "grad": 6.457315245994876e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q4__0__43": {
+      "mf1": 0.7154311117459222,
+      "acc": 0.7078109932497589,
+      "pred_sha256": "a1ffb2d921f55db858da7bcb9639c631be39b1e7815c43f3ea50685628b895a0",
+      "weights": [
+        0.0,
+        0.08906600679556925,
+        0.03904003349543563,
+        0.0,
+        0.0,
+        0.0,
+        0.22498969778088024,
+        0.0,
+        0.646904261928115
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 5.950175907543098e-10,
+        "kkt_rest": -0.0006756632765863024,
+        "objective": -0.5158929257378267,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.0071214387987677,
+        "bias": [
+          0.0,
+          -0.002111766771366331,
+          -0.02485028256003637,
+          -0.05775906714885898
+        ],
+        "nit": 11,
+        "grad": 1.964973593993752e-12,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q4__0__44": {
+      "mf1": 0.7240725630636154,
+      "acc": 0.7167309546769528,
+      "pred_sha256": "e06246ec91a09ea975810c9dfdc7ccc5a6ca21cef75b0777fb4849ebc6470b26",
+      "weights": [
+        0.07146894807839589,
+        0.09370695672387916,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.4148708508723019,
+        0.07865570235141504,
+        0.34129754197400797
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.0024422979994002114,
+        "objective": -0.5491826980377471,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9916777607409855,
+        "bias": [
+          0.0,
+          -0.09426262499862165,
+          -0.1770633608803245,
+          -0.11982629664655997
+        ],
+        "nit": 12,
+        "grad": 2.9914333163350015e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q4__0__45": {
+      "mf1": 0.7252076986192076,
+      "acc": 0.7193828351012537,
+      "pred_sha256": "a073a0f733b8492632ed622542759e28b1ce466473a7693469f79c85fd9eec9b",
+      "weights": [
+        0.09485289358055972,
+        0.0,
+        0.12567963376204866,
+        0.0,
+        0.06507764855079724,
+        0.0,
+        0.02032000595718252,
+        0.009797300757188777,
+        0.6842725173922232
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.880019638913268e-09,
+        "kkt_rest": -0.01522453801728385,
+        "objective": -0.537800332566829,
+        "support_size": 6
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9663905725979056,
+        "bias": [
+          0.0,
+          -0.0329719707261122,
+          -0.02734049322849301,
+          0.06591661573051168
+        ],
+        "nit": 10,
+        "grad": 2.486430679404794e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q4__1__43": {
+      "mf1": 0.7135892044721144,
+      "acc": 0.7054001928640309,
+      "pred_sha256": "8c3aaee92659c6d5792f43f9aaeb5068e9c7298624e9a76ef9a02c2ec8df997a",
+      "weights": [
+        0.0,
+        0.11799372408061451,
+        0.03528925614645301,
+        0.0,
+        0.0,
+        0.0,
+        0.33559693334033003,
+        0.0,
+        0.5111200864326024
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.771561172376096e-16,
+        "kkt_rest": -0.002584500974216586,
+        "objective": -0.5170859971692577,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9998191453991332,
+        "bias": [
+          0.0,
+          0.0053245100621661864,
+          0.020375374578968698,
+          -0.045730574716259235
+        ],
+        "nit": 13,
+        "grad": 3.4132988509394e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q4__1__44": {
+      "mf1": 0.7215016823390275,
+      "acc": 0.7145612343297975,
+      "pred_sha256": "47373e2d4339716bb22cddcc41b56eaa7256a36de9fec20b34df78d14f751b72",
+      "weights": [
+        0.04371166698406679,
+        0.07788375055348344,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.6507012625920937,
+        0.09630186941016053,
+        0.1314014504601956
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 3.787442581781875e-09,
+        "kkt_rest": -0.00414246865083534,
+        "objective": -0.5503428008613538,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9963279448911626,
+        "bias": [
+          0.0,
+          -0.08089021113823139,
+          -0.171107044463652,
+          -0.1492239615581331
+        ],
+        "nit": 12,
+        "grad": 1.3717379122283566e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 300.0,
+      "both_rows": true
+    },
+    "2022Q4__1__45": {
+      "mf1": 0.7206273160653938,
+      "acc": 0.7162487945998072,
+      "pred_sha256": "9428f52c48f0b4d2088d1afcf46b093708ef13f329ff475d5bf97caffdacc408",
+      "weights": [
+        0.049652300653488496,
+        0.0,
+        0.12114032818356978,
+        0.0,
+        0.0,
+        0.0,
+        0.3710544534129896,
+        0.0024746379935741978,
+        0.455678279756378
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 6.661338147750939e-16,
+        "kkt_rest": -0.00044807318793926854,
+        "objective": -0.5387722524605959,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9781159279864757,
+        "bias": [
+          0.0,
+          -0.0157220468392277,
+          -0.02842358759711679,
+          0.0023726809953872018
+        ],
+        "nit": 11,
+        "grad": 1.3336088821410183e-10,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q4__2__43": {
+      "mf1": 0.7193944553123643,
+      "acc": 0.7123915139826422,
+      "pred_sha256": "0634dff749f825eca1ae0fb8105a815727f7cc913a3420205b50d0d41894f121",
+      "weights": [
+        0.05003483433677846,
+        0.07001120016187601,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.3442699636526765,
+        0.0,
+        0.535684001848669
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.3322676295501878e-15,
+        "kkt_rest": -0.0022790763071127706,
+        "objective": -0.5176977915522915,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 1.011223486943501,
+        "bias": [
+          0.0,
+          6.883660779835536e-05,
+          -0.0061174310436039716,
+          -0.04820468833035768
+        ],
+        "nit": 13,
+        "grad": 1.1590757453681329e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q4__2__44": {
+      "mf1": 0.7222644641375345,
+      "acc": 0.7148023143683703,
+      "pred_sha256": "3a0eaa14dadc576af5ed64ec9b19c90f17060d527de230c6629ad9bd5c4ca9c9",
+      "weights": [
+        0.09102424019534933,
+        0.11358057349678904,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.446032127371241,
+        0.0666666991237646,
+        0.2826963598128561
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 7.330258622317842e-10,
+        "kkt_rest": -0.005306434301946328,
+        "objective": -0.5494887279282468,
+        "support_size": 5
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9939724041211697,
+        "bias": [
+          0.0,
+          -0.09207379029933427,
+          -0.15600875847612616,
+          -0.12417175484598603
+        ],
+        "nit": 12,
+        "grad": 2.998010862592164e-09,
+        "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    },
+    "2022Q4__2__45": {
+      "mf1": 0.718506343210904,
+      "acc": 0.7145612343297975,
+      "pred_sha256": "0929f94ca5b5a6c440ddaa95b24d03b0ce57f6570ff08830c423e0d10f329a58",
+      "weights": [
+        0.15966514686053895,
+        0.0,
+        0.09776773454738456,
+        0.0,
+        0.0,
+        0.0,
+        0.2220512425933522,
+        0.0,
+        0.5205158759987244
+      ],
+      "weights_certificate": {
+        "solver": "certified",
+        "kkt_support": 1.687538997430238e-14,
+        "kkt_rest": -0.0026767813593778778,
+        "objective": -0.5380533123543148,
+        "support_size": 4
+      },
+      "bcts": {
+        "solver": "exact",
+        "temperature": 0.9722014404955949,
+        "bias": [
+          0.0,
+          -0.053387429836020676,
+          -0.045016337950041625,
+          -0.0016231075261801714
+        ],
+        "nit": 11,
+        "grad": 1.0642516324900747e-11,
+        "message": "CONVERGENCE: NORM OF PROJECTED GRADIENT <= PGTOL"
+      },
+      "chosen_c": 100.0,
+      "both_rows": true
+    }
+  },
+  "yearly": {
+    "2019": {
+      "episodes": 36,
+      "mf1": 0.6850130200728444,
+      "acc": 0.7397253049267926
+    },
+    "2020": {
+      "episodes": 36,
+      "mf1": 0.6591802736369204,
+      "acc": 0.6597958855673416
+    },
+    "2021": {
+      "episodes": 36,
+      "mf1": 0.7064088575080305,
+      "acc": 0.7771750776813459
+    },
+    "2022": {
+      "episodes": 36,
+      "mf1": 0.7631664397175028,
+      "acc": 0.8225784849458909
+    }
+  },
+  "manifest": {
+    "brace_components.py": "9d4aa9b5776d3e325ae2a24ddd3fb48171bb1e1b0c57afd107ad90d2b67940e7",
+    "brace_stack.py": "8b5f0dc1975e154a05fa4b9972c5b4bf8bdcdab4a69b921713a6933890a5c27b",
+    "brace_tabpfn.py": "c9bb9a8f3f1b097051a83d7b6d8a31a6761b8037681d69af578e23c913903259",
+    "check_dev.py": "8d007d87af2cb3b353a8b4d37997d72d26635609f7b187f7f59f87a96c875f68",
+    "check_local.py": "bb60a976b26fd5b8ddf65929d21e9a66a7da3ede160a7206ddcfb3be96dc2a26",
+    "core_episode_protocol.py": "5b834079c765cbbab5e49e86a822734973a1045b03ae8603c0ce6ba82de34913",
+    "mainline_m1.py": "8080d40d0cce5e31c88bfbe125f1f6a582374f229fe3b48c02bfb93440567c2e",
+    "run_brace.py": "9ca26256bd89c9e58557b98f12152bdc85c46ec898f5a5bec4063eb9c07906f7",
+    "test_brace.py": "caef9c85fdddedc0a6c1738ac6f54953d75b180c0fd8f47f5c5c1a6617ec4be2"
+  },
+  "max_kkt_support": 1.443143382573453e-08,
+  "max_bcts_grad": 1.2272029031504638e-08,
+  "fallback_episodes": [
+    "2019Q1__0__43",
+    "2019Q1__0__44",
+    "2019Q1__0__45",
+    "2019Q1__1__43",
+    "2019Q1__1__44",
+    "2019Q1__1__45",
+    "2019Q1__2__43",
+    "2019Q1__2__44",
+    "2019Q1__2__45"
+  ],
+  "smoke": false,
+  "started_at_utc": "2026-09-29T18:33:09+00:00",
+  "seconds": 43.7,
+  "arrays_sha256": "fe2c5112d473a7cae4f32630c628a9c6ee8ba8a55dc6f5e8993ac7b835f8e832",
+  "inputs": {
+    "2019": {
+      "cpu": "813e413e824d7be2bb5322599bdaabd7f1bf0481c2588fbe53b83c7233a59570",
+      "tabpfn": "91e2284fb312fe669d59c9acbcf20040ccbc8b1b1a23b50cbe143d9563ab3e7d",
+      "data_dir": "data/interbank"
+    },
+    "2020": {
+      "cpu": "93a6cbed5fd0cab36cd59606a27249e733a62365b9aae4c101a33aac18814bca",
+      "tabpfn": "1f5c3bb17891fce3e775e9d55b692eae3c21f49f3b52d2b416e741dc02d571db",
+      "data_dir": "data/interbank"
+    },
+    "2021": {
+      "cpu": "61608de6cf7f6ea151fcc88a30fd10e32cd66306d468b25e47f33b36a6d231f1",
+      "tabpfn": "8779fd932733e3a3a95d4521db5039c1385fa98d18eb9388a5acfdb1188a3367",
+      "data_dir": "data/interbank"
+    },
+    "2022": {
+      "cpu": "0b9db472bb80bc5dac17cfe0470775af1715d96f6f58c7fcba9a2a8874bb1bb7",
+      "tabpfn": "20bfda924c8625957a3ebd201a671bde7ada39d17867699224170a8f890010f2",
+      "data_dir": "data/interbank"
+    }
+  },
+  "environment": {
+    "python": "3.11.15",
+    "numpy": "2.4.6",
+    "scipy": "1.17.1",
+    "sklearn": "1.9.0",
+    "platform": "Linux-6.11.0-1023-oem-x86_64-with-glibc2.39",
+    "threads": {
+      "OMP_NUM_THREADS": "4",
+      "OPENBLAS_NUM_THREADS": "4",
+      "MKL_NUM_THREADS": "4"
+    },
+    "smoke": false
+  }
+}

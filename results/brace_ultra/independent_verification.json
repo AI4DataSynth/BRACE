@@ -1,0 +1,10 @@
+{
+  "status": "PASSED",
+  "metrics_module_path": "./shared_tfm_assets/experiments_gad/metrics.py",
+  "metrics_module_sha256": "fa3e631cd60d40f798b861699d44308cd34d7c2ea7d88d61b7ff818bd3d9b718",
+  "verified_runs": 90,
+  "verified_arms": 1140,
+  "max_metric_abs_diff": 0.0,
+  "max_kkt_residual": 1.9905568304778853e-08,
+  "max_bcts_grad": 5.710699715514204e-09
+}

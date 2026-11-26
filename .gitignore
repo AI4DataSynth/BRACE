@@ -1,0 +1,26 @@
+# Large raw intermediate runs and local data panels
+results/raw/
+data/interbank/*.csv
+data/interbank/nodes/
+data/interbank/edges/
+shared_assets/
+work_tfm4gad/
+venvs/
+
+# Python caches
+__pycache__/
+*.pyc
+*.pyo
+.ruff_cache/
+.pytest_cache/
+
+# LaTeX build intermediates
+paper/build/
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz

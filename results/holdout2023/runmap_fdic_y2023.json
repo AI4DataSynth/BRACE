@@ -1,0 +1,312 @@
+{
+ "panel": "fdic_y2023",
+ "years": [
+  2019,
+  2020,
+  2021,
+  2022,
+  2023
+ ],
+ "graph_free_only": false,
+ "d_star_mode": "fixed",
+ "files": {
+  "part_a": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/part_a",
+   "stem": "step4a_{y}",
+   "expect": {
+    "runner_sha256": "e1d8719190854e39ee391efc71ea8ef143a61557222f7309588e47a862bbdd00",
+    "step4a_parity_sha256": "3f19af91cd89cea10d40275f129933a596d885c3468d50275f39699ffe58c7e3"
+   }
+  },
+  "nongraph": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/v4",
+   "stem": "sota_v4_frozen_{y}"
+  },
+  "comp": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/comp",
+   "stem": "comp_{y}",
+   "expect": {
+    "stage": "tier1"
+   },
+   "links": {
+    "part_a_arrays_sha256": "part_a"
+   }
+  },
+  "gplain": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/comp",
+   "stem": "gplain_{y}",
+   "expect": {
+    "stage": "gplain",
+    "config": "47"
+   },
+   "links": {
+    "part_b_arrays_sha256": "part_b_plain"
+   }
+  },
+  "part_b_plain": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/part_b",
+   "stem": "final_plain_{y}"
+  },
+  "part_b_nfa": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/part_b",
+   "stem": "final_nfa_{y}"
+  },
+  "tabpfn_sl": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/part_b",
+   "stem": "tabpfn_sl_{y}"
+  },
+  "tabpfn_lag": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/part_b",
+   "stem": "tabpfn_lag_{y}"
+  },
+  "part_c_hs1": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/part_c",
+   "stem": "tabpfn_hs1_{y}"
+  },
+  "part_c_hs2": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/part_c",
+   "stem": "tabpfn_hs2_{y}"
+  },
+  "x8_hs2": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/x8",
+   "stem": "x8_hs2_{y}",
+   "expect": {
+    "structure": "hs2",
+    "first_query_vs_saved_max_abs_diff": 0.0
+   },
+   "links": {
+    "query_run_arrays_sha256": "part_c_hs2"
+   }
+  },
+  "brace_cpu": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/brace/out",
+   "stem": "cpu_{y}",
+   "expect": {
+    "stage": "cpu",
+    "compat": false,
+    "data_dir": "data/interbank"
+   }
+  },
+  "brace_tab": {
+   "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/brace/out",
+   "stem": "tabpfn_{y}",
+   "expect": {
+    "stage": "tabpfn",
+    "data_dir": "data/interbank"
+   },
+   "links": {
+    "cpu_arrays_sha256": "brace_cpu"
+   }
+  }
+ },
+ "fold_checks": [
+  "brace_cpu",
+  "x8_hs2"
+ ],
+ "b_plus": {
+  "nongraph": {
+   "file": "nongraph",
+   "arms": {
+    "persistence": "persistence",
+    "persistence+R": "persistence+R",
+    "support_LR": "support_LR",
+    "P": "P"
+   }
+  },
+  "tgar": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/eval/eval_tgar.json",
+  "gnn": {
+   "GCN": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/eval/eval_GCN.json",
+   "GAT": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/eval/eval_GAT.json"
+  },
+  "hft": {
+   "evals": [
+    "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/eval/eval_hft.json"
+   ],
+   "preds": [
+    "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/eval/hft_preds.npz"
+   ]
+  },
+  "o_fill": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/o/fill"
+ },
+ "part_b": {
+  "selected": "frozen/HOLDOUT2023_EVAL_20260928/dev_inputs/selected.json",
+  "selected_sha256": "d6e2eb9ba4a1f8336ee1355f011cec58ba98ef056618f31777c46e4ac181a442",
+  "registration": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/registration/fdic_step6_rule.md"
+ },
+ "part_c": {
+  "registration": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/registration/fdic_step6_rule.md"
+ },
+ "v8_matched": {
+  "file": "comp"
+ },
+ "a1g": {
+  "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/eval/nets",
+  "stem": "{net}_last_logp",
+  "tgar_export": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/eval/tgar_last_logp.npz"
+ },
+ "components": {
+  "SLPT0": {
+   "q": {
+    "file": "part_a",
+    "key": "post_slpt__{key}"
+   },
+   "o": {
+    "file": "part_a",
+    "key": "oof_slpt__{key}"
+   }
+  },
+  "M2_0": {
+   "q": {
+    "file": "part_a",
+    "key": "post__M2__{key}"
+   },
+   "o": {
+    "file": "comp",
+    "key": "oof__M2_0__{key}"
+   }
+  },
+  "TR2": {
+   "q": {
+    "file": "part_a",
+    "key": "post__TGAR+R2__{key}"
+   },
+   "o": {
+    "file": "comp",
+    "key": "oof__TR2__{key}"
+   }
+  },
+  "SLPTr": {
+   "q": {
+    "file": "comp",
+    "key": "post__SLPTr__{key}"
+   },
+   "o": {
+    "file": "comp",
+    "key": "oof__SLPTr__{key}"
+   }
+  },
+  "M2r": {
+   "q": {
+    "file": "comp",
+    "key": "post__M2r__{key}"
+   },
+   "o": {
+    "file": "comp",
+    "key": "oof__M2r__{key}"
+   }
+  },
+  "TabPFN-lag": {
+   "q": {
+    "file": "tabpfn_lag",
+    "key": "post__TabPFN-lag__{key}"
+   },
+   "o": {
+    "file": "brace_tab",
+    "key": "o__TabPFN-lag__{key}"
+   }
+  },
+  "TabPFN-sl": {
+   "q": {
+    "file": "tabpfn_sl",
+    "key": "post__TabPFN-sl__{key}"
+   },
+   "o": {
+    "file": "brace_tab",
+    "key": "o__TabPFN-sl__{key}"
+   }
+  },
+  "TabPFN-hs1": {
+   "q": {
+    "file": "part_c_hs1",
+    "key": "post__TabPFN-hs1__{key}"
+   },
+   "o": {
+    "file": "brace_tab",
+    "key": "o__TabPFN-hs1__{key}"
+   }
+  },
+  "TabPFN-hs2": {
+   "q": {
+    "file": "part_c_hs2",
+    "key": "post__TabPFN-hs2__{key}"
+   },
+   "o": {
+    "file": "x8_hs2",
+    "key": "oof__TabPFN-hs2__{key}"
+   }
+  },
+  "TabPFN-hssl": {
+   "q": {
+    "file": "brace_tab",
+    "key": "q__TabPFN-hssl__{key}"
+   },
+   "o": {
+    "file": "brace_tab",
+    "key": "o__TabPFN-hssl__{key}"
+   }
+  },
+  "Gplain": {
+   "q": {
+    "refit_local": {
+     "file": "part_b_plain",
+     "key": "post__{config}__{t}__{rs}"
+    }
+   },
+   "o": {
+    "file": "gplain",
+    "key": "oof__Gplain__{key}"
+   }
+  },
+  "P0_all": {
+   "file": "brace_cpu",
+   "key": "p0__{t}__{rs}"
+  },
+  "Prec_all": {
+   "file": "brace_cpu",
+   "key": "prec__{t}__{rs}"
+  }
+ },
+ "nodes": {
+  "dir": "data/interbank/nodes",
+  "pattern": "b23877d_{q}.csv",
+  "recorded": {
+   "file": "comp",
+   "field": "data"
+  }
+ },
+ "ids": {
+  "npz": "results/raw/runs/fdic_y2023_20260928_023517/pulled/main/eval/tgar_last_logp.npz",
+  "key": "ids"
+ },
+ "brace": {
+  "mode": "run",
+  "dir": "results/raw/runs/fdic_y2023_20260928_023517/pulled/brace/out",
+  "stem": "brace_frozen",
+  "cpu_file": "brace_cpu",
+  "tab_file": "brace_tab",
+  "manifest": "frozen/BRACE_2023_20260928/MANIFEST.sha256",
+  "manifest_sha256": "52f5e4dc2c7eacee35af9d38649cb10129ed683d8f86901df5ed45e09164785d"
+ },
+ "v4": {
+  "file": "nongraph",
+  "arm": "SL+PT+D",
+  "graph": true
+ },
+ "report_arms": {
+  "v1": {
+   "file": "nongraph",
+   "arm": "SL+P+I2b",
+   "graph": false
+  },
+  "v2": {
+   "file": "nongraph",
+   "arm": "SL+PT+I2b",
+   "graph": true
+  },
+  "v3": {
+   "file": "nongraph",
+   "arm": "SL+PT+I2b-D",
+   "graph": true
+  }
+ }
+}

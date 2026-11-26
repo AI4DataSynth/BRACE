@@ -1,0 +1,18 @@
+\scriptsize
+\setlength{\tabcolsep}{4.5pt}
+\begin{tabular}{@{}lllcc@{}}
+\toprule
+Component & Input features (dim.) & Context & Mean wt. & Active (\%) \\
+\midrule
+$A(P_{\mathrm{pool}})$ & $\phi^{\mathrm{lev}}$, $\boldsymbol{\ell}$ (78) & $\mathcal{S}_t$ & 0.042 & 38 \\
+$A(P_{\mathrm{rec}})$ & $\phi^{\mathrm{lev}}$, $\boldsymbol{\ell}$ (78) & $\mathcal{S}_t$ & 0.083 & 57 \\
+$R(P_{\mathrm{pool}})$ & $\boldsymbol{\ell}$, $\mathbf{e}_{y_{t-1}}$ (8) & $\mathcal{S}_t$ & 0.003 & 11 \\
+$R(P_{\mathrm{rec}})$ & $\boldsymbol{\ell}$, $\mathbf{e}_{y_{t-1}}$ (8) & $\mathcal{S}_t$ & 0.013 & 14 \\
+$R(P_{\mathrm{lgb}})$ & $\boldsymbol{\ell}$, $\mathbf{e}_{y_{t-1}}$ (8) & $\mathcal{S}_t$ & 0.044 & 54 \\
+\addlinespace[1.5pt]
+TabPFN-Lag & $\phi^{\mathrm{lag}}$ (148) & $\mathcal{S}_t$ & 0.227 & 81 \\
+TabPFN-Level & $\phi^{\mathrm{lev}}$ (74) & $\mathcal{S}_t$ & 0.110 & 51 \\
+TabPFN-Lag+H & $\phi^{\mathrm{lag}}$, flag (149) & $\mathcal{D}^{\mathrm{H}}_t$ & 0.329 & 85 \\
+TabPFN-Level+H & $\phi^{\mathrm{lev}}$, flag (75) & $\mathcal{D}^{\mathrm{H}}_t$ & 0.148 & 61 \\
+\bottomrule
+\end{tabular}

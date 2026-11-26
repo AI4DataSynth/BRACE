@@ -1,0 +1,16 @@
+\section{Problem Formulation}
+\label{sec:problem}
+
+A panel tracks $N$ banks $\mathcal{V} = \{1, \dots, N\}$ over quarters $t = 1, \dots, T$ (Table~\ref{tab:data}), with ratios $\mathbf{x}_{i,t} \in \mathbb{R}^d$ ($d{=}70$), ordinal grade $y_{i,t} \in \{1, \dots, K\}$ ($K{=}4$) re-cut quarterly, and minimum-density network $\mathcal{G}_t = (\mathcal{V}, \mathcal{E}_t)$~\cite{anand2015filling}. Under DPTAP's protocol~\cite{tang2025dptap}, quarter $t$ reveals balanced support $\mathcal{S}_t \subset \mathcal{V}$ of $n_t = \min(100, m_t)$ banks/class from a random half of $\mathcal{V}$ ($|\mathcal{S}_t|{=}400$ from 2019Q4 onward; $292$--$372$ in 2019Q1--Q3), leaving $\mathcal{Q}_t = \mathcal{V} \setminus \mathcal{S}_t$ undisclosed. Predictors observe:
+\begin{equation}
+\mathcal{I}_t = \big\{\mathbf{x}_{i,s},\, y_{i,s} : i \in \mathcal{V},\, s \le t-1\big\} \cup \big\{y_{i,t} : i \in \mathcal{S}_t\big\},
+\label{eq:info}
+\end{equation}
+plus $\mathcal{G}_{t-1}$ when graph views are enabled (omitted by baseline BRACE). Predictions on $\mathcal{Q}_t$ are scored by Macro-F1 ($\mathrm{MF1} = \allowbreak \frac{1}{K}\sum_{k=1}^K \allowbreak \frac{2\mathrm{TP}_k}{2\mathrm{TP}_k + \mathrm{FP}_k + \mathrm{FN}_k}$) and accuracy over 36 episodes/year (4 quarters $\times$ 3 support $\times$ 3 model seeds), forming nine quarterly-averaged seed-pair \emph{cells}. Three obstacles shape BRACE: \emph{cutoff drift} ($15\%$--$69\%$ transitions), \emph{scarce shifted disclosures} ($\le 400$ vs.\ $\approx 4{,}150$ skewed queries; zero shift on FDIC quartiles), and \emph{non-decomposable Macro-F1}~\cite{narasimhan2024consistent}.
+
+\begin{table}[tb]
+\centering
+\caption{\textbf{Banking panels span skewed agency grades and uniform quartiles.} Interbank and external U.S.\ Call Report summary.}
+\label{tab:data}
+\input{tables/tab_data}
+\end{table}

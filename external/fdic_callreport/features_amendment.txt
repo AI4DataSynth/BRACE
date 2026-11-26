@@ -1,0 +1,214 @@
+FDIC external data set: features and interbank-fields amendment (plan sections 4 and 5).
+Amends fdic_external_plan.txt (sha256 1c1bd89dd8610f9b380e35e199b7668395942417cc2f06d21e39d328775fba44), under
+amendment 2 (fdic_external_plan_amendment2.txt, sha256 cba07904d337a1910bc18224469d01bcac298f01a2c6e64d5271578ea4745d64).
+Written 2026-09-24 after 16:52:57Z (date -u taken just before writing). Before writing it, only the API's variable
+definitions were read: definitions/risview_properties.yaml, from https://api.fdic.gov/banks/docs/risview_properties.yaml,
+sha256 b257457e4e821d6a0d9f88ffc4e6e0da80e4ccf67fa394cadb21587b50b23d59, 2,378 variables. No financials row has been
+pulled for this build and no statistic of the data has been computed. The tables of sections 1, 3, 4 and 5 are rendered
+by candidates.py (sha256 eb6c9eb9d0df9cea1a642e2c802fc8c768cb20c56e42ee4ea159706698a0a28c when this was written); build.py renders them again and refuses to run unless
+they appear here verbatim, and refuses to run unless this file has its registered sha256.
+
+1. Conventions.
+   Quarter t is a real quarter and S(x) is field x at the end of t. The income-statement fields of the financials endpoint
+   are year-to-date (where the definitions list a quarterly twin, e.g. NETINC and NETINCQ, it confirms this). The ones used
+   here: 
+   CRLNLS, DRLNLS, EAMINTAN, EDEP, EINTEXP, ELNATR, EPREMAGG, EQCDIV, ESAL, ICHBAL, IGLSEC, IGLTRAD, ILNLS, INTINC,
+   ISC, ITAX, NETINC, NIM, NONII, NONIX, NTLNLS, PTAXNETINC.
+   A quarterly flow is de-cumulated as in plan section 3 (Q1 = YTD Q1, Qk = YTD Qk - YTD Q(k-1)); F4(x) = the sum of the
+   four quarterly flows t-3..t; A4(x) = the mean of S(x) over t-3..t. Sums follow the listed signs. A candidate is missing
+   for a bank-quarter when any of its terms is null in any quarter it needs, or when its denominator is <= 0 (log: argument
+   <= 0; growth: base <= 0). The pull requests exactly the 104 fields these formulas, the labels and the panel rule
+   read: 
+   ALLOTHL, ASSET, ASSTLT, BKPREM, BRO, CERT, CHBAL, CHBALI, CHNUS, CHNUSFBK, CHUS, CHUSFBK, COREDEP, CRLNLS, DEP,
+   DEPFBKF, DEPI, DEPNI, DEPUNA, DEPUSBKF, DRLNLS, EAMINTAN, EDEP, EINTEXP, ELNATR, EPREMAGG, EQ, EQCDIV, EQPP,
+   ERNAST, ESAL, FORMTFR, FREPO, FREPP, ICHBAL, IGLSEC, IGLTRAD, ILNLS, INTAN, INTINC, ISC, ITAX, LIAB, LNAG,
+   LNATRES, LNCI, LNCON, LNCRCD, LNDEPAC, LNLSGR, LNLSNET, LNLSSALE, LNMUNI, LNOTHER, LNRE, LNREAG, LNRECONS,
+   LNREMULT, LNRENRES, LNRERES, NALNLS, NCLNLS, NCRE, NETINC, NIM, NONII, NONIX, NTLNLS, NTRCOMOT, NTRFC, NTRSMMDA,
+   NTRSOTH, NTRTIME, NTRTMLG, NUMEMP, OFFDOM, ORE, OTBOT1L, OTHBFHLB, OTHBOR, P3LNLS, P9LNLS, PTAXNETINC, RBC1AAJ,
+   RBC1RWAJ, RBCRWAJ, RBCT1J, RBCT2, REPDTE, RWAJT, SC, SCAF, SCAGE, SCHA, SCMTGBK, SCMUNI, SCUST, SUBND, TRADE, TRN,
+   TRNCBO, TRNFC, UC, VOLIAB.
+
+2. Panel field. The thrift-form exclusion of plan section 2 uses FORMTFR ("THRIFT FINANCIAL REPORT FLAG"): a CERT with
+   FORMTFR = 1 in any quarter 2007Q1-2014Q4 is removed. The other panel rules are unchanged.
+
+3. Interbank fields (plan section 5):
+  interbank assets      = CHUS + CHUSFBK + CHNUS + CHNUSFBK + LNDEPAC + FREPO
+  interbank liabilities = TRNCBO + NTRCOMOT + TRNFC + NTRFC + DEPUSBKF + DEPFBKF + FREPP
+   The principle is claims on and liabilities to depository institutions, without the balances held at the Federal Reserve.
+   - Balances due: CHUS (from depository institutions in the U.S.), CHUSFBK (from U.S. branches of foreign banks), CHNUS
+     (from banks in foreign countries), CHNUSFBK (from foreign branches of other U.S. banks). CHFRB (due from the Federal
+     Reserve) and the cash items inside CHBAL are left out. These breakdowns come from call report Schedule RC-A, which
+     smaller filers do not complete; where they are not reported they count as 0, so a small bank's balances at other banks
+     are not observed (disclosed).
+   - LNDEPAC: loans to depository institutions and acceptances of other banks.
+   - FREPO and FREPP: federal funds sold and purchased, which this API reports only together with (reverse) repurchase
+     agreements. They are kept because federal funds are the main interbank position of small banks, which make up most of
+     the panel, and no field separates them; the repo part, which can have non-bank counterparties, is a disclosed impurity.
+   - Deposits of banks: TRNCBO and NTRCOMOT (transaction and nontransaction deposits of commercial banks and other
+     depository institutions in the U.S.), TRNFC and NTRFC (of banks in foreign countries), DEPUSBKF and DEPFBKF
+     (foreign-office deposits of U.S. banks and of foreign banks).
+   A null term counts as 0 in these two sums (all terms null gives 0). The two fixed features are log1p of these totals in
+   thousands of dollars. The network uses the same totals, with the liabilities scaled so that their panel sum equals the
+   assets' panel sum (plan section 5).
+
+4. The seven fixed columns, first and in this order:
+  1. c1_neg_leverage              -RBC1AAJ (tier 1 leverage ratio, PCA), the label component c1
+  2. c2_noncurrent_share          NCLNLS / LNLSGR, the label component c2
+  3. c3_nco_4q                    F4(NTLNLS) / A4(LNLSGR), the label component c3
+  4. c4_neg_roa_4q                -F4(NETINC) / A4(ASSET), the label component c4
+  5. log_asset                    log(ASSET)
+  6. log1p_interbank_assets       log1p(interbank assets, section 3 of the amendment)
+  7. log1p_interbank_liabilities  log1p(interbank liabilities, section 3 of the amendment)
+
+5. Candidate list, in its registered order (120 candidates). Categories and why:
+   - The "mirror" group: a call-report analog of every AI4Risk/interbank feature that has one, in AI4Risk's column order,
+     with the analog named. The method was designed on that feature mix, so the external test gives it the same kinds of
+     information instead of a set picked for this panel. Left out: the exchange rate (all dollars), Core Tier 1 (not
+     reported before 2015), other reserves (no call-report line), and the features the fixed columns already carry (total
+     assets, interbank assets and liabilities, net income and ROA, impaired loans, net charge-offs, the leverage ratio,
+     Tier 1 capital, profit attributable); long-term borrowings enter once, in m_ltfund_ta.
+   - Then the standard supervisory (CAMELS) indicators the mirror does not cover: asset quality and credit concentration
+     (past-due and nonaccrual loans, foreclosed assets, provisions, charge-offs, recoveries, the loan mix, in particular
+     construction and land development), capital (preferred stock, intangibles, dividends, equity growth, subordinated
+     debt), earnings and efficiency, liquidity and funding (brokered, core, volatile, uninsured and FHLB funding), securities,
+     and other.
+   Stocks enter as shares of a stock (assets, loans, deposits or funding) and flows as rolling four-quarter values over an
+   average stock, so no column carries the bank's size except log(ASSET) and the log counts of employees and offices and
+   assets per employee.
+  1. m_liab_ta      mirror        (LIAB) / (ASSET)  [AI4Risk: Total_liabilities]
+  2. m_eq_ta        mirror        (EQ) / (ASSET)  [AI4Risk: Equity]
+  3. m_liquid_ta    mirror        (CHBAL + FREPO + SC) / (ASSET)  [AI4Risk: Liquid_assets]
+  4. m_depst_ta     mirror        (DEP + FREPP) / (ASSET)  [AI4Risk: Deposits_and_short-term_funding]
+  5. m_ltfund_ta    mirror        (OTHBOR - OTBOT1L + SUBND) / (ASSET)  [AI4Risk: Long-term_funding]
+  6. m_roae_4q      mirror        F4(NETINC) / A4(EQ)  [AI4Risk: Return_on_average_equity_(ROAE)]
+  7. m_whole_ta     mirror        (FREPP + OTHBOR + SUBND) / (ASSET)  [AI4Risk: Wholesale_funding]
+  8. m_asset_g      mirror        ASSET_t / ASSET_(t-4) - 1  [AI4Risk: Growth_in_total_assets]
+  9. m_res_cov      mirror        (LNATRES) / (LNATRES + NCLNLS)  [AI4Risk: Loan_loss_reserves_/_Impaired_loans]
+ 10. m_netln_ta     mirror        (LNLSNET) / (ASSET)  [AI4Risk: Customer_loans_&_advances_/_Total_assets]
+ 11. m_unres_eq     mirror        (NCLNLS - LNATRES) / (EQ)  [AI4Risk: Unreserved_impaired_loans_/_Total_equity]
+ 12. m_totcap_ta    mirror        (RBCT1J + RBCT2) / (ASSET)  [AI4Risk: Total_Capital]
+ 13. m_grossln_ta   mirror        (LNLSGR) / (ASSET)  [AI4Risk: Gross_loans_&_advances_to_customers]
+ 14. m_whole_fund   mirror        (FREPP + OTHBOR + SUBND) / (DEP + FREPP + OTHBOR + SUBND)  [AI4Risk: Wholesale_funding_/_Total_funding_excluding_derivatives]
+ 15. m_ln_ibl       mirror        (LNLSNET) / (DEP + FREPP + OTHBOR + SUBND)  [AI4Risk: Loans_&_advances_to_customers_/_Total_deposits_&_other_interest-bearing_liabilities]
+ 16. m_afs_ta       mirror        (SCAF) / (ASSET)  [AI4Risk: Financial_assets:_Available_for_sale_(AFS)]
+ 17. m_earn_ta      mirror        (ERNAST) / (ASSET)  [AI4Risk: Total_Earning_Assets]
+ 18. m_t1rwa        mirror        RBC1RWAJ as reported  [AI4Risk: Tier_1_Ratio]
+ 19. m_intexp_4q    mirror        F4(EINTEXP) / A4(ASSET)  [AI4Risk: Interest_Expense]
+ 20. m_depexp_4q    mirror        F4(EDEP) / A4(ASSET)  [AI4Risk: Interest_expense_on_customer_deposits]
+ 21. m_intexp_ibl   mirror        F4(EINTEXP) / A4(DEPI + FREPP + OTHBOR + SUBND)  [AI4Risk: Interest_expense_/_average_interest_bearing_liabilities]
+ 22. m_depexp_dep   mirror        F4(EDEP) / A4(DEP)  [AI4Risk: Interest_expense_on_customer_deposits_/_Average_customer_deposits]
+ 23. m_totrwa       mirror        RBCRWAJ as reported  [AI4Risk: Total_capital_adequacy_ratio]
+ 24. m_intinc_ea    mirror        F4(INTINC) / A4(ERNAST)  [AI4Risk: Interest_income_/_average_interest_earning_assets]
+ 25. m_ibal_4q      mirror        F4(ICHBAL) / A4(ASSET)  [AI4Risk: Interest_income_on_bank_loans_(including_central_banks)]
+ 26. m_othexp_4q    mirror        F4(NONIX - ESAL - EPREMAGG) / A4(ASSET)  [AI4Risk: Other_administrative_expenses]
+ 27. m_lnyield      mirror        F4(ILNLS) / A4(LNLSGR)  [AI4Risk: Interest_income_on_loans_/_Average_gross_customer_loans_&_advances]
+ 28. m_othint_4q    mirror        F4(INTINC - ILNLS - ISC) / A4(ASSET)  [AI4Risk: Other_interest_income]
+ 29. m_taxrate      mirror        F4(ITAX) / F4(NETINC + ITAX)  [AI4Risk: Effective_tax_rate]
+ 30. m_trade_4q     mirror        F4(IGLTRAD) / A4(ASSET)  [AI4Risk: Total_net_trading_income_(losses)_and_fair_value_(FV)_gains_(losses)]
+ 31. m_sav_ta       mirror        (NTRSMMDA + NTRSOTH) / (ASSET)  [AI4Risk: Savings_deposits]
+ 32. m_eq_rwa       mirror        (EQ) / (RWAJT)  [AI4Risk: Total_equity_/_Risk-weighted_assets_(RWAs)]
+ 33. m_netln_g      mirror        LNLSNET_t / LNLSNET_(t-4) - 1  [AI4Risk: Growth_in_net_customer_loans_&_advances]
+ 34. m_secgain_4q   mirror        F4(IGLSEC) / A4(ASSET)  [AI4Risk: Net_gains_(losses)_on_other_securities_(including_FV_through_OCI)]
+ 35. m_dep_fund     mirror        (DEP) / (DEP + FREPP + OTHBOR + SUBND)  [AI4Risk: Customer_deposits_/_Total_funding_excluding_derivatives]
+ 36. m_oprev_4q     mirror        F4(NIM + NONII - ELNATR) / A4(ASSET)  [AI4Risk: Operating_revenue_after_impairments]
+ 37. m_nii_4q       mirror        F4(NIM) / A4(ASSET)  [AI4Risk: Net_interest_income_(expenses)_/_Average_total_assets]
+ 38. m_npa_ln       mirror        (NCLNLS + ORE) / (LNLSGR + ORE)  [AI4Risk: Impaired_loans_+_foreclosed_assets_/_gross_customer_loans_&_advances_+_foreclosed_assets]
+ 39. m_htm_ta       mirror        (SCHA) / (ASSET)  [AI4Risk: Financial_assets:_Held_to_maturity_(HTM)]
+ 40. m_rwa_ta       mirror        (RWAJT) / (ASSET)  [AI4Risk: Risk_weighted_asset_intensity_(RWA_/_Total_Assets)]
+ 41. m_minrisk_ta   mirror        (CHBAL + SCUST + SCAGE) / (ASSET)  [AI4Risk: Minimum_risk_assets]
+ 42. m_ln_dep       mirror        (LNLSGR) / (DEP)  [AI4Risk: Gross_loans_&_advances_to_customers_/_Customer_deposits]
+ 43. m_emp_log      mirror        log(NUMEMP)  [AI4Risk: Number_of_employees]
+ 44. m_nim_ea       mirror        F4(NIM) / A4(ERNAST)  [AI4Risk: Net_interest_margin_(average_interest_earning_assets)]
+ 45. m_ln_depst     mirror        (LNLSNET) / (DEP + FREPP)  [AI4Risk: Loans_&_advances_to_customers_/_Deposits_&_short-term_funding]
+ 46. m_lninc_4q     mirror        F4(ILNLS) / A4(ASSET)  [AI4Risk: Interest_income_on_customer_loans_&_advances]
+ 47. m_othearn_ta   mirror        (ERNAST - LNLSNET) / (ASSET)  [AI4Risk: Total_other_earning_assets]
+ 48. m_eq_liab      mirror        (EQ) / (LIAB)  [AI4Risk: Total_equity_/_Total_liabilities_excluding_hybrid_capital_and_subordinated_liabilities]
+ 49. m_capf_ta      mirror        (EQ + SUBND) / (ASSET)  [AI4Risk: Capital_funds_/_Total_assets]
+ 50. m_grossln_g    mirror        LNLSGR_t / LNLSGR_(t-4) - 1  [AI4Risk: Growth_in_gross_customer_loans_&advances]
+ 51. m_capf_ln      mirror        (EQ + SUBND) / (LNLSNET)  [AI4Risk: Capital_funds_/_Net_loans_&_advances_to_customers]
+ 52. m_time_ta      mirror        (NTRTIME) / (ASSET)  [AI4Risk: Time_deposits]
+ 53. m_nonii_share  mirror        F4(NONII) / F4(NIM + NONII)  [AI4Risk: Non-interest_income_/_Operating_revenues]
+ 54. a_pd30_ln      asset quality (P3LNLS) / (LNLSGR)
+ 55. a_pd90_ln      asset quality (P9LNLS) / (LNLSGR)
+ 56. a_nonacc_ln    asset quality (NALNLS) / (LNLSGR)
+ 57. a_ore_ta       asset quality (ORE) / (ASSET)
+ 58. a_res_ln       asset quality (LNATRES) / (LNLSGR)
+ 59. a_prov_4q      asset quality F4(ELNATR) / A4(LNLSGR)
+ 60. a_chgoff_4q    asset quality F4(DRLNLS) / A4(LNLSGR)
+ 61. a_recov_4q     asset quality F4(CRLNLS) / A4(LNLSGR)
+ 62. a_ncre_re      asset quality (NCRE) / (LNRE)
+ 63. a_prov_nco     asset quality F4(ELNATR) / F4(NTLNLS)
+ 64. l_re_ln        loan mix      (LNRE) / (LNLSGR)
+ 65. l_constr_ln    loan mix      (LNRECONS) / (LNLSGR)
+ 66. l_multi_ln     loan mix      (LNREMULT) / (LNLSGR)
+ 67. l_resi_ln      loan mix      (LNRERES) / (LNLSGR)
+ 68. l_nonres_ln    loan mix      (LNRENRES) / (LNLSGR)
+ 69. l_farmre_ln    loan mix      (LNREAG) / (LNLSGR)
+ 70. l_ci_ln        loan mix      (LNCI) / (LNLSGR)
+ 71. l_consumer_ln  loan mix      (LNCON) / (LNLSGR)
+ 72. l_agri_ln      loan mix      (LNAG) / (LNLSGR)
+ 73. l_card_ln      loan mix      (LNCRCD) / (LNLSGR)
+ 74. l_muni_ln      loan mix      (LNMUNI) / (LNLSGR)
+ 75. l_other_ln     loan mix      (LNOTHER) / (LNLSGR)
+ 76. l_constr_g     loan mix      LNRECONS_t / LNRECONS_(t-4) - 1
+ 77. l_hfs_ta       loan mix      (LNLSSALE) / (ASSET)
+ 78. l_unused_ta    loan mix      (UC) / (ASSET)
+ 79. k_pref_eq      capital       (EQPP) / (EQ)
+ 80. k_intan_ta     capital       (INTAN) / (ASSET)
+ 81. k_div_4q       capital       F4(EQCDIV) / A4(ASSET)
+ 82. k_eq_g         capital       EQ_t / EQ_(t-4) - 1
+ 83. k_sub_ta       capital       (SUBND) / (ASSET)
+ 84. e_eff          earnings      F4(NONIX) / F4(NIM + NONII)
+ 85. e_nonix_4q     earnings      F4(NONIX) / A4(ASSET)
+ 86. e_sal_4q       earnings      F4(ESAL) / A4(ASSET)
+ 87. e_prem_4q      earnings      F4(EPREMAGG) / A4(ASSET)
+ 88. e_nonii_4q     earnings      F4(NONII) / A4(ASSET)
+ 89. e_ptax_4q      earnings      F4(PTAXNETINC) / A4(ASSET)
+ 90. e_prov_nii     earnings      F4(ELNATR) / F4(NIM)
+ 91. e_secyield     earnings      F4(ISC) / A4(SC)
+ 92. e_cof          earnings      F4(EINTEXP) / A4(DEP + FREPP + OTHBOR + SUBND)
+ 93. e_amort_4q     earnings      F4(EAMINTAN) / A4(ASSET)
+ 94. e_tax_4q       earnings      F4(ITAX) / A4(ASSET)
+ 95. e_asset_emp    earnings      log((ASSET) / (NUMEMP))
+ 96. f_bro_dep      funding       (BRO) / (DEP)
+ 97. f_core_ta      funding       (COREDEP) / (ASSET)
+ 98. f_vol_ta       funding       (VOLIAB) / (ASSET)
+ 99. f_nib_dep      funding       (DEPNI) / (DEP)
+100. f_trn_dep      funding       (TRN) / (DEP)
+101. f_jumbo_dep    funding       (NTRTMLG) / (DEP)
+102. f_fhlb_ta      funding       (OTHBFHLB) / (ASSET)
+103. f_unins_dep    funding       (DEPUNA) / (DEP)
+104. f_cash_ta      funding       (CHBAL) / (ASSET)
+105. f_sc_ta        funding       (SC) / (ASSET)
+106. f_frepo_ta     funding       (FREPO) / (ASSET)
+107. f_frepp_ta     funding       (FREPP) / (ASSET)
+108. f_othbor_ta    funding       (OTHBOR) / (ASSET)
+109. f_dep_g        funding       DEP_t / DEP_(t-4) - 1
+110. f_core_g       funding       COREDEP_t / COREDEP_(t-4) - 1
+111. f_ltasset_ta   funding       (ASSTLT) / (ASSET)
+112. s_ust_ta       securities    (SCUST) / (ASSET)
+113. s_agency_ta    securities    (SCAGE) / (ASSET)
+114. s_muni_ta      securities    (SCMUNI) / (ASSET)
+115. s_mbs_ta       securities    (SCMTGBK) / (ASSET)
+116. s_trading_ta   securities    (TRADE) / (ASSET)
+117. o_offices_log  other         log(OFFDOM)
+118. o_premises_ta  other         (BKPREM) / (ASSET)
+119. o_othliab_ta   other         (ALLOTHL) / (ASSET)
+120. o_ibbal_ta     other         (CHBALI) / (ASSET)
+
+6. Selection (plan section 4, made exact). Pooled over the panel bank-quarters of real 2008Q1-2010Q4 only:
+   a. A candidate missing for more than 5% of them is dropped.
+   b. The remaining candidates are walked in the order of section 5, starting with the seven fixed columns as already kept.
+      A candidate whose |Spearman correlation| with any kept column is >= 0.95 (average ranks for ties; rows where both
+      values are present) is dropped, otherwise kept. The walk stops when 63 candidates are kept. If fewer than 63 are kept,
+      the build stops and reports; no rule is changed after the counts are seen.
+   c. For the 63 kept candidates only: values are clipped to their pooled 2008Q1-2010Q4 0.5% and 99.5% quantiles (the same
+      bounds in every quarter); then a missing value is filled with the median of that column over the panel banks of the
+      same quarter (after clipping); a quarter in which the column is missing for every panel bank gets the pooled
+      2008Q1-2010Q4 median, and this is reported. The fixed columns are neither clipped nor filled (the label components,
+      ASSET and the interbank totals are finite for every panel bank by construction).
+   Every step (candidate, missing share, largest |Spearman| and the kept column it is with, kept or dropped; clip bounds;
+   fills per quarter) is written to build_report.json. No statistic of real 2011-2014 enters a, b or c.
+
+7. Column order of nodes/{Q}.csv: index, the seven fixed columns, the 63 kept candidates in the order of section 5,
+   rank_next_quarter, srisk_ratio, srisk_value (both SRISK columns empty). Column names as in sections 4 and 5.

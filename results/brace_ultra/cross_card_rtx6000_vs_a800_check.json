@@ -1,0 +1,43 @@
+{
+  "rtx_host": "adl-gpu3",
+  "rtx_gpu": "Quadro RTX 6000",
+  "reference": "./brace_v4_exp/formal_runs/S/amazon/seed0",
+  "arms": {
+    "BRACE_Ultra__TrainOnly": {
+      "max_test_prob_abs_diff": 0.033829059186353705,
+      "metric_abs_diff": {
+        "auroc": 0.0003138301071693439,
+        "auprc": 0.0012984615201212524,
+        "macro_f1": 0.0006067123935928898,
+        "rec_at_k": 0.003669724770642202
+      }
+    },
+    "BRACE_Ultra__TrainVal": {
+      "max_test_prob_abs_diff": 0.0020625625347390764,
+      "metric_abs_diff": {
+        "auroc": 6.36859293013936e-05,
+        "auprc": 6.123703609550724e-05,
+        "macro_f1": 0.0,
+        "rec_at_k": 0.0
+      }
+    },
+    "Abl_V4Views_TabPFNv2__TrainVal": {
+      "max_test_prob_abs_diff": 0.002062562507080812,
+      "metric_abs_diff": {
+        "auroc": 6.36859293013936e-05,
+        "auprc": 6.123703609550724e-05,
+        "macro_f1": 0.0,
+        "rec_at_k": 0.0
+      }
+    },
+    "Abl_V4Views_LimiX16M__TrainVal": {
+      "max_test_prob_abs_diff": 0.0169146570119168,
+      "metric_abs_diff": {
+        "auroc": 0.00032904396805799596,
+        "auprc": 0.0011678265945780364,
+        "macro_f1": 0.002222133762282863,
+        "rec_at_k": 0.005504587155963359
+      }
+    }
+  }
+}

@@ -1,0 +1,269 @@
+\clearpage
+\appendix
+\renewcommand{\theHsection}{appendix.\Alph{section}}
+\setcounter{table}{0}
+\renewcommand{\thetable}{\Alph{section}\arabic{table}}
+\renewcommand{\theHtable}{\Alph{section}.\arabic{table}}
+\setcounter{equation}{0}
+\renewcommand{\theequation}{\Alph{section}\arabic{equation}}
+\renewcommand{\theHequation}{\Alph{section}.\arabic{equation}}
+
+\section{Exact Component-Nullspace Deflation for Disconnected Graphs}
+\label{app:deflation}
+\setcounter{table}{0}\setcounter{equation}{0}
+Let $\mathcal{G} = (\mathcal{V}, \{\mathcal{E}_r\}_{r=1}^R)$ be an undirected union graph with self-loops $\tilde{A} = A_{\mathrm{sym}} + I$, node degrees $\tilde{d}_v = d_v + 1$, and normalized Laplacian $\tilde{L} = I - \tilde{D}^{-1/2}\tilde{A}\tilde{D}^{-1/2}$. If $\mathcal{G}$ decomposes into $C_{\mathrm{comp}}$ connected components ($C_{\mathrm{comp}} = 1$ on Amazon, $4$ on T-Finance, $26$ on YelpChi, and $3{,}437$ on T-Social), then $\tilde{L}$ possesses an exact $C_{\mathrm{comp}}$-dimensional zero eigenspace ($\lambda = 0$) spanned by the analytically known degree-scaled orthonormal indicator matrix $U_0 \in \mathbb{R}^{|\mathcal{V}| \times C_{\mathrm{comp}}}$:
+\begin{equation}
+(u_c)_v = \sqrt{\frac{\tilde{d}_v}{\sum_{j \in c} \tilde{d}_j}}\,\mathbb{I}[v \in c], \qquad c \in \{1, \dots, C_{\mathrm{comp}}\}.
+\end{equation}
+Equivalently, the shifted positive semi-definite operator $M = 2I - \tilde{L} \succeq 0$ attains its maximum eigenvalue $\mu = 2$ with multiplicity $C_{\mathrm{comp}}$. Calling \texttt{eigsh(M, k=17,} \texttt{which="LA")} and slicing \texttt{[1:17]} skips one zero mode, leaving $\min(C_{\mathrm{comp}}, 17) - 1$ trivial zero modes in the 16-column slice (all 16 columns on YelpChi and T-Social, and 3 of 16 on T-Finance) and aliasing near-zero Ritz vectors under finite Lanczos tolerances (\texttt{tol=1e-4}).
+
+\textbf{BRACE-Ultra} applies the exact orthogonal deflation operator
+\begin{equation}
+M_\perp \mathbf{z} = M\mathbf{z} - 2 U_0 (U_0^\top \mathbf{z}),
+\end{equation}
+mapping $\mathrm{span}(U_0)$ to $0$ while leaving every non-trivial eigenvector ($\mu_j < 2$) invariant. Running Lanczos (\texttt{eigsh}$(M_\perp, k{=}16, \texttt{which="LA"})$) recovers the 16 lowest nonzero Laplacian eigenvectors ($\min \lambda = 1.137\times 10^{-5}$ on T-Social, $4.764\times 10^{-3}$ on YelpChi) with deterministic sign fixing (largest-magnitude coordinate positive).
+
+\section{Four-View Feature Schemas and Bank Exposure Views}
+\label{app:schemas}
+\setcounter{table}{0}\setcounter{equation}{0}
+Let $d$ denote the raw node attribute dimension, $R$ the number of edge relations, and $I_R = \mathbb{I}[R > 1]$. All four node views in Table~\ref{tab:app_views} are strictly label-free and mask-free. On Protocol~B, the unscreened \texttt{12c} pool is the symmetric $3 \times 4$ Cartesian product of (\texttt{TabPFN v2}, \texttt{TabPFN-2.5}, \texttt{LimiX-16M}) $\times$ (\texttt{ego}, \texttt{rel-lowpass}, \texttt{spec-wavelet}, \texttt{joint-fusion}) with single-pass full-context inference; \texttt{16c} appends the four $\ell_2$ logistic regression views. On Protocol~S, the 10-TFM pool selected on \texttt{S-val} (disjoint from \texttt{S-test}) retains \texttt{TabPFN v2} on all four views plus \texttt{TabPFN-2.5} and \texttt{LimiX-16M} on \texttt{rel-lowpass}, \texttt{spec-wavelet}, and \texttt{joint-fusion}. On 2016--2022 bank panels (2023 and FDIC sealed), \textbf{BRACE-Ultra-Bank} combines row-normalized counterparty momentum $P_{\mathrm{lend}}(\mathbf{e}_{y_{t-1}} - \mathbf{e}_{y_{t-2}})$ and $P_{\mathrm{borrow}}(\mathbf{e}_{y_{t-1}} - \mathbf{e}_{y_{t-2}})$ with symmetrized $\log(1+|W|)$ $C{=}2$ Beta wavelets and deflated \texttt{LapPE}$(k{=}8)$ under $[-1,1]$ cross-sectional rank scaling to form \texttt{net-sl} ($150\mathrm{d}$) and \texttt{net-hssl} ($135\mathrm{d}$).
+
+\begin{table}[!htbp]
+\centering
+\caption{Label-free four-view feature schemas in BRACE-Ultra across the four GAD benchmarks.}
+\label{tab:app_views}
+\renewcommand{\arraystretch}{1.05}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcp{7.4cm}@{}}
+\toprule
+View & Dimension Formula & Cols (Amz / Yelp / TFin / TSoc) & Operators Included \\
+\midrule
+\texttt{ego} & $d$ & $25 / 32 / 10 / 10$ & Raw node attributes $\mathbf{X}$. \\
+\texttt{rel-lowpass} & $(4R + 4)d + 2R$ & $406 / 518 / 82 / 82$ & $\mathbf{X}$; per-relation log in/out degrees, 1-hop mean $\boldsymbol{\mu}_{i,r}$, std, max, and ego residual $\mathbf{x}_i - \boldsymbol{\mu}_{i,r}$; union 2-hop mean; 1/2-hop self-loop SAGE means. \\
+\texttt{spec-wavelet} & $(5 + 2R I_R)d + 39 + 4R I_R$ & $326 / 403 / 89 / 89$ & $\mathbf{X}$; 3-SpMM $C{=}3$ Beta wavelets $\mathcal{W}_{p,3-p}(\tilde{L})\mathbf{X}$ ($p \in \{0..3\}$); per-relation $C{=}2$ band/high-pass wavelets when $R{>}1$; PageRank at $\alpha \in \{0.50, 0.85, 0.95\}$; exact $\mathrm{diag}(P^2)$; ego density; component-deflated \texttt{LapPE}$(k{=}16)$. \\
+\texttt{joint-fusion} & $(6 + 2R)d + 39 + 4R I_R \le 450$ & $351 / 435 / 119 / 119$ & Concatenation of $\mathbf{X}$, 2-hop SAGE mean, per-relation $\boldsymbol{\mu}_{i,r}$ and $\mathbf{x}_i - \boldsymbol{\mu}_{i,r}$, union $C{=}3$ Beta wavelets, structural statistics, and deflated \texttt{LapPE}$(k{=}16)$. \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\FloatBarrier
+\section{Complete GAD Baseline Breakdown, Protocol Alignment, and Reproduction Verification}
+\label{app:gad}
+\setcounter{table}{0}\setcounter{equation}{0}
+All locally executed GAD runs are independently verified by a second-path script against frozen \texttt{experiments/gad/metrics.py} (\texttt{SHA256 = fa3e631cd60d...}, $\max|\Delta| = 0.0$). Across model families on the four benchmarks:
+(1)~\emph{Graph-free tabular \& tree learners} (\texttt{MLP}, \texttt{KNN}, \texttt{SVM}, \texttt{RF}, \texttt{XGBoost}, \texttt{XGBOD}, \texttt{NA}) achieve strong accuracy on attribute-rich Amazon ($81.90\%$--$85.60\%$ B AUPRC), but drop to $3.60\%$--$7.00\%$ AUPRC on 5.78M-node T-Social ($6.12\%$ under S \texttt{MLP}) and cap at $19.30\%$--$27.40\%$ on camouflaged YelpChi.
+(2)~\emph{Tree-graph hybrids} (\texttt{RF-Graph}, \texttt{XGB-Graph}, \texttt{BGNN}) lift T-Finance ($78.30\%$--$81.10\%$) and T-Social ($40.60\%$--$58.20\%$; \texttt{XGB-Graph} leads single GADBench models at $84.68 / 57.03$ Mean), yet homogeneous aggregation stalls at $17.60\%$--$24.80\%$ on YelpChi.
+(3)~\emph{Homophilous GNNs} (\texttt{GCN}, \texttt{SGC}, \texttt{GIN}, \texttt{GraphSAGE}, \texttt{GAT}, \texttt{GATv2}, \texttt{GT}, \texttt{PNA}) suffer severe over-smoothing on heterophilous fraud links, causing \texttt{GCN} ($32.80\% / 16.40\%$ B AUPRC) to trail a graph-free \texttt{MLP} on both Amazon and YelpChi.
+(4)~\emph{Spectral, heterophilous \& fraud GNNs} (\texttt{BernNet}, \texttt{AMNet}, \texttt{BWGNN}, \texttt{GHRN}, \texttt{GAS}, \texttt{DCI}, \texttt{PC-GNN}, \texttt{GAT-sep}, \texttt{CARE-GNN}, \texttt{GraphConsis}, \texttt{H2-FDetector}, \texttt{GDN}, \texttt{GAGA}, \texttt{GTAN}, \texttt{DGA-GNN}, \texttt{DiG-In-GNN}, \texttt{ConsisGAD}, \texttt{SpaceGNN}) and agentic \texttt{SignGAD} recover relational/band-pass signals on T-Finance ($77.79\%$--$86.63\%$ S AUPRC) and YelpChi (\texttt{ConsisGAD} $47.33\%$ S, \texttt{SignGAD} $38.13\%$ B / $44.48\%$ S), while \texttt{SpaceGNN} reaches $58.99\%$--$61.14\%$ (B) / $70.93\%$ (S) on T-Social, yet still hit OOM/TLE (\texttt{CARE-GNN}, \texttt{GraphConsis}, \texttt{H2-FDetector}, \texttt{DiG-In-GNN} on T-Social), overfit scarce labels (\texttt{DGA-GNN} $51.16\%$ B / $29.01\%$ S on Amazon), or trail TFM priors by $16$--$30+$ AUPRC points on T-Social.
+(5)~\emph{Single-backbone graph-flattened TFMs (\texttt{TFM4GAD}) vs.\ \textbf{BRACE-Ultra}}: \texttt{TFM4GAD} lifts T-Social to $83.26\%$--$87.27\%$ (B) and $90.22\%$--$92.20\%$ (S) AUPRC, but collapses YelpChi's $R{=}3$ relations ($30.72\%$--$31.96\%$ B AUPRC), seesaws across backbones (\texttt{LimiX-16M} $62.43\%$ S/Amazon; \texttt{TabPFN-2.5} $79.52\%$ B/T-Finance), and leaves $3{,}437$ component zero modes un-deflated on T-Social.
+
+\textbf{Unpacking \texttt{GADBench max} and Protocol~B alignment (Table~\ref{tab:app_gad_b}):}
+In main-text Table~\ref{tab:gad}(a), \texttt{GADBench max} ($95.20/85.60$, $69.30/27.40$, $95.00/81.10$, $93.60/58.20$; Mean $88.28/63.08$) is the \emph{columnwise per-dataset, per-metric maximum} across all 25 individual baselines in GADBench Table~11 (Amazon: \texttt{XGBOD} $95.20$ ROC / \texttt{NA} $85.60$ PRC; YelpChi: \texttt{NA} $69.30$ ROC / \texttt{RF} $27.40$ PRC; T-Finance: \texttt{RF-Graph} $95.00/81.10$; T-Social: \texttt{BGNN} $93.60/58.20$). All our Protocol~B runs use the exact same published mask columns $10..19$ (\texttt{col = 10 + seed}, verified by SHA256), including our locally executed 10-split runs of \texttt{DGA-GNN}, \texttt{GTAN}, \texttt{SpaceGNN}, \texttt{ConsisGAD}, and \texttt{SignGAD}. Even under collapsed homogeneous inputs matching GADBench Table~11 (\texttt{BRACE-Ultra HomoCollapse}: $96.47/87.54$ on Amazon, $72.68/34.21$ on YelpChi, Mean $90.49/73.35$), \texttt{BRACE-Ultra} surpasses every individual GADBench baseline and the \texttt{GADBench max} envelope.
+
+\begin{table}[!htbp]
+\centering
+\caption{Complete Protocol~B comparison across the 10 official GADBench splits (\texttt{cols 10..19}; \texttt{AUROC$\pm$std / AUPRC$\pm$std}, $\%$; \textsuperscript{p}published TFM4GAD Table~2 cell; \textsuperscript{\S}S-val reference pool).}
+\label{tab:app_gad_b}
+\renewcommand{\arraystretch}{0.90}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Method & Val & Amazon & YelpChi & T-Finance & T-Social & 4-Graph Mean \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{(a) GADBench Table 11 individual baselines (10 official splits cols 10..19, 100 train + 100 val, homo input)}} \\
+MLP & 100 & 92.20$\pm$2.30 / 83.00$\pm$1.60 & 64.70$\pm$3.20 / 23.60$\pm$2.30 & 89.90$\pm$1.40 / 53.40$\pm$13.90 & 59.10$\pm$5.20 / 3.90$\pm$0.80 & 76.48 / 40.98 \\
+KNN & 100 & 89.50$\pm$0.90 / 76.20$\pm$1.20 & 60.30$\pm$3.30 / 19.30$\pm$1.70 & 87.70$\pm$0.90 / 49.10$\pm$6.50 & 56.90$\pm$2.80 / 3.80$\pm$0.40 & 73.60 / 37.10 \\
+SVM & 100 & 89.40$\pm$4.70 / 62.20$\pm$21.50 & 65.80$\pm$3.00 / 25.60$\pm$2.00 & 83.40$\pm$9.90 / 20.60$\pm$10.80 & 57.60$\pm$5.40 / 3.60$\pm$0.60 & 74.05 / 28.00 \\
+RF & 100 & 94.90$\pm$0.80 / 81.90$\pm$4.20 & 68.00$\pm$3.80 / 27.40$\pm$3.50 & 93.00$\pm$0.90 / 74.90$\pm$1.50 & 67.30$\pm$3.60 / 7.00$\pm$1.30 & 80.80 / 47.80 \\
+XGBoost & 100 & 94.20$\pm$1.00 / 84.00$\pm$1.80 & 67.00$\pm$5.10 / 26.40$\pm$4.20 & 92.40$\pm$1.10 / 70.90$\pm$5.00 & 65.70$\pm$2.80 / 6.10$\pm$1.30 & 79.83 / 46.85 \\
+XGBOD & 100 & 95.20$\pm$0.80 / 85.00$\pm$3.20 & 66.80$\pm$5.20 / 26.80$\pm$3.80 & 92.50$\pm$1.00 / 70.30$\pm$4.40 & 61.00$\pm$4.60 / 4.80$\pm$1.00 & 78.88 / 46.73 \\
+NA & 100 & 94.90$\pm$1.30 / 85.60$\pm$1.60 & 69.30$\pm$3.60 / 27.30$\pm$3.80 & 92.00$\pm$1.20 / 73.90$\pm$1.50 & 64.90$\pm$3.10 / 6.40$\pm$1.30 & 80.28 / 48.30 \\
+GCN & 100 & 82.00$\pm$0.30 / 32.80$\pm$1.20 & 51.20$\pm$3.70 / 16.40$\pm$2.60 & 88.30$\pm$2.50 / 60.50$\pm$10.80 & 71.60$\pm$10.40 / 8.40$\pm$3.80 & 73.28 / 29.53 \\
+SGC & 100 & 80.20$\pm$1.50 / 29.50$\pm$2.60 & 51.10$\pm$2.90 / 16.10$\pm$1.90 & 74.50$\pm$12.30 / 31.30$\pm$18.60 & 64.80$\pm$5.60 / 4.70$\pm$1.10 & 67.65 / 20.40 \\
+GIN & 100 & 91.60$\pm$1.70 / 75.40$\pm$4.30 & 62.90$\pm$7.30 / 23.70$\pm$5.40 & 84.50$\pm$4.50 / 44.80$\pm$7.10 & 70.40$\pm$7.40 / 6.20$\pm$1.70 & 77.35 / 37.53 \\
+GraphSAGE & 100 & 81.40$\pm$2.00 / 42.50$\pm$6.10 & 58.90$\pm$4.30 / 20.90$\pm$3.50 & 68.90$\pm$5.50 / 11.70$\pm$5.20 & 72.00$\pm$2.90 / 7.80$\pm$1.30 & 70.30 / 20.73 \\
+GAT & 100 & 92.40$\pm$1.90 / 81.60$\pm$1.70 & 65.60$\pm$4.00 / 25.00$\pm$2.90 & 85.00$\pm$4.50 / 28.90$\pm$8.60 & 75.40$\pm$4.80 / 9.20$\pm$2.00 & 79.60 / 36.18 \\
+GT & 100 & 88.60$\pm$2.20 / 71.60$\pm$5.50 & 64.50$\pm$4.30 / 23.70$\pm$3.00 & 73.50$\pm$7.20 / 17.20$\pm$10.90 & 71.40$\pm$2.10 / 8.60$\pm$1.50 & 74.50 / 30.28 \\
+PNA & 100 & 79.10$\pm$2.90 / 34.60$\pm$3.80 & 53.20$\pm$5.50 / 16.80$\pm$2.70 & 78.40$\pm$9.70 / 27.40$\pm$9.70 & 84.40$\pm$3.50 / 22.80$\pm$5.50 & 73.78 / 25.40 \\
+BGNN & 100 & 83.70$\pm$2.50 / 39.00$\pm$5.90 & 54.40$\pm$1.20 / 17.60$\pm$1.30 & 93.70$\pm$0.70 / 75.80$\pm$2.20 & 93.60$\pm$1.40 / 58.20$\pm$14.60 & 81.35 / 47.65 \\
+GAS & 100 & 91.60$\pm$1.90 / 80.70$\pm$1.70 & 61.10$\pm$5.20 / 21.70$\pm$3.30 & 88.70$\pm$1.10 / 45.70$\pm$13.40 & 72.10$\pm$8.80 / 8.60$\pm$2.40 & 78.38 / 39.18 \\
+BernNet & 100 & 92.10$\pm$2.40 / 81.20$\pm$2.40 & 65.00$\pm$3.70 / 23.90$\pm$2.70 & 91.20$\pm$1.00 / 51.80$\pm$12.40 & 59.80$\pm$6.30 / 4.20$\pm$1.20 & 77.03 / 40.28 \\
+AMNet & 100 & 92.80$\pm$2.10 / 82.40$\pm$2.20 & 64.80$\pm$5.20 / 23.90$\pm$3.50 & 92.60$\pm$0.90 / 60.20$\pm$8.20 & 53.70$\pm$3.40 / 3.10$\pm$0.30 & 75.98 / 42.40 \\
+BWGNN & 100 & 91.80$\pm$2.30 / 81.70$\pm$2.20 & 64.30$\pm$3.40 / 23.70$\pm$2.90 & 92.10$\pm$2.70 / 60.90$\pm$13.80 & 77.50$\pm$4.30 / 15.90$\pm$6.20 & 81.43 / 45.55 \\
+GHRN & 100 & 90.90$\pm$1.90 / 80.70$\pm$1.70 & 64.50$\pm$3.10 / 23.80$\pm$2.80 & 92.60$\pm$0.70 / 63.40$\pm$10.40 & 78.70$\pm$3.00 / 16.20$\pm$4.60 & 81.68 / 46.03 \\
+PCGNN & 100 & 93.20$\pm$1.20 / 81.90$\pm$1.90 & 65.10$\pm$4.80 / 25.00$\pm$3.50 & 92.00$\pm$1.10 / 58.10$\pm$11.30 & 69.10$\pm$2.40 / 8.00$\pm$1.60 & 79.85 / 43.25 \\
+DCI & 100 & 89.40$\pm$3.00 / 72.50$\pm$7.90 & 64.10$\pm$5.30 / 24.00$\pm$4.80 & 88.00$\pm$3.20 / 51.00$\pm$7.20 & 74.20$\pm$3.30 / 7.40$\pm$2.50 & 78.93 / 38.73 \\
+RF-Graph & 100 & 92.50$\pm$1.30 / 70.70$\pm$5.10 & 61.60$\pm$2.70 / 23.60$\pm$2.50 & 95.00$\pm$0.70 / 81.10$\pm$2.70 & 88.60$\pm$1.60 / 51.30$\pm$6.20 & 84.43 / 56.68 \\
+XGB-Graph & 100 & 94.70$\pm$0.90 / 84.40$\pm$1.10 & 64.00$\pm$3.50 / 24.80$\pm$3.10 & 94.80$\pm$0.60 / 78.30$\pm$3.10 & 85.20$\pm$1.80 / 40.60$\pm$7.60 & 84.68 / 57.03 \\
+GAT-sep & 100 & 91.40$\pm$2.40 / 80.90$\pm$2.60 & 65.00$\pm$4.50 / 24.40$\pm$3.70 & 86.30$\pm$3.90 / 34.20$\pm$10.10 & 74.50$\pm$3.70 / 10.40$\pm$1.90 & 79.30 / 37.48 \\
+\addlinespace[1.5pt]
+GADBench max (col.\ envelope) & 100 & 95.20$\pm$0.80 / 85.60$\pm$1.60 & 69.30$\pm$3.60 / 27.40$\pm$3.50 & 95.00$\pm$0.70 / 81.10$\pm$2.70 & 93.60$\pm$1.40 / 58.20$\pm$14.60 & 88.28 / 63.08 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{(b) Specialized GAD baselines \& reproduced TFM4GAD on the same 10 GADBench splits}} \\
+ConsisGAD (pub.\ Tab.\ 2) & 100 & 92.31$\pm$2.16 / 78.68$\pm$5.65 & 66.08$\pm$3.80 / 25.85$\pm$2.93 & 94.31$\pm$0.76 / 79.68$\pm$4.73 & 93.07$\pm$1.90 / 41.29$\pm$4.97 & 86.44 / 56.38 \\
+SpaceGNN (pub.\ Tab.\ 2) & 100 & 91.08$\pm$2.50 / 81.14$\pm$2.29 & 66.81$\pm$2.75 / 25.73$\pm$2.35 & 93.41$\pm$0.96 / 81.03$\pm$3.46 & 94.72$\pm$0.65 / 58.99$\pm$5.69 & 86.51 / 61.72 \\
+DGA-GNN (local) & 100 & 84.29$\pm$2.51 / 51.16$\pm$6.79 & 57.63$\pm$5.84 / 18.65$\pm$3.42 & 92.73$\pm$1.28 / 74.71$\pm$5.88 & 78.73$\pm$4.19 / 10.57$\pm$3.36 & 78.34 / 38.77 \\
+GTAN (local) & 100 & 89.80$\pm$3.04 / 76.54$\pm$7.50 & 64.69$\pm$4.60 / 24.90$\pm$3.87 & 94.24$\pm$0.67 / 80.53$\pm$3.86 & 82.66$\pm$4.23 / 21.85$\pm$6.00 & 82.85 / 50.96 \\
+SpaceGNN (local) & 100 & 92.01$\pm$0.85 / 82.01$\pm$1.45 & 64.82$\pm$3.29 / 24.22$\pm$2.32 & 92.97$\pm$1.46 / 80.30$\pm$3.98 & 92.27$\pm$1.59 / 61.14$\pm$7.89 & 85.52 / 61.92 \\
+ConsisGAD (local) & 100 & 93.06$\pm$1.52 / 80.45$\pm$3.89 & 74.15$\pm$4.16 / 32.50$\pm$5.02 & 94.16$\pm$1.42 / 78.93$\pm$7.85 & 92.95$\pm$1.77 / 41.56$\pm$10.25 & 88.58 / 58.36 \\
+SignGAD (\texttt{refit\_off}, ours) & 100 & 93.79$\pm$1.02 / 72.61$\pm$4.63 & 75.53$\pm$4.17 / 38.13$\pm$4.82 & 92.46$\pm$0.82 / 76.85$\pm$2.94 & 93.61$\pm$0.69 / 56.08$\pm$5.31 & 88.85 / 60.92 \\
+TFM4GAD-LimiX-2M & 0 & 95.65$\pm$1.32 / 83.67$\pm$5.47 & 70.76$\pm$4.58 / 31.85$\pm$5.11 & 95.69$\pm$0.44 / 83.47$\pm$2.77 & 96.44$\pm$1.01 / 83.26$\pm$4.33\textsuperscript{p} & 89.63 / 70.56 \\
+TFM4GAD-TabPFNv2 & 0 & 95.90$\pm$1.09 / 86.63$\pm$2.09 & 70.95$\pm$5.04 / 30.74$\pm$5.06 & 95.41$\pm$0.70 / 82.70$\pm$2.86 & 96.93$\pm$0.60 / 86.14$\pm$3.08\textsuperscript{p} & 89.80 / 71.55 \\
+TFM4GAD-TabPFNv2.5 & 0 & 96.13$\pm$1.04 / 87.25$\pm$1.70 & 71.65$\pm$3.67 / 31.70$\pm$4.11 & 94.46$\pm$1.09 / 79.52$\pm$3.47 & 97.17$\pm$0.57 / 87.27$\pm$2.61 & 89.85 / 71.43 \\
+TFM4GAD-LimiX-16M & 0 & 96.14$\pm$1.08 / 85.49$\pm$4.47 & 70.52$\pm$5.24 / 31.48$\pm$5.54 & 95.96$\pm$0.43 / 84.83$\pm$1.75 & 96.98$\pm$0.66 / 87.01$\pm$2.30 & 89.90 / 72.20 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{(c) BRACE and BRACE-Ultra (same cols 10..19 masks; HomoCollapse matches GADBench homo input on Amazon/YelpChi)}} \\
+BRACE-Ultra (HomoCollapse, 10-TFM) & 100 & 96.47$\pm$1.02 / 87.54$\pm$2.53 & 72.68$\pm$3.66 / 34.21$\pm$4.68 & 95.72$\pm$0.58 / 83.95$\pm$2.04 & 97.08$\pm$0.51 / 87.69$\pm$3.15 & 90.49 / 73.35 \\
+BRACE ($\mathrm{C0}$, S-val ref\textsuperscript{\S}) & 100 & 96.58$\pm$0.92 / 87.93$\pm$2.29 & 79.34$\pm$1.48 / 42.54$\pm$3.89 & 94.86$\pm$0.75 / 80.66$\pm$1.78 & 94.73$\pm$0.65 / 54.15$\pm$7.31 & 91.38 / 66.32 \\
+\textbf{BRACE-Ultra (12c, TO)} & 0 & 96.23$\pm$0.82 / 86.98$\pm$1.75 & 80.84$\pm$2.39 / 44.69$\pm$5.83 & 95.49$\pm$0.68 / 83.11$\pm$2.22 & 96.80$\pm$0.82 / 85.45$\pm$5.80 & \textbf{92.34 / 75.06} \\
+BRACE-Ultra (16c, TO) & 0 & 96.13$\pm$0.91 / 86.85$\pm$2.16 & 80.35$\pm$2.57 / 43.97$\pm$5.68 & 95.49$\pm$0.68 / 83.11$\pm$2.22 & 96.83$\pm$0.76 / 86.10$\pm$4.50 & 92.20 / 75.01 \\
+BRACE-Ultra (10-TFM ref, TO) & 0 & 96.22$\pm$0.85 / 87.01$\pm$1.91 & 81.06$\pm$2.61 / 44.79$\pm$6.13 & 95.41$\pm$0.68 / 82.73$\pm$2.51 & 96.81$\pm$0.82 / 85.48$\pm$5.72 & 92.38 / 75.00 \\
+\textbf{BRACE-Ultra (12c)} & 100 & 96.45$\pm$0.81 / 87.51$\pm$1.80 & 81.35$\pm$2.09 / 45.58$\pm$5.39 & 95.73$\pm$0.59 / 84.06$\pm$2.06 & 97.06$\pm$0.53 / 87.68$\pm$3.15 & \textbf{92.65 / 76.21} \\
+BRACE-Ultra (16c) & 100 & 96.45$\pm$0.75 / 87.49$\pm$1.85 & 81.36$\pm$2.16 / 45.81$\pm$5.34 & 95.69$\pm$0.58 / 84.09$\pm$2.05 & 96.99$\pm$0.62 / 87.73$\pm$2.99 & 92.62 / 76.28 \\
+BRACE-Ultra (10-TFM ref) & 100 & 96.42$\pm$0.83 / 87.72$\pm$1.70 & 81.42$\pm$2.10 / 45.53$\pm$5.42 & 95.72$\pm$0.58 / 83.95$\pm$2.04 & 97.08$\pm$0.51 / 87.69$\pm$3.15 & 92.66 / 76.22 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\textbf{\texttt{TFM4GAD} reproduction alignment and upstream commit forensics (Table~\ref{tab:app_tfm_repro}):}
+Across all 14 reproduced 10-split cells ($\mathrm{ddof}{=}0$ std first to match upstream script, sample $\mathrm{ddof}{=}1$ std in parentheses), every mean aligns with published \texttt{TFM4GAD} Table~2 within $0.00$--$0.13$ percentage points. Upstream commit \texttt{4bb8a51} runs \texttt{randomized\_svd(L, n\_components=k+1)} when $n > 100{,}000$ (T-Social), extracting \emph{highest-frequency} modes ($\sigma \in [1.80, 1.82]$), while \texttt{PR~\#1} (\texttt{5bb1367}) calls \texttt{eigsh(2*I - L, k=k+1, which="LA", tol=1e-4)} and slices \texttt{[:, 1:k+1]} without deflating the $C_{\mathrm{comp}} = 3{,}437$ component zero modes ($\mu = 2$).
+
+\begin{table}[!htbp]
+\centering
+\caption{Cell-by-cell Protocol~B reproduction alignment against published \texttt{TFM4GAD} Table~2 across 10 official splits ($\%$; reproduced $\mathrm{ddof}{=}0$ std with $\mathrm{ddof}{=}1$ in parentheses).}
+\label{tab:app_tfm_repro}
+\renewcommand{\arraystretch}{0.94}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+Dataset & Backbone & Repro.\ AUROC & Pub.\ AUROC & $\Delta$ROC & Repro.\ AUPRC & Pub.\ AUPRC & $\Delta$PRC \\
+\midrule
+Amazon & LimiX-2M & 95.65$\pm$1.25 (1.32) & 95.65$\pm$1.25 & +0.00 & 83.67$\pm$5.19 (5.47) & 83.67$\pm$5.19 & +0.00 \\
+Amazon & LimiX-16M & 96.14$\pm$1.02 (1.08) & 96.14$\pm$1.02 & -0.00 & 85.49$\pm$4.24 (4.47) & 85.50$\pm$4.24 & -0.01 \\
+Amazon & TabPFNv2 & 95.90$\pm$1.03 (1.09) & 95.94$\pm$1.03 & -0.04 & 86.63$\pm$1.99 (2.09) & 86.76$\pm$1.91 & -0.13 \\
+Amazon & TabPFNv2.5 & 96.13$\pm$0.99 (1.04) & 96.12$\pm$0.99 & +0.01 & 87.25$\pm$1.62 (1.70) & 87.28$\pm$1.61 & -0.03 \\
+YelpChi & LimiX-2M & 70.76$\pm$4.34 (4.58) & 70.83$\pm$4.36 & -0.07 & 31.85$\pm$4.85 (5.11) & 31.96$\pm$4.88 & -0.11 \\
+YelpChi & LimiX-16M & 70.52$\pm$4.97 (5.24) & 70.54$\pm$4.93 & -0.02 & 31.48$\pm$5.25 (5.54) & 31.57$\pm$5.16 & -0.09 \\
+YelpChi & TabPFNv2 & 70.95$\pm$4.78 (5.04) & 70.91$\pm$4.92 & +0.04 & 30.74$\pm$4.80 (5.06) & 30.72$\pm$4.89 & +0.02 \\
+YelpChi & TabPFNv2.5 & 71.65$\pm$3.48 (3.67) & 71.64$\pm$3.62 & +0.01 & 31.70$\pm$3.89 (4.11) & 31.69$\pm$4.13 & +0.01 \\
+T-Finance & LimiX-2M & 95.69$\pm$0.42 (0.44) & 95.69$\pm$0.40 & -0.00 & 83.47$\pm$2.62 (2.77) & 83.49$\pm$2.66 & -0.02 \\
+T-Finance & LimiX-16M & 95.96$\pm$0.40 (0.43) & 96.01$\pm$0.40 & -0.05 & 84.83$\pm$1.66 (1.75) & 84.92$\pm$1.63 & -0.09 \\
+T-Finance & TabPFNv2 & 95.41$\pm$0.67 (0.70) & 95.38$\pm$0.66 & +0.03 & 82.70$\pm$2.72 (2.86) & 82.75$\pm$2.75 & -0.05 \\
+T-Finance & TabPFNv2.5 & 94.46$\pm$1.04 (1.09) & 94.52$\pm$1.04 & -0.06 & 79.52$\pm$3.29 (3.47) & 79.55$\pm$3.37 & -0.03 \\
+T-Social & LimiX-16M & 96.98$\pm$0.63 (0.66) & 96.98$\pm$0.63 & -0.00 & 87.01$\pm$2.18 (2.30) & 87.01$\pm$2.18 & -0.00 \\
+T-Social & TabPFNv2.5 & 97.17$\pm$0.54 (0.57) & 97.16$\pm$0.56 & +0.01 & 87.27$\pm$2.48 (2.61) & 87.19$\pm$2.48 & +0.08 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\textbf{Complete Protocol~S and Protocol~G baseline alignment (Tables~\ref{tab:app_gad_s}--\ref{tab:app_gad_g}):}
+Table~\ref{tab:app_gad_s} pairs all 18 baselines reported in ConsisGAD Tables~1--2 with our 19 locally executed and second-path verified series on the exact pinned stratified split ($1\%$ train on Amazon/YelpChi/T-Finance, $0.01\%$ on T-Social; $33\%$ val, $67\%$ disjoint S-test), confirming close reproduction alignment on shared architectures (\texttt{MLP}, \texttt{GCN}, \texttt{GIN}, \texttt{GraphSAGE}, \texttt{GAT}, \texttt{GATv2}, \texttt{ConsisGAD(GNN)}, \texttt{ConsisGAD}) and extending the exact same split to \texttt{GTAN}, \texttt{DGA-GNN}, \texttt{DiG-In-GNN}, \texttt{SpaceGNN}, \texttt{SignGAD}, and \texttt{TFM4GAD}. Table~\ref{tab:app_gad_g} reports Protocol~G (10 seeds under SignGAD's $1\%/49.5\%/49.5\%$ refit split), where both \texttt{BRACE ($\mathrm{C4}$)} and \texttt{BRACE-Ultra (+RefitLabel)} outperform \texttt{GTAN}, \texttt{ConsisGAD}, \texttt{DGA-GNN} (in 3 of 4 graphs and 4-Graph Mean), and published full \texttt{SignGAD} across all four datasets, while label-free \texttt{BRACE-Ultra (10-TFM / 12c)} already surpasses \texttt{SignGAD} in Macro-F1 on all four graphs (and AUROC on 3 of 4 graphs plus 4-Graph Mean) without refit-neighbor labels.
+
+\begin{table}[!htbp]
+\centering
+\caption{Complete Protocol~S comparison on the pinned split (5 seeds, disjoint S-test, \texttt{AUROC$\pm$std / AUPRC$\pm$std}, $\%$): (a)~published ConsisGAD Tables~1--2 baselines and (b)~our locally executed \& verified runs (\textsuperscript{u}$n{=}4$, seed~4 hit upstream empty-positive-batch \texttt{NaN}; on T-Social, 4 seeds hit 24h TLE and seed~1 hit empty-batch \texttt{NaN}).}
+\label{tab:app_gad_s}
+\renewcommand{\arraystretch}{0.90}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}llccccc@{}}
+\toprule
+Method & Val & Amazon & YelpChi & T-Finance & T-Social & 4-Graph Mean \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{(a) Published ConsisGAD Tables 1--2 reference baselines on the pinned split (5 seeds)}} \\
+MLP (pub.) & 33\% & 92.39$\pm$0.72 / 79.37$\pm$1.83 & 72.18$\pm$0.39 / 31.09$\pm$0.52 & 92.17$\pm$0.64 / 52.79$\pm$5.41 & 66.95$\pm$0.71 / 6.00$\pm$0.33 & 80.92 / 42.31 \\
+GCN (pub.) & 33\% & 87.34$\pm$0.59 / 48.06$\pm$2.73 & 54.65$\pm$0.53 / 17.07$\pm$0.44 & 89.29$\pm$0.19 / 53.94$\pm$3.22 & 83.30$\pm$1.60 / 23.79$\pm$2.43 & 78.65 / 35.72 \\
+GraphSAGE (pub.) & 33\% & 90.12$\pm$0.48 / 73.17$\pm$4.65 & 73.70$\pm$0.52 / 34.57$\pm$0.78 & 89.42$\pm$1.36 / 49.08$\pm$6.34 & 71.45$\pm$2.24 / 8.73$\pm$0.91 & 81.17 / 41.39 \\
+GAT (pub.) & 33\% & 80.74$\pm$3.64 / 45.46$\pm$11.09 & 70.14$\pm$1.91 / 28.90$\pm$1.98 & 87.40$\pm$4.41 / 45.60$\pm$14.62 & 73.46$\pm$3.32 / 13.47$\pm$2.83 & 77.94 / 33.36 \\
+GIN (pub.) & 33\% & 84.35$\pm$0.75 / 39.96$\pm$2.00 & 56.98$\pm$0.82 / 18.34$\pm$0.64 & 81.29$\pm$1.66 / 21.66$\pm$3.98 & 78.70$\pm$2.19 / 16.24$\pm$5.53 & 75.33 / 24.05 \\
+GATv2 (pub.) & 33\% & 85.39$\pm$3.19 / 62.74$\pm$15.12 & 72.83$\pm$0.75 / 31.87$\pm$1.47 & 73.25$\pm$10.00 / 18.70$\pm$15.26 & 79.89$\pm$4.80 / 16.74$\pm$2.10 & 77.84 / 32.51 \\
+CARE-GNN (pub.) & 33\% & 89.68$\pm$0.76 / 50.56$\pm$3.96 & 72.11$\pm$1.23 / 31.09$\pm$1.71 & 91.45$\pm$0.40 / 72.27$\pm$1.09 & OOM & -- \\
+GraphConsis (pub.) & 33\% & 64.23$\pm$13.83 / 21.38$\pm$10.37 & 78.91$\pm$0.88 / 38.40$\pm$2.63 & 92.61$\pm$0.47 / 70.70$\pm$1.85 & OOM & -- \\
+PC-GNN (pub.) & 33\% & 91.18$\pm$0.66 / 77.92$\pm$1.49 & 75.17$\pm$0.44 / 36.60$\pm$0.91 & 91.74$\pm$0.85 / 74.77$\pm$0.98 & 64.68$\pm$0.64 / 4.30$\pm$0.09 & 80.69 / 48.40 \\
+BWGNN(homo) (pub.) & 33\% & 88.56$\pm$0.87 / 79.26$\pm$1.11 & 72.15$\pm$0.59 / 30.93$\pm$1.48 & 93.08$\pm$1.57 / 77.79$\pm$3.87 & 84.40$\pm$3.01 / 49.96$\pm$3.75 & 84.55 / 59.49 \\
+BWGNN(hetero) (pub.) & 33\% & 84.64$\pm$1.31 / 64.00$\pm$7.00 & 77.62$\pm$2.37 / 39.87$\pm$1.79 & -- & -- & -- \\
+H2-FDetector (pub.) & 33\% & 83.81$\pm$2.57 / 49.37$\pm$4.46 & 72.38$\pm$1.13 / 32.37$\pm$3.25 & OOM & OOM & -- \\
+GHRN(homo) (pub.) & 33\% & 88.35$\pm$2.03 / 74.50$\pm$4.57 & 72.03$\pm$0.90 / 30.76$\pm$1.24 & 91.93$\pm$0.93 / 65.94$\pm$4.38 & 84.20$\pm$3.91 / 37.04$\pm$11.02 & 84.13 / 52.06 \\
+GHRN(hetero) (pub.) & 33\% & 84.40$\pm$2.77 / 60.84$\pm$9.80 & 75.33$\pm$1.44 / 34.53$\pm$2.83 & -- & -- & -- \\
+GDN (pub.) & 33\% & 92.16$\pm$0.12 / 81.87$\pm$0.17 & 75.92$\pm$0.51 / 38.04$\pm$0.83 & 88.75$\pm$1.79 / 54.27$\pm$4.31 & 67.69$\pm$1.49 / 7.51$\pm$0.79 & 81.13 / 45.42 \\
+GAGA (pub.) & 33\% & 82.61$\pm$6.87 / 56.59$\pm$6.60 & 71.61$\pm$2.13 / 31.96$\pm$3.37 & 92.36$\pm$1.45 / 64.34$\pm$6.01 & 78.92$\pm$1.26 / 23.72$\pm$4.81 & 81.38 / 44.15 \\
+ConsisGAD(GNN) (pub.) & 33\% & 92.01$\pm$0.71 / 78.49$\pm$0.40 & 80.95$\pm$0.36 / 43.25$\pm$0.31 & 94.72$\pm$0.11 / 83.92$\pm$0.15 & 93.54$\pm$0.35 / 53.40$\pm$1.28 & 90.31 / 64.77 \\
+ConsisGAD (pub.) & 33\% & 93.91$\pm$0.58 / 83.33$\pm$0.34 & 83.36$\pm$0.53 / 47.33$\pm$0.58 & 95.33$\pm$0.30 / 86.63$\pm$0.44 & 94.31$\pm$0.20 / 58.38$\pm$2.10 & 91.73 / 68.92 \\
+\midrule
+\multicolumn{7}{@{}l}{\emph{(b) Locally executed \& second-path verified runs on the exact pinned split (5 seeds; sample std)}} \\
+MLP (local) & 33\% & 91.36$\pm$0.97 / 77.46$\pm$2.26 & 72.36$\pm$0.22 / 31.81$\pm$0.43 & 92.24$\pm$0.36 / 58.70$\pm$2.10 & 66.52$\pm$1.18 / 6.12$\pm$0.46 & 80.62 / 43.52 \\
+GCN (local) & 33\% & 87.03$\pm$0.89 / 46.06$\pm$2.47 & 54.83$\pm$0.86 / 17.14$\pm$0.67 & 88.70$\pm$0.51 / 53.24$\pm$5.64 & 82.66$\pm$0.76 / 21.38$\pm$0.72 & 78.30 / 34.46 \\
+GIN (local) & 33\% & 84.26$\pm$0.42 / 45.53$\pm$2.46 & 58.04$\pm$0.78 / 18.94$\pm$0.69 & 81.72$\pm$0.30 / 35.76$\pm$4.55 & 77.80$\pm$2.62 / 12.11$\pm$2.75 & 75.45 / 28.09 \\
+GraphSAGE (local) & 33\% & 90.68$\pm$0.82 / 75.27$\pm$2.06 & 73.25$\pm$0.27 / 34.07$\pm$0.64 & 90.49$\pm$0.82 / 56.19$\pm$4.66 & 71.69$\pm$0.80 / 9.20$\pm$0.77 & 81.53 / 43.68 \\
+GAT (local) & 33\% & 79.53$\pm$8.47 / 43.68$\pm$16.19 & 69.97$\pm$0.83 / 28.43$\pm$1.13 & 72.42$\pm$13.34 / 21.00$\pm$19.41 & 72.35$\pm$5.37 / 11.07$\pm$1.84 & 73.57 / 26.05 \\
+GATv2 (local) & 33\% & 83.49$\pm$4.74 / 52.04$\pm$19.10 & 73.16$\pm$0.74 / 32.34$\pm$1.34 & 88.05$\pm$4.10 / 45.84$\pm$14.94 & 73.44$\pm$4.38 / 13.47$\pm$4.24 & 79.54 / 35.92 \\
+GTAN (local) & 33\% & 85.68$\pm$7.04 / 68.16$\pm$15.11 & 72.35$\pm$1.07 / 31.55$\pm$1.15 & 91.72$\pm$0.51 / 77.82$\pm$3.63 & 85.57$\pm$4.09 / 33.81$\pm$7.82 & 83.83 / 52.84 \\
+DGA-GNN (local) & 33\% & 68.05$\pm$13.18 / 29.01$\pm$10.85 & 64.75$\pm$6.48 / 24.66$\pm$6.81 & 92.45$\pm$0.92 / 78.62$\pm$0.92 & 84.94$\pm$5.02 / 26.46$\pm$10.33 & 77.55 / 39.69 \\
+DiG-In-GNN (local) & 33\% & 90.13$\pm$1.21 / 69.38$\pm$0.50\textsuperscript{u} & 74.15$\pm$0.48 / 35.66$\pm$1.84 & 92.23$\pm$0.88 / 80.66$\pm$0.17 & TLE / NaN & -- \\
+SpaceGNN (local) & 33\% & 86.54$\pm$4.35 / 71.23$\pm$8.86 & 71.67$\pm$0.93 / 30.34$\pm$0.71 & 94.09$\pm$0.84 / 80.36$\pm$6.44 & 93.16$\pm$3.11 / 70.93$\pm$6.76 & 86.37 / 63.21 \\
+ConsisGAD(GNN) (local) & 33\% & 90.90$\pm$0.32 / 77.21$\pm$1.06 & 81.26$\pm$0.47 / 44.58$\pm$0.51 & 95.48$\pm$0.30 / 85.94$\pm$0.84 & 94.61$\pm$0.28 / 50.16$\pm$1.14 & 90.57 / 64.47 \\
+ConsisGAD (local) & 33\% & 92.43$\pm$0.45 / 81.49$\pm$1.15 & 83.75$\pm$0.39 / 47.48$\pm$1.17 & 95.07$\pm$0.39 / 85.07$\pm$2.35 & 94.55$\pm$0.10 / 49.20$\pm$0.85 & 91.45 / 65.81 \\
+SignGAD (\texttt{refit\_off}, local) & 33\% & 90.22$\pm$1.07 / 54.05$\pm$2.17 & 80.70$\pm$2.19 / 44.48$\pm$2.27 & 87.52$\pm$0.05 / 70.15$\pm$0.05 & 90.91$\pm$0.46 / 59.70$\pm$0.19 & 87.34 / 57.09 \\
+TFM4GAD-LimiX-16M (local) & 0 & 91.81$\pm$0.50 / 62.43$\pm$2.49 & 81.32$\pm$0.30 / 44.40$\pm$0.45 & 95.81$\pm$0.13 / 84.45$\pm$0.29 & 97.58$\pm$0.08 / 90.22$\pm$0.21 & 91.63 / 70.37 \\
+TFM4GAD-TabPFNv2.5 (local) & 0 & 94.68$\pm$0.24 / 78.72$\pm$1.29 & 81.06$\pm$0.32 / 43.45$\pm$0.49 & 94.25$\pm$0.07 / 80.07$\pm$0.08 & 98.14$\pm$0.03 / 92.20$\pm$0.03 & 92.03 / 73.61 \\
+BRACE ($\mathrm{C0}$) & 33\% & 96.28$\pm$0.12 / 87.19$\pm$0.33 & 85.56$\pm$0.92 / 54.86$\pm$2.00 & 95.51$\pm$0.09 / 82.59$\pm$0.39 & 94.16$\pm$0.04 / 50.15$\pm$0.45 & 92.88 / 68.70 \\
+BRACE-LimiX & 33\% & 89.00$\pm$0.52 / 51.06$\pm$0.85 & 89.05$\pm$0.61 / 65.86$\pm$1.00 & 95.71$\pm$0.07 / 84.33$\pm$0.37 & 94.28$\pm$0.12 / 50.92$\pm$1.15 & 92.01 / 63.04 \\
+\textbf{BRACE-Ultra (TO)\textsuperscript{*}} & 0 & 95.71$\pm$0.75 / 83.89$\pm$4.29 & 90.35$\pm$0.24 / 65.24$\pm$1.79 & 95.64$\pm$0.17 / 83.18$\pm$0.85 & 97.11$\pm$0.07 / 90.46$\pm$0.32 & \textbf{94.70 / 80.69} \\
+\textbf{BRACE-Ultra\textsuperscript{*}} & 33\% & 96.10$\pm$0.37 / 87.13$\pm$0.67 & 90.61$\pm$0.13 / 66.22$\pm$1.29 & 95.96$\pm$0.12 / 85.16$\pm$0.60 & 97.29$\pm$0.05 / 90.93$\pm$0.20 & \textbf{94.99 / 82.36} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\begin{table}[!htbp]
+\centering
+\caption{Protocol~G comparison under SignGAD's $1\%/49.5\%/49.5\%$ refit protocol ($10$ seeds; \texttt{AUROC$\pm$std / AUPRC$\pm$std / Macro-F1$\pm$std}, $\%$; SignGAD Table~1 does not report AUPRC; \textsuperscript{t}$n{=}9$ completed seeds $0,1,3..9$, seed~2 hit 24h TLE).}
+\label{tab:app_gad_g}
+\renewcommand{\arraystretch}{0.95}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Method & Amazon & YelpChi & T-Finance & T-Social & Mean ROC / MF1 \\
+\midrule
+GTAN (local, $n{=}10$) & 94.75$\pm$1.95 / 83.63$\pm$2.86 / 90.54$\pm$0.62 & 89.96$\pm$0.75 / 69.29$\pm$1.81 / 78.15$\pm$0.91 & 96.35$\pm$0.68 / 87.15$\pm$1.72 / 90.70$\pm$0.80 & 98.68$\pm$0.37 / 90.70$\pm$2.63 / 92.50$\pm$1.71\textsuperscript{t} & 94.94 / 87.97 \\
+ConsisGAD (local, $n{=}10$) & 96.93$\pm$0.15 / 86.34$\pm$0.52 / 91.27$\pm$0.26 & 90.71$\pm$0.51 / 65.69$\pm$2.30 / 77.45$\pm$0.73 & 97.02$\pm$0.13 / 88.47$\pm$0.38 / 91.15$\pm$0.42 & 96.11$\pm$0.19 / 68.43$\pm$4.80 / 81.55$\pm$1.58 & 95.19 / 85.36 \\
+DGA-GNN (local, $n{=}10$) & 96.90$\pm$0.42 / 87.64$\pm$0.44 / 91.60$\pm$0.27 & 96.11$\pm$0.16 / 86.50$\pm$0.69 / 87.43$\pm$0.42 & 97.48$\pm$0.21 / 90.33$\pm$0.27 / 92.37$\pm$0.19 & 99.80$\pm$0.06 / 97.44$\pm$0.60 / 96.32$\pm$0.51 & 97.57 / 91.93 \\
+SignGAD (published Tab.\ 1, $n{=}10$) & 97.41$\pm$0.54 / -- / 91.17$\pm$0.35 & 92.68$\pm$0.84 / -- / 81.55$\pm$0.37 & 96.79$\pm$0.48 / -- / 90.42$\pm$0.26 & 98.37$\pm$0.25 / -- / 93.72$\pm$0.61 & 96.31 / 89.22 \\
+BRACE ($\mathrm{C0}$, $n{=}10$) & 98.46$\pm$0.10 / 90.63$\pm$0.13 / 91.90$\pm$0.60 & 95.17$\pm$0.12 / 82.61$\pm$0.41 / 85.11$\pm$0.28 & 97.20$\pm$0.07 / 89.82$\pm$0.13 / 92.53$\pm$0.13 & 95.77$\pm$0.22 / 61.24$\pm$5.86 / 80.87$\pm$0.67 & 96.65 / 87.60 \\
+\textbf{BRACE ($\mathrm{C4}$, $n{=}10$)} & 98.98$\pm$0.03 / 92.50$\pm$0.13 / 92.60$\pm$0.36 & 97.38$\pm$0.12 / 90.74$\pm$0.37 / 90.30$\pm$0.16 & 98.16$\pm$0.02 / 92.06$\pm$0.06 / 93.34$\pm$0.11 & 99.72$\pm$0.01 / 97.35$\pm$0.09 / 96.38$\pm$0.09 & \textbf{98.56 / 93.16} \\
+BRACE-Ultra (10-TFM, $n{=}10$) & 98.73$\pm$0.03 / 92.04$\pm$0.18 / 92.64$\pm$0.17 & 97.69$\pm$0.12 / 91.98$\pm$0.43 / 91.01$\pm$0.32 & 97.97$\pm$0.02 / 92.04$\pm$0.05 / 93.42$\pm$0.09 & 98.02$\pm$0.43 / 92.20$\pm$0.94 / 94.51$\pm$0.66 & 98.10 / 92.90 \\
+BRACE-Ultra (12c, $n{=}10$) & 98.73$\pm$0.04 / 91.99$\pm$0.21 / 92.70$\pm$0.15 & 97.73$\pm$0.12 / 92.08$\pm$0.44 / 91.00$\pm$0.40 & 97.96$\pm$0.02 / 92.05$\pm$0.05 / 93.38$\pm$0.17 & 97.98$\pm$0.48 / 92.19$\pm$0.93 / 94.51$\pm$0.65 & 98.10 / 92.90 \\
+\textbf{BRACE-Ultra (+RefitLabel, $n{=}10$)} & 98.73$\pm$0.04 / 92.00$\pm$0.20 / 92.71$\pm$0.15 & 97.80$\pm$0.11 / 92.13$\pm$0.45 / 91.02$\pm$0.37 & 98.07$\pm$0.03 / 92.12$\pm$0.16 / 93.28$\pm$0.24 & 99.70$\pm$0.05 / 96.97$\pm$0.59 / 95.68$\pm$0.52 & \textbf{98.58 / 93.17} \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}
+
+\FloatBarrier
+\section{Controlled Edge-Rewiring Curves and Non-Inferiority Margin Sensitivity}
+\label{app:rewire}
+\setcounter{table}{0}\setcounter{equation}{0}
+Table~\ref{tab:app_rewire} details controlled within-dataset edge-rewiring trajectories across Protocol~B splits $0$--$4$ (\texttt{12c}). On banking panels (2,000 cluster-bootstrap resamples across 9 cells/year), held-out Interbank 2023 95\% CIs on $\bar{d}$ are $[+0.30, +0.68]$ MF1 pts vs.\ Base (87 arms, $9/9$ cells $>0$, $\min d = +0.07$) and $[+0.15, +0.47]$ vs.\ Base $\cup$ Matched (120 arms, $9/9$ cells $>0$, $\min d = +0.06$). On balanced FDIC-1 (2011--2014) vs.\ Base (87 arms), yearly 95\% CIs are $[-0.18, -0.03]$, $[-0.12, +0.02]$, $[-0.17, -0.02]$, and $[-0.12, +0.01]$ MF1 pts, with all $36/36$ cells satisfying $d \ge -0.23$ MF1 pts; on balanced FDIC-2 (2015--2018), BRACE-2.6 vs.\ Published satisfies $d \ge -0.16$ MF1 pts in all $36/36$ cells, confirming that every non-inferiority verdict holds under margins more than $2\times$ tighter than the preregistered $-0.5$ MF1 threshold.
+
+\begin{table}[!htbp]
+\centering
+\caption{Controlled within-dataset edge-rewiring trajectories across Protocol~B splits $0$--$4$ (\texttt{12c}).}
+\label{tab:app_rewire}
+\renewcommand{\arraystretch}{0.95}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{@{}lllccccc@{}}
+\toprule
+Dataset & Mode & Metric & 0\% & 25\% & 50\% & 75\% & 100\% \\
+\midrule
+YelpChi & TV & KKT graph wt.\ / \texttt{12c} PRC & 99.58\% / 46.28 & 88.19\% / 36.54 & 79.91\% / 34.02 & 79.67\% / 32.32 & 49.83\% / 31.30 \\
+YelpChi & TV & $\Delta$PRC vs.\ Ego (\texttt{12c} / \texttt{JF-only}) & +12.84 / +12.17 & +3.10 / +1.89 & +0.58 / $-$0.92 & $-$1.12 / $-$3.07 & $-$2.13 / $-$4.67 \\
+YelpChi & TO & KKT graph wt.\ / \texttt{12c} PRC & 99.52\% / 45.96 & 94.63\% / 35.16 & 92.18\% / 31.41 & 80.32\% / 32.22 & 57.24\% / 30.47 \\
+T-Finance & TV & KKT graph wt.\ / \texttt{12c} PRC & 84.91\% / 85.07 & 87.50\% / 84.82 & 94.41\% / 84.57 & 87.03\% / 84.05 & 74.18\% / 74.70 \\
+T-Finance & TV & $\Delta$PRC vs.\ Ego (\texttt{12c} / \texttt{JF-only}) & +8.13 / +7.19 & +7.88 / +7.44 & +7.64 / +7.68 & +7.11 / +6.71 & $-$2.23 / $-$4.06 \\
+Amazon & TV & KKT graph wt.\ / \texttt{12c} PRC & 52.34\% / 87.59 & 61.45\% / 87.71 & 60.26\% / 87.69 & 51.98\% / 87.16 & 37.27\% / 87.97 \\
+\bottomrule
+\end{tabular}%
+}
+\end{table}

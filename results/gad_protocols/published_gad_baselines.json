@@ -1,0 +1,2563 @@
+{
+  "description": "Published primary baseline tables aligned to Protocol B (GADBench Table 11, 10 official splits cols 10..19) and Protocol S (ConsisGAD Tables 1-2, 5 seeds on pinned split), plus TFM4GAD Table 2 baselines.",
+  "protocol_b_gadbench_table11": {
+    "MLP": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 92.2,
+          "std_pct": 2.3
+        },
+        "auprc": {
+          "mean_pct": 83.0,
+          "std_pct": 1.6
+        },
+        "rec_at_k": {
+          "mean_pct": 79.3,
+          "std_pct": 1.0
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 64.7,
+          "std_pct": 3.2
+        },
+        "auprc": {
+          "mean_pct": 23.6,
+          "std_pct": 2.3
+        },
+        "rec_at_k": {
+          "mean_pct": 26.5,
+          "std_pct": 2.7
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 89.9,
+          "std_pct": 1.4
+        },
+        "auprc": {
+          "mean_pct": 53.4,
+          "std_pct": 13.9
+        },
+        "rec_at_k": {
+          "mean_pct": 59.9,
+          "std_pct": 10.2
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 59.1,
+          "std_pct": 5.2
+        },
+        "auprc": {
+          "mean_pct": 3.9,
+          "std_pct": 0.8
+        },
+        "rec_at_k": {
+          "mean_pct": 3.2,
+          "std_pct": 2.1
+        }
+      }
+    },
+    "KNN": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 89.5,
+          "std_pct": 0.9
+        },
+        "auprc": {
+          "mean_pct": 76.2,
+          "std_pct": 1.2
+        },
+        "rec_at_k": {
+          "mean_pct": 75.1,
+          "std_pct": 2.0
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 60.3,
+          "std_pct": 3.3
+        },
+        "auprc": {
+          "mean_pct": 19.3,
+          "std_pct": 1.7
+        },
+        "rec_at_k": {
+          "mean_pct": 12.0,
+          "std_pct": 3.1
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 87.7,
+          "std_pct": 0.9
+        },
+        "auprc": {
+          "mean_pct": 49.1,
+          "std_pct": 6.5
+        },
+        "rec_at_k": {
+          "mean_pct": 57.9,
+          "std_pct": 4.4
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 56.9,
+          "std_pct": 2.8
+        },
+        "auprc": {
+          "mean_pct": 3.8,
+          "std_pct": 0.4
+        },
+        "rec_at_k": {
+          "mean_pct": 5.7,
+          "std_pct": 2.2
+        }
+      }
+    },
+    "SVM": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 89.4,
+          "std_pct": 4.7
+        },
+        "auprc": {
+          "mean_pct": 62.2,
+          "std_pct": 21.5
+        },
+        "rec_at_k": {
+          "mean_pct": 61.8,
+          "std_pct": 21.4
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 65.8,
+          "std_pct": 3.0
+        },
+        "auprc": {
+          "mean_pct": 25.6,
+          "std_pct": 2.0
+        },
+        "rec_at_k": {
+          "mean_pct": 28.5,
+          "std_pct": 2.6
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 83.4,
+          "std_pct": 9.9
+        },
+        "auprc": {
+          "mean_pct": 20.6,
+          "std_pct": 10.8
+        },
+        "rec_at_k": {
+          "mean_pct": 18.1,
+          "std_pct": 18.0
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 57.6,
+          "std_pct": 5.4
+        },
+        "auprc": {
+          "mean_pct": 3.6,
+          "std_pct": 0.6
+        },
+        "rec_at_k": {
+          "mean_pct": 1.6,
+          "std_pct": 0.4
+        }
+      }
+    },
+    "RF": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 94.9,
+          "std_pct": 0.8
+        },
+        "auprc": {
+          "mean_pct": 81.9,
+          "std_pct": 4.2
+        },
+        "rec_at_k": {
+          "mean_pct": 73.1,
+          "std_pct": 7.8
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 68.0,
+          "std_pct": 3.8
+        },
+        "auprc": {
+          "mean_pct": 27.4,
+          "std_pct": 3.5
+        },
+        "rec_at_k": {
+          "mean_pct": 30.5,
+          "std_pct": 3.8
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 93.0,
+          "std_pct": 0.9
+        },
+        "auprc": {
+          "mean_pct": 74.9,
+          "std_pct": 1.5
+        },
+        "rec_at_k": {
+          "mean_pct": 69.3,
+          "std_pct": 1.0
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 67.3,
+          "std_pct": 3.6
+        },
+        "auprc": {
+          "mean_pct": 7.0,
+          "std_pct": 1.3
+        },
+        "rec_at_k": {
+          "mean_pct": 11.5,
+          "std_pct": 2.1
+        }
+      }
+    },
+    "XGBoost": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 94.2,
+          "std_pct": 1.0
+        },
+        "auprc": {
+          "mean_pct": 84.0,
+          "std_pct": 1.8
+        },
+        "rec_at_k": {
+          "mean_pct": 77.5,
+          "std_pct": 2.9
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 67.0,
+          "std_pct": 5.1
+        },
+        "auprc": {
+          "mean_pct": 26.4,
+          "std_pct": 4.2
+        },
+        "rec_at_k": {
+          "mean_pct": 29.5,
+          "std_pct": 5.0
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 92.4,
+          "std_pct": 1.1
+        },
+        "auprc": {
+          "mean_pct": 70.9,
+          "std_pct": 5.0
+        },
+        "rec_at_k": {
+          "mean_pct": 66.9,
+          "std_pct": 2.7
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 65.7,
+          "std_pct": 2.8
+        },
+        "auprc": {
+          "mean_pct": 6.1,
+          "std_pct": 1.3
+        },
+        "rec_at_k": {
+          "mean_pct": 9.2,
+          "std_pct": 3.3
+        }
+      }
+    },
+    "XGBOD": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 95.2,
+          "std_pct": 0.8
+        },
+        "auprc": {
+          "mean_pct": 85.0,
+          "std_pct": 3.2
+        },
+        "rec_at_k": {
+          "mean_pct": 77.9,
+          "std_pct": 5.5
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 66.8,
+          "std_pct": 5.2
+        },
+        "auprc": {
+          "mean_pct": 26.8,
+          "std_pct": 3.8
+        },
+        "rec_at_k": {
+          "mean_pct": 30.2,
+          "std_pct": 4.4
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 92.5,
+          "std_pct": 1.0
+        },
+        "auprc": {
+          "mean_pct": 70.3,
+          "std_pct": 4.4
+        },
+        "rec_at_k": {
+          "mean_pct": 66.9,
+          "std_pct": 3.3
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 61.0,
+          "std_pct": 4.6
+        },
+        "auprc": {
+          "mean_pct": 4.8,
+          "std_pct": 1.0
+        },
+        "rec_at_k": {
+          "mean_pct": 6.8,
+          "std_pct": 2.6
+        }
+      }
+    },
+    "NA": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 94.9,
+          "std_pct": 1.3
+        },
+        "auprc": {
+          "mean_pct": 85.6,
+          "std_pct": 1.6
+        },
+        "rec_at_k": {
+          "mean_pct": 79.2,
+          "std_pct": 1.4
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 69.3,
+          "std_pct": 3.6
+        },
+        "auprc": {
+          "mean_pct": 27.3,
+          "std_pct": 3.8
+        },
+        "rec_at_k": {
+          "mean_pct": 31.0,
+          "std_pct": 4.8
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 92.0,
+          "std_pct": 1.2
+        },
+        "auprc": {
+          "mean_pct": 73.9,
+          "std_pct": 1.5
+        },
+        "rec_at_k": {
+          "mean_pct": 67.1,
+          "std_pct": 1.7
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 64.9,
+          "std_pct": 3.1
+        },
+        "auprc": {
+          "mean_pct": 6.4,
+          "std_pct": 1.3
+        },
+        "rec_at_k": {
+          "mean_pct": 10.6,
+          "std_pct": 2.3
+        }
+      }
+    },
+    "GCN": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 82.0,
+          "std_pct": 0.3
+        },
+        "auprc": {
+          "mean_pct": 32.8,
+          "std_pct": 1.2
+        },
+        "rec_at_k": {
+          "mean_pct": 36.9,
+          "std_pct": 2.6
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 51.2,
+          "std_pct": 3.7
+        },
+        "auprc": {
+          "mean_pct": 16.4,
+          "std_pct": 2.6
+        },
+        "rec_at_k": {
+          "mean_pct": 16.9,
+          "std_pct": 3.0
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 88.3,
+          "std_pct": 2.5
+        },
+        "auprc": {
+          "mean_pct": 60.5,
+          "std_pct": 10.8
+        },
+        "rec_at_k": {
+          "mean_pct": 60.6,
+          "std_pct": 7.6
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 71.6,
+          "std_pct": 10.4
+        },
+        "auprc": {
+          "mean_pct": 8.4,
+          "std_pct": 3.8
+        },
+        "rec_at_k": {
+          "mean_pct": 10.2,
+          "std_pct": 8.1
+        }
+      }
+    },
+    "SGC": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 80.2,
+          "std_pct": 1.5
+        },
+        "auprc": {
+          "mean_pct": 29.5,
+          "std_pct": 2.6
+        },
+        "rec_at_k": {
+          "mean_pct": 33.6,
+          "std_pct": 2.3
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 51.1,
+          "std_pct": 2.9
+        },
+        "auprc": {
+          "mean_pct": 16.1,
+          "std_pct": 1.9
+        },
+        "rec_at_k": {
+          "mean_pct": 16.4,
+          "std_pct": 2.2
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 74.5,
+          "std_pct": 12.3
+        },
+        "auprc": {
+          "mean_pct": 31.3,
+          "std_pct": 18.6
+        },
+        "rec_at_k": {
+          "mean_pct": 35.8,
+          "std_pct": 19.4
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 64.8,
+          "std_pct": 5.6
+        },
+        "auprc": {
+          "mean_pct": 4.7,
+          "std_pct": 1.1
+        },
+        "rec_at_k": {
+          "mean_pct": 4.0,
+          "std_pct": 1.7
+        }
+      }
+    },
+    "GIN": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 91.6,
+          "std_pct": 1.7
+        },
+        "auprc": {
+          "mean_pct": 75.4,
+          "std_pct": 4.3
+        },
+        "rec_at_k": {
+          "mean_pct": 70.4,
+          "std_pct": 5.7
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 62.9,
+          "std_pct": 7.3
+        },
+        "auprc": {
+          "mean_pct": 23.7,
+          "std_pct": 5.4
+        },
+        "rec_at_k": {
+          "mean_pct": 26.5,
+          "std_pct": 6.1
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 84.5,
+          "std_pct": 4.5
+        },
+        "auprc": {
+          "mean_pct": 44.8,
+          "std_pct": 7.1
+        },
+        "rec_at_k": {
+          "mean_pct": 54.4,
+          "std_pct": 5.0
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 70.4,
+          "std_pct": 7.4
+        },
+        "auprc": {
+          "mean_pct": 6.2,
+          "std_pct": 1.7
+        },
+        "rec_at_k": {
+          "mean_pct": 5.3,
+          "std_pct": 2.9
+        }
+      }
+    },
+    "GraphSAGE": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 81.4,
+          "std_pct": 2.0
+        },
+        "auprc": {
+          "mean_pct": 42.5,
+          "std_pct": 6.1
+        },
+        "rec_at_k": {
+          "mean_pct": 48.0,
+          "std_pct": 5.6
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 58.9,
+          "std_pct": 4.3
+        },
+        "auprc": {
+          "mean_pct": 20.9,
+          "std_pct": 3.5
+        },
+        "rec_at_k": {
+          "mean_pct": 22.9,
+          "std_pct": 3.6
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 68.9,
+          "std_pct": 5.5
+        },
+        "auprc": {
+          "mean_pct": 11.7,
+          "std_pct": 5.2
+        },
+        "rec_at_k": {
+          "mean_pct": 18.5,
+          "std_pct": 9.4
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 72.0,
+          "std_pct": 2.9
+        },
+        "auprc": {
+          "mean_pct": 7.8,
+          "std_pct": 1.3
+        },
+        "rec_at_k": {
+          "mean_pct": 9.5,
+          "std_pct": 2.9
+        }
+      }
+    },
+    "GAT": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 92.4,
+          "std_pct": 1.9
+        },
+        "auprc": {
+          "mean_pct": 81.6,
+          "std_pct": 1.7
+        },
+        "rec_at_k": {
+          "mean_pct": 77.1,
+          "std_pct": 1.7
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 65.6,
+          "std_pct": 4.0
+        },
+        "auprc": {
+          "mean_pct": 25.0,
+          "std_pct": 2.9
+        },
+        "rec_at_k": {
+          "mean_pct": 28.1,
+          "std_pct": 3.4
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 85.0,
+          "std_pct": 4.5
+        },
+        "auprc": {
+          "mean_pct": 28.9,
+          "std_pct": 8.6
+        },
+        "rec_at_k": {
+          "mean_pct": 36.2,
+          "std_pct": 10.3
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 75.4,
+          "std_pct": 4.8
+        },
+        "auprc": {
+          "mean_pct": 9.2,
+          "std_pct": 2.0
+        },
+        "rec_at_k": {
+          "mean_pct": 11.6,
+          "std_pct": 3.0
+        }
+      }
+    },
+    "GT": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 88.6,
+          "std_pct": 2.2
+        },
+        "auprc": {
+          "mean_pct": 71.6,
+          "std_pct": 5.5
+        },
+        "rec_at_k": {
+          "mean_pct": 70.2,
+          "std_pct": 4.7
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 64.5,
+          "std_pct": 4.3
+        },
+        "auprc": {
+          "mean_pct": 23.7,
+          "std_pct": 3.0
+        },
+        "rec_at_k": {
+          "mean_pct": 26.8,
+          "std_pct": 3.4
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 73.5,
+          "std_pct": 7.2
+        },
+        "auprc": {
+          "mean_pct": 17.2,
+          "std_pct": 10.9
+        },
+        "rec_at_k": {
+          "mean_pct": 24.4,
+          "std_pct": 15.7
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 71.4,
+          "std_pct": 2.1
+        },
+        "auprc": {
+          "mean_pct": 8.6,
+          "std_pct": 1.5
+        },
+        "rec_at_k": {
+          "mean_pct": 11.5,
+          "std_pct": 3.0
+        }
+      }
+    },
+    "PNA": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 79.1,
+          "std_pct": 2.9
+        },
+        "auprc": {
+          "mean_pct": 34.6,
+          "std_pct": 3.8
+        },
+        "rec_at_k": {
+          "mean_pct": 40.4,
+          "std_pct": 3.1
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 53.2,
+          "std_pct": 5.5
+        },
+        "auprc": {
+          "mean_pct": 16.8,
+          "std_pct": 2.7
+        },
+        "rec_at_k": {
+          "mean_pct": 17.5,
+          "std_pct": 4.5
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 78.4,
+          "std_pct": 9.7
+        },
+        "auprc": {
+          "mean_pct": 27.4,
+          "std_pct": 9.7
+        },
+        "rec_at_k": {
+          "mean_pct": 38.6,
+          "std_pct": 14.4
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 84.4,
+          "std_pct": 3.5
+        },
+        "auprc": {
+          "mean_pct": 22.8,
+          "std_pct": 5.5
+        },
+        "rec_at_k": {
+          "mean_pct": 29.4,
+          "std_pct": 9.3
+        }
+      }
+    },
+    "BGNN": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 83.7,
+          "std_pct": 2.5
+        },
+        "auprc": {
+          "mean_pct": 39.0,
+          "std_pct": 5.9
+        },
+        "rec_at_k": {
+          "mean_pct": 43.2,
+          "std_pct": 6.2
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 54.4,
+          "std_pct": 1.2
+        },
+        "auprc": {
+          "mean_pct": 17.6,
+          "std_pct": 1.3
+        },
+        "rec_at_k": {
+          "mean_pct": 17.5,
+          "std_pct": 1.4
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 93.7,
+          "std_pct": 0.7
+        },
+        "auprc": {
+          "mean_pct": 75.8,
+          "std_pct": 2.2
+        },
+        "rec_at_k": {
+          "mean_pct": 72.9,
+          "std_pct": 1.9
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 93.6,
+          "std_pct": 1.4
+        },
+        "auprc": {
+          "mean_pct": 58.2,
+          "std_pct": 14.6
+        },
+        "rec_at_k": {
+          "mean_pct": 58.2,
+          "std_pct": 12.4
+        }
+      }
+    },
+    "GAS": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 91.6,
+          "std_pct": 1.9
+        },
+        "auprc": {
+          "mean_pct": 80.7,
+          "std_pct": 1.7
+        },
+        "rec_at_k": {
+          "mean_pct": 77.4,
+          "std_pct": 1.7
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 61.1,
+          "std_pct": 5.2
+        },
+        "auprc": {
+          "mean_pct": 21.7,
+          "std_pct": 3.3
+        },
+        "rec_at_k": {
+          "mean_pct": 24.6,
+          "std_pct": 4.1
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 88.7,
+          "std_pct": 1.1
+        },
+        "auprc": {
+          "mean_pct": 45.7,
+          "std_pct": 13.4
+        },
+        "rec_at_k": {
+          "mean_pct": 54.2,
+          "std_pct": 9.5
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 72.1,
+          "std_pct": 8.8
+        },
+        "auprc": {
+          "mean_pct": 8.6,
+          "std_pct": 2.4
+        },
+        "rec_at_k": {
+          "mean_pct": 11.5,
+          "std_pct": 4.6
+        }
+      }
+    },
+    "DCI": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 89.4,
+          "std_pct": 3.0
+        },
+        "auprc": {
+          "mean_pct": 72.5,
+          "std_pct": 7.9
+        },
+        "rec_at_k": {
+          "mean_pct": 68.3,
+          "std_pct": 7.2
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 64.1,
+          "std_pct": 5.3
+        },
+        "auprc": {
+          "mean_pct": 24.0,
+          "std_pct": 4.8
+        },
+        "rec_at_k": {
+          "mean_pct": 26.8,
+          "std_pct": 5.3
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 88.0,
+          "std_pct": 3.2
+        },
+        "auprc": {
+          "mean_pct": 51.0,
+          "std_pct": 7.2
+        },
+        "rec_at_k": {
+          "mean_pct": 58.5,
+          "std_pct": 6.3
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 74.2,
+          "std_pct": 3.3
+        },
+        "auprc": {
+          "mean_pct": 7.4,
+          "std_pct": 2.5
+        },
+        "rec_at_k": {
+          "mean_pct": 6.3,
+          "std_pct": 6.8
+        }
+      }
+    },
+    "PCGNN": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 93.2,
+          "std_pct": 1.2
+        },
+        "auprc": {
+          "mean_pct": 81.9,
+          "std_pct": 1.9
+        },
+        "rec_at_k": {
+          "mean_pct": 78.0,
+          "std_pct": 1.5
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 65.1,
+          "std_pct": 4.8
+        },
+        "auprc": {
+          "mean_pct": 25.0,
+          "std_pct": 3.5
+        },
+        "rec_at_k": {
+          "mean_pct": 27.8,
+          "std_pct": 3.8
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 92.0,
+          "std_pct": 1.1
+        },
+        "auprc": {
+          "mean_pct": 58.1,
+          "std_pct": 11.3
+        },
+        "rec_at_k": {
+          "mean_pct": 63.9,
+          "std_pct": 6.3
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 69.1,
+          "std_pct": 2.4
+        },
+        "auprc": {
+          "mean_pct": 8.0,
+          "std_pct": 1.6
+        },
+        "rec_at_k": {
+          "mean_pct": 13.5,
+          "std_pct": 3.1
+        }
+      }
+    },
+    "GAT-sep": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 91.4,
+          "std_pct": 2.4
+        },
+        "auprc": {
+          "mean_pct": 80.9,
+          "std_pct": 2.6
+        },
+        "rec_at_k": {
+          "mean_pct": 77.5,
+          "std_pct": 2.5
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 65.0,
+          "std_pct": 4.5
+        },
+        "auprc": {
+          "mean_pct": 24.4,
+          "std_pct": 3.7
+        },
+        "rec_at_k": {
+          "mean_pct": 27.2,
+          "std_pct": 4.2
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 86.3,
+          "std_pct": 3.9
+        },
+        "auprc": {
+          "mean_pct": 34.2,
+          "std_pct": 10.1
+        },
+        "rec_at_k": {
+          "mean_pct": 43.6,
+          "std_pct": 11.7
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 74.5,
+          "std_pct": 3.7
+        },
+        "auprc": {
+          "mean_pct": 10.4,
+          "std_pct": 1.9
+        },
+        "rec_at_k": {
+          "mean_pct": 14.9,
+          "std_pct": 2.9
+        }
+      }
+    },
+    "BernNet": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 92.1,
+          "std_pct": 2.4
+        },
+        "auprc": {
+          "mean_pct": 81.2,
+          "std_pct": 2.4
+        },
+        "rec_at_k": {
+          "mean_pct": 77.2,
+          "std_pct": 2.1
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 65.0,
+          "std_pct": 3.7
+        },
+        "auprc": {
+          "mean_pct": 23.9,
+          "std_pct": 2.7
+        },
+        "rec_at_k": {
+          "mean_pct": 26.8,
+          "std_pct": 3.1
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 91.2,
+          "std_pct": 1.0
+        },
+        "auprc": {
+          "mean_pct": 51.8,
+          "std_pct": 12.4
+        },
+        "rec_at_k": {
+          "mean_pct": 60.5,
+          "std_pct": 11.1
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 59.8,
+          "std_pct": 6.3
+        },
+        "auprc": {
+          "mean_pct": 4.2,
+          "std_pct": 1.2
+        },
+        "rec_at_k": {
+          "mean_pct": 3.3,
+          "std_pct": 2.8
+        }
+      }
+    },
+    "AMNet": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 92.8,
+          "std_pct": 2.1
+        },
+        "auprc": {
+          "mean_pct": 82.4,
+          "std_pct": 2.2
+        },
+        "rec_at_k": {
+          "mean_pct": 77.8,
+          "std_pct": 2.3
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 64.8,
+          "std_pct": 5.2
+        },
+        "auprc": {
+          "mean_pct": 23.9,
+          "std_pct": 3.5
+        },
+        "rec_at_k": {
+          "mean_pct": 26.6,
+          "std_pct": 4.3
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 92.6,
+          "std_pct": 0.9
+        },
+        "auprc": {
+          "mean_pct": 60.2,
+          "std_pct": 8.2
+        },
+        "rec_at_k": {
+          "mean_pct": 65.7,
+          "std_pct": 6.3
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 53.7,
+          "std_pct": 3.4
+        },
+        "auprc": {
+          "mean_pct": 3.1,
+          "std_pct": 0.3
+        },
+        "rec_at_k": {
+          "mean_pct": 1.6,
+          "std_pct": 0.5
+        }
+      }
+    },
+    "BWGNN": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 91.8,
+          "std_pct": 2.3
+        },
+        "auprc": {
+          "mean_pct": 81.7,
+          "std_pct": 2.2
+        },
+        "rec_at_k": {
+          "mean_pct": 77.7,
+          "std_pct": 1.6
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 64.3,
+          "std_pct": 3.4
+        },
+        "auprc": {
+          "mean_pct": 23.7,
+          "std_pct": 2.9
+        },
+        "rec_at_k": {
+          "mean_pct": 26.4,
+          "std_pct": 3.2
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 92.1,
+          "std_pct": 2.7
+        },
+        "auprc": {
+          "mean_pct": 60.9,
+          "std_pct": 13.8
+        },
+        "rec_at_k": {
+          "mean_pct": 64.9,
+          "std_pct": 11.7
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 77.5,
+          "std_pct": 4.3
+        },
+        "auprc": {
+          "mean_pct": 15.9,
+          "std_pct": 6.2
+        },
+        "rec_at_k": {
+          "mean_pct": 24.3,
+          "std_pct": 7.4
+        }
+      }
+    },
+    "GHRN": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 90.9,
+          "std_pct": 1.9
+        },
+        "auprc": {
+          "mean_pct": 80.7,
+          "std_pct": 1.7
+        },
+        "rec_at_k": {
+          "mean_pct": 77.7,
+          "std_pct": 1.3
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 64.5,
+          "std_pct": 3.1
+        },
+        "auprc": {
+          "mean_pct": 23.8,
+          "std_pct": 2.8
+        },
+        "rec_at_k": {
+          "mean_pct": 26.9,
+          "std_pct": 3.1
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 92.6,
+          "std_pct": 0.7
+        },
+        "auprc": {
+          "mean_pct": 63.4,
+          "std_pct": 10.4
+        },
+        "rec_at_k": {
+          "mean_pct": 67.7,
+          "std_pct": 4.3
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 78.7,
+          "std_pct": 3.0
+        },
+        "auprc": {
+          "mean_pct": 16.2,
+          "std_pct": 4.6
+        },
+        "rec_at_k": {
+          "mean_pct": 24.6,
+          "std_pct": 7.0
+        }
+      }
+    },
+    "RF-Graph": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 92.5,
+          "std_pct": 1.3
+        },
+        "auprc": {
+          "mean_pct": 70.7,
+          "std_pct": 5.1
+        },
+        "rec_at_k": {
+          "mean_pct": 63.5,
+          "std_pct": 4.5
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 61.6,
+          "std_pct": 2.7
+        },
+        "auprc": {
+          "mean_pct": 23.6,
+          "std_pct": 2.5
+        },
+        "rec_at_k": {
+          "mean_pct": 24.3,
+          "std_pct": 2.3
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 95.0,
+          "std_pct": 0.7
+        },
+        "auprc": {
+          "mean_pct": 81.1,
+          "std_pct": 2.7
+        },
+        "rec_at_k": {
+          "mean_pct": 74.5,
+          "std_pct": 3.2
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 88.6,
+          "std_pct": 1.6
+        },
+        "auprc": {
+          "mean_pct": 51.3,
+          "std_pct": 6.2
+        },
+        "rec_at_k": {
+          "mean_pct": 49.0,
+          "std_pct": 5.7
+        }
+      }
+    },
+    "XGB-Graph": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 94.7,
+          "std_pct": 0.9
+        },
+        "auprc": {
+          "mean_pct": 84.4,
+          "std_pct": 1.1
+        },
+        "rec_at_k": {
+          "mean_pct": 78.2,
+          "std_pct": 1.5
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 64.0,
+          "std_pct": 3.5
+        },
+        "auprc": {
+          "mean_pct": 24.8,
+          "std_pct": 3.1
+        },
+        "rec_at_k": {
+          "mean_pct": 26.8,
+          "std_pct": 3.0
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 94.8,
+          "std_pct": 0.6
+        },
+        "auprc": {
+          "mean_pct": 78.3,
+          "std_pct": 3.1
+        },
+        "rec_at_k": {
+          "mean_pct": 72.4,
+          "std_pct": 3.8
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 85.2,
+          "std_pct": 1.8
+        },
+        "auprc": {
+          "mean_pct": 40.6,
+          "std_pct": 7.6
+        },
+        "rec_at_k": {
+          "mean_pct": 43.0,
+          "std_pct": 7.6
+        }
+      }
+    }
+  },
+  "protocol_b_tfm4gad_table2_extra": {
+    "ConsisGAD": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 92.31,
+          "std_pct": 2.16
+        },
+        "auprc": {
+          "mean_pct": 78.68,
+          "std_pct": 5.65
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 66.08,
+          "std_pct": 3.8
+        },
+        "auprc": {
+          "mean_pct": 25.85,
+          "std_pct": 2.93
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 94.31,
+          "std_pct": 0.76
+        },
+        "auprc": {
+          "mean_pct": 79.68,
+          "std_pct": 4.73
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 93.07,
+          "std_pct": 1.9
+        },
+        "auprc": {
+          "mean_pct": 41.29,
+          "std_pct": 4.97
+        }
+      }
+    },
+    "SpaceGNN": {
+      "Amazon": {
+        "auroc": {
+          "mean_pct": 91.08,
+          "std_pct": 2.5
+        },
+        "auprc": {
+          "mean_pct": 81.14,
+          "std_pct": 2.29
+        }
+      },
+      "YelpChi": {
+        "auroc": {
+          "mean_pct": 66.81,
+          "std_pct": 2.75
+        },
+        "auprc": {
+          "mean_pct": 25.73,
+          "std_pct": 2.35
+        }
+      },
+      "T-Finance": {
+        "auroc": {
+          "mean_pct": 93.41,
+          "std_pct": 0.96
+        },
+        "auprc": {
+          "mean_pct": 81.03,
+          "std_pct": 3.46
+        }
+      },
+      "T-Social": {
+        "auroc": {
+          "mean_pct": 94.72,
+          "std_pct": 0.65
+        },
+        "auprc": {
+          "mean_pct": 58.99,
+          "std_pct": 5.69
+        }
+      }
+    }
+  },
+  "protocol_s_consisgad_tables1_2": {
+    "MLP": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 92.39,
+          "std_pct": 0.72
+        },
+        "auprc": {
+          "mean_pct": 79.37,
+          "std_pct": 1.83
+        },
+        "macro_f1": {
+          "mean_pct": 87.53,
+          "std_pct": 1.61
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 72.18,
+          "std_pct": 0.39
+        },
+        "auprc": {
+          "mean_pct": 31.09,
+          "std_pct": 0.52
+        },
+        "macro_f1": {
+          "mean_pct": 61.61,
+          "std_pct": 0.33
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 92.17,
+          "std_pct": 0.64
+        },
+        "auprc": {
+          "mean_pct": 52.79,
+          "std_pct": 5.41
+        },
+        "macro_f1": {
+          "mean_pct": 82.33,
+          "std_pct": 0.54
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 66.95,
+          "std_pct": 0.71
+        },
+        "auprc": {
+          "mean_pct": 6.0,
+          "std_pct": 0.33
+        },
+        "macro_f1": {
+          "mean_pct": 54.09,
+          "std_pct": 0.61
+        }
+      }
+    },
+    "GCN": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 87.34,
+          "std_pct": 0.59
+        },
+        "auprc": {
+          "mean_pct": 48.06,
+          "std_pct": 2.73
+        },
+        "macro_f1": {
+          "mean_pct": 70.94,
+          "std_pct": 2.43
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 54.65,
+          "std_pct": 0.53
+        },
+        "auprc": {
+          "mean_pct": 17.07,
+          "std_pct": 0.44
+        },
+        "macro_f1": {
+          "mean_pct": 35.59,
+          "std_pct": 10.27
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 89.29,
+          "std_pct": 0.19
+        },
+        "auprc": {
+          "mean_pct": 53.94,
+          "std_pct": 3.22
+        },
+        "macro_f1": {
+          "mean_pct": 77.16,
+          "std_pct": 1.2
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 83.3,
+          "std_pct": 1.6
+        },
+        "auprc": {
+          "mean_pct": 23.79,
+          "std_pct": 2.43
+        },
+        "macro_f1": {
+          "mean_pct": 65.16,
+          "std_pct": 0.92
+        }
+      }
+    },
+    "GraphSAGE": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 90.12,
+          "std_pct": 0.48
+        },
+        "auprc": {
+          "mean_pct": 73.17,
+          "std_pct": 4.65
+        },
+        "macro_f1": {
+          "mean_pct": 84.25,
+          "std_pct": 2.26
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 73.7,
+          "std_pct": 0.52
+        },
+        "auprc": {
+          "mean_pct": 34.57,
+          "std_pct": 0.78
+        },
+        "macro_f1": {
+          "mean_pct": 63.33,
+          "std_pct": 0.51
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 89.42,
+          "std_pct": 1.36
+        },
+        "auprc": {
+          "mean_pct": 49.08,
+          "std_pct": 6.34
+        },
+        "macro_f1": {
+          "mean_pct": 77.62,
+          "std_pct": 1.87
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 71.45,
+          "std_pct": 2.24
+        },
+        "auprc": {
+          "mean_pct": 8.73,
+          "std_pct": 0.91
+        },
+        "macro_f1": {
+          "mean_pct": 56.47,
+          "std_pct": 0.64
+        }
+      }
+    },
+    "GAT": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 80.74,
+          "std_pct": 3.64
+        },
+        "auprc": {
+          "mean_pct": 45.46,
+          "std_pct": 11.09
+        },
+        "macro_f1": {
+          "mean_pct": 63.45,
+          "std_pct": 12.82
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 70.14,
+          "std_pct": 1.91
+        },
+        "auprc": {
+          "mean_pct": 28.9,
+          "std_pct": 1.98
+        },
+        "macro_f1": {
+          "mean_pct": 61.22,
+          "std_pct": 1.32
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 87.4,
+          "std_pct": 4.41
+        },
+        "auprc": {
+          "mean_pct": 45.6,
+          "std_pct": 14.62
+        },
+        "macro_f1": {
+          "mean_pct": 75.49,
+          "std_pct": 5.63
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 73.46,
+          "std_pct": 3.32
+        },
+        "auprc": {
+          "mean_pct": 13.47,
+          "std_pct": 2.83
+        },
+        "macro_f1": {
+          "mean_pct": 61.98,
+          "std_pct": 2.06
+        }
+      }
+    },
+    "GIN": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 84.35,
+          "std_pct": 0.75
+        },
+        "auprc": {
+          "mean_pct": 39.96,
+          "std_pct": 2.0
+        },
+        "macro_f1": {
+          "mean_pct": 71.2,
+          "std_pct": 1.37
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 56.98,
+          "std_pct": 0.82
+        },
+        "auprc": {
+          "mean_pct": 18.34,
+          "std_pct": 0.64
+        },
+        "macro_f1": {
+          "mean_pct": 53.58,
+          "std_pct": 0.41
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 81.29,
+          "std_pct": 1.66
+        },
+        "auprc": {
+          "mean_pct": 21.66,
+          "std_pct": 3.98
+        },
+        "macro_f1": {
+          "mean_pct": 65.38,
+          "std_pct": 3.05
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 78.7,
+          "std_pct": 2.19
+        },
+        "auprc": {
+          "mean_pct": 16.24,
+          "std_pct": 5.53
+        },
+        "macro_f1": {
+          "mean_pct": 61.62,
+          "std_pct": 5.93
+        }
+      }
+    },
+    "GATv2": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 85.39,
+          "std_pct": 3.19
+        },
+        "auprc": {
+          "mean_pct": 62.74,
+          "std_pct": 15.12
+        },
+        "macro_f1": {
+          "mean_pct": 76.2,
+          "std_pct": 13.69
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 72.83,
+          "std_pct": 0.75
+        },
+        "auprc": {
+          "mean_pct": 31.87,
+          "std_pct": 1.47
+        },
+        "macro_f1": {
+          "mean_pct": 62.23,
+          "std_pct": 0.56
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 73.25,
+          "std_pct": 10.0
+        },
+        "auprc": {
+          "mean_pct": 18.7,
+          "std_pct": 15.26
+        },
+        "macro_f1": {
+          "mean_pct": 63.16,
+          "std_pct": 9.02
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 79.89,
+          "std_pct": 4.8
+        },
+        "auprc": {
+          "mean_pct": 16.74,
+          "std_pct": 2.1
+        },
+        "macro_f1": {
+          "mean_pct": 62.99,
+          "std_pct": 1.34
+        }
+      }
+    },
+    "CARE-GNN": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 89.68,
+          "std_pct": 0.76
+        },
+        "auprc": {
+          "mean_pct": 50.56,
+          "std_pct": 3.96
+        },
+        "macro_f1": {
+          "mean_pct": 75.74,
+          "std_pct": 0.5
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 72.11,
+          "std_pct": 1.23
+        },
+        "auprc": {
+          "mean_pct": 31.09,
+          "std_pct": 1.71
+        },
+        "macro_f1": {
+          "mean_pct": 61.62,
+          "std_pct": 0.87
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 91.45,
+          "std_pct": 0.4
+        },
+        "auprc": {
+          "mean_pct": 72.27,
+          "std_pct": 1.09
+        },
+        "macro_f1": {
+          "mean_pct": 83.68,
+          "std_pct": 0.78
+        }
+      },
+      "T-Social": {
+        "status": "OOM"
+      }
+    },
+    "GraphConsis": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 64.23,
+          "std_pct": 13.83
+        },
+        "auprc": {
+          "mean_pct": 21.38,
+          "std_pct": 10.37
+        },
+        "macro_f1": {
+          "mean_pct": 55.35,
+          "std_pct": 8.09
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 78.91,
+          "std_pct": 0.88
+        },
+        "auprc": {
+          "mean_pct": 38.4,
+          "std_pct": 2.63
+        },
+        "macro_f1": {
+          "mean_pct": 64.96,
+          "std_pct": 2.54
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 92.61,
+          "std_pct": 0.47
+        },
+        "auprc": {
+          "mean_pct": 70.7,
+          "std_pct": 1.85
+        },
+        "macro_f1": {
+          "mean_pct": 85.37,
+          "std_pct": 0.48
+        }
+      },
+      "T-Social": {
+        "status": "OOM"
+      }
+    },
+    "PC-GNN": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 91.18,
+          "std_pct": 0.66
+        },
+        "auprc": {
+          "mean_pct": 77.92,
+          "std_pct": 1.49
+        },
+        "macro_f1": {
+          "mean_pct": 85.25,
+          "std_pct": 2.09
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 75.17,
+          "std_pct": 0.44
+        },
+        "auprc": {
+          "mean_pct": 36.6,
+          "std_pct": 0.91
+        },
+        "macro_f1": {
+          "mean_pct": 64.23,
+          "std_pct": 0.47
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 91.74,
+          "std_pct": 0.85
+        },
+        "auprc": {
+          "mean_pct": 74.77,
+          "std_pct": 0.98
+        },
+        "macro_f1": {
+          "mean_pct": 86.97,
+          "std_pct": 0.24
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 64.68,
+          "std_pct": 0.64
+        },
+        "auprc": {
+          "mean_pct": 4.3,
+          "std_pct": 0.09
+        },
+        "macro_f1": {
+          "mean_pct": 49.66,
+          "std_pct": 0.12
+        }
+      }
+    },
+    "BWGNN(homo)": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 88.56,
+          "std_pct": 0.87
+        },
+        "auprc": {
+          "mean_pct": 79.26,
+          "std_pct": 1.11
+        },
+        "macro_f1": {
+          "mean_pct": 90.48,
+          "std_pct": 0.98
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 72.15,
+          "std_pct": 0.59
+        },
+        "auprc": {
+          "mean_pct": 30.93,
+          "std_pct": 1.48
+        },
+        "macro_f1": {
+          "mean_pct": 61.24,
+          "std_pct": 0.39
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 93.08,
+          "std_pct": 1.57
+        },
+        "auprc": {
+          "mean_pct": 77.79,
+          "std_pct": 3.87
+        },
+        "macro_f1": {
+          "mean_pct": 86.97,
+          "std_pct": 1.51
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 84.4,
+          "std_pct": 3.01
+        },
+        "auprc": {
+          "mean_pct": 49.96,
+          "std_pct": 3.75
+        },
+        "macro_f1": {
+          "mean_pct": 76.37,
+          "std_pct": 1.82
+        }
+      }
+    },
+    "BWGNN(hetero)": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 84.64,
+          "std_pct": 1.31
+        },
+        "auprc": {
+          "mean_pct": 64.0,
+          "std_pct": 7.0
+        },
+        "macro_f1": {
+          "mean_pct": 80.41,
+          "std_pct": 4.29
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 77.62,
+          "std_pct": 2.37
+        },
+        "auprc": {
+          "mean_pct": 39.87,
+          "std_pct": 1.79
+        },
+        "macro_f1": {
+          "mean_pct": 66.54,
+          "std_pct": 0.73
+        }
+      },
+      "T-Finance": {
+        "status": "not_applicable"
+      },
+      "T-Social": {
+        "status": "not_applicable"
+      }
+    },
+    "H2-FDetector": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 83.81,
+          "std_pct": 2.57
+        },
+        "auprc": {
+          "mean_pct": 49.37,
+          "std_pct": 4.46
+        },
+        "macro_f1": {
+          "mean_pct": 72.46,
+          "std_pct": 4.01
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 72.38,
+          "std_pct": 1.13
+        },
+        "auprc": {
+          "mean_pct": 32.37,
+          "std_pct": 3.25
+        },
+        "macro_f1": {
+          "mean_pct": 63.97,
+          "std_pct": 0.66
+        }
+      },
+      "T-Finance": {
+        "status": "OOM"
+      },
+      "T-Social": {
+        "status": "OOM"
+      }
+    },
+    "GHRN(homo)": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 88.35,
+          "std_pct": 2.03
+        },
+        "auprc": {
+          "mean_pct": 74.5,
+          "std_pct": 4.57
+        },
+        "macro_f1": {
+          "mean_pct": 86.35,
+          "std_pct": 2.6
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 72.03,
+          "std_pct": 0.9
+        },
+        "auprc": {
+          "mean_pct": 30.76,
+          "std_pct": 1.24
+        },
+        "macro_f1": {
+          "mean_pct": 61.32,
+          "std_pct": 0.37
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 91.93,
+          "std_pct": 0.93
+        },
+        "auprc": {
+          "mean_pct": 65.94,
+          "std_pct": 4.38
+        },
+        "macro_f1": {
+          "mean_pct": 80.05,
+          "std_pct": 4.43
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 84.2,
+          "std_pct": 3.91
+        },
+        "auprc": {
+          "mean_pct": 37.04,
+          "std_pct": 11.02
+        },
+        "macro_f1": {
+          "mean_pct": 71.25,
+          "std_pct": 4.32
+        }
+      }
+    },
+    "GHRN(hetero)": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 84.4,
+          "std_pct": 2.77
+        },
+        "auprc": {
+          "mean_pct": 60.84,
+          "std_pct": 9.8
+        },
+        "macro_f1": {
+          "mean_pct": 78.81,
+          "std_pct": 4.45
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 75.33,
+          "std_pct": 1.44
+        },
+        "auprc": {
+          "mean_pct": 34.53,
+          "std_pct": 2.83
+        },
+        "macro_f1": {
+          "mean_pct": 63.62,
+          "std_pct": 1.41
+        }
+      },
+      "T-Finance": {
+        "status": "not_applicable"
+      },
+      "T-Social": {
+        "status": "not_applicable"
+      }
+    },
+    "GDN": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 92.16,
+          "std_pct": 0.12
+        },
+        "auprc": {
+          "mean_pct": 81.87,
+          "std_pct": 0.17
+        },
+        "macro_f1": {
+          "mean_pct": 89.75,
+          "std_pct": 0.05
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 75.92,
+          "std_pct": 0.51
+        },
+        "auprc": {
+          "mean_pct": 38.04,
+          "std_pct": 0.83
+        },
+        "macro_f1": {
+          "mean_pct": 64.81,
+          "std_pct": 0.25
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 88.75,
+          "std_pct": 1.79
+        },
+        "auprc": {
+          "mean_pct": 54.27,
+          "std_pct": 4.31
+        },
+        "macro_f1": {
+          "mean_pct": 76.62,
+          "std_pct": 3.9
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 67.69,
+          "std_pct": 1.49
+        },
+        "auprc": {
+          "mean_pct": 7.51,
+          "std_pct": 0.79
+        },
+        "macro_f1": {
+          "mean_pct": 55.76,
+          "std_pct": 0.82
+        }
+      }
+    },
+    "GAGA": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 82.61,
+          "std_pct": 6.87
+        },
+        "auprc": {
+          "mean_pct": 56.59,
+          "std_pct": 6.6
+        },
+        "macro_f1": {
+          "mean_pct": 76.85,
+          "std_pct": 8.08
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 71.61,
+          "std_pct": 2.13
+        },
+        "auprc": {
+          "mean_pct": 31.96,
+          "std_pct": 3.37
+        },
+        "macro_f1": {
+          "mean_pct": 61.81,
+          "std_pct": 1.69
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 92.36,
+          "std_pct": 1.45
+        },
+        "auprc": {
+          "mean_pct": 64.34,
+          "std_pct": 6.01
+        },
+        "macro_f1": {
+          "mean_pct": 81.1,
+          "std_pct": 2.6
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 78.92,
+          "std_pct": 1.26
+        },
+        "auprc": {
+          "mean_pct": 23.72,
+          "std_pct": 4.81
+        },
+        "macro_f1": {
+          "mean_pct": 65.58,
+          "std_pct": 3.3
+        }
+      }
+    },
+    "ConsisGAD(GNN)": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 92.01,
+          "std_pct": 0.71
+        },
+        "auprc": {
+          "mean_pct": 78.49,
+          "std_pct": 0.4
+        },
+        "macro_f1": {
+          "mean_pct": 85.53,
+          "std_pct": 0.51
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 80.95,
+          "std_pct": 0.36
+        },
+        "auprc": {
+          "mean_pct": 43.25,
+          "std_pct": 0.31
+        },
+        "macro_f1": {
+          "mean_pct": 67.62,
+          "std_pct": 0.31
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 94.72,
+          "std_pct": 0.11
+        },
+        "auprc": {
+          "mean_pct": 83.92,
+          "std_pct": 0.15
+        },
+        "macro_f1": {
+          "mean_pct": 89.73,
+          "std_pct": 0.38
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 93.54,
+          "std_pct": 0.35
+        },
+        "auprc": {
+          "mean_pct": 53.4,
+          "std_pct": 1.28
+        },
+        "macro_f1": {
+          "mean_pct": 76.45,
+          "std_pct": 1.06
+        }
+      }
+    },
+    "ConsisGAD": {
+      "Amazon": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 93.91,
+          "std_pct": 0.58
+        },
+        "auprc": {
+          "mean_pct": 83.33,
+          "std_pct": 0.34
+        },
+        "macro_f1": {
+          "mean_pct": 90.03,
+          "std_pct": 0.53
+        }
+      },
+      "YelpChi": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 83.36,
+          "std_pct": 0.53
+        },
+        "auprc": {
+          "mean_pct": 47.33,
+          "std_pct": 0.58
+        },
+        "macro_f1": {
+          "mean_pct": 69.72,
+          "std_pct": 0.3
+        }
+      },
+      "T-Finance": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 95.33,
+          "std_pct": 0.3
+        },
+        "auprc": {
+          "mean_pct": 86.63,
+          "std_pct": 0.44
+        },
+        "macro_f1": {
+          "mean_pct": 90.97,
+          "std_pct": 0.63
+        }
+      },
+      "T-Social": {
+        "status": "reported",
+        "auroc": {
+          "mean_pct": 94.31,
+          "std_pct": 0.2
+        },
+        "auprc": {
+          "mean_pct": 58.38,
+          "std_pct": 2.1
+        },
+        "macro_f1": {
+          "mean_pct": 78.08,
+          "std_pct": 0.54
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+\scriptsize
+\setlength{\tabcolsep}{0.95pt}
+\begin{tabular}{@{}llcccccc@{}}
+\toprule
+ & & \multicolumn{4}{c}{Dataset AUROC / AUPRC (\%)} & \multicolumn{2}{c}{4-Graph Mean} \\
+\cmidrule(lr){3-6}\cmidrule(lr){7-8}
+Method & Val & Amazon & YelpChi & T-Finance & T-Social & ROC & PRC \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{(a) Protocol B: 10 GADBench splits (100 train labels; Val = validation labels used)}} \\
+TFM4GAD-v2.5~\cite{liu2026tfm4gad} & 0 & 96.13/\runnerup{87.25} & 71.65/31.70 & 94.46/79.52 & \best{97.17}/\runnerup{87.27} & 89.85 & 71.43 \\
+TFM4GAD-LimiX~\cite{liu2026tfm4gad} & 0 & 96.14/85.49 & 70.52/31.48 & \best{95.96}/\best{84.83} & 96.98/87.01 & 89.90 & 72.20 \\
+BRACE-Ultra (12c, TO) & 0 & \runnerup{96.23}/86.98 & \runnerup{80.84}/\runnerup{44.69} & 95.49/83.11 & 96.80/85.45 & \runnerup{92.34} & \runnerup{75.06} \\
+GADBench max~\cite{tang2023gadbench} & 100 & 95.20/85.60 & 69.30/27.40 & 95.00/81.10 & 93.60/58.20 & 88.28 & 63.08 \\
+SignGAD~\cite{huang2026signgad} & 100 & 93.79/72.61 & 75.53/38.13 & 92.46/76.85 & 93.61/56.08 & 88.85 & 60.92 \\
+BRACE ($\mathrm{C0}$)\textsuperscript{\S} & 100 & 96.58/87.93 & 79.34/42.54 & 94.86/80.66 & 94.73/54.15 & 91.38 & 66.32 \\
+BRACE-Ultra (12c) & 100 & \best{96.45}/\best{87.51} & \best{81.35}/\best{45.58} & \runnerup{95.73}/\runnerup{84.06} & \runnerup{97.06}/\best{87.68} & \best{92.65} & \best{76.21} \\
+\midrule
+\multicolumn{8}{@{}l}{\emph{(b) Protocol S: 5 seeds on pinned split (86/459/393/578 train; disjoint S-test)}} \\
+TFM4GAD-LimiX~\cite{liu2026tfm4gad} & 0 & 91.81/62.43 & 81.32/44.40 & \runnerup{95.81}/84.45 & \runnerup{97.58}/90.22 & 91.63 & 70.37 \\
+TFM4GAD-v2.5~\cite{liu2026tfm4gad} & 0 & 94.68/78.72 & 81.06/43.45 & 94.25/80.07 & \best{98.14}/\best{92.20} & 92.03 & 73.61 \\
+BRACE-Ultra (TO)\textsuperscript{*} & 0 & 95.71/83.89 & \runnerup{90.35}/\runnerup{65.24} & 95.64/83.18 & 97.11/90.46 & \runnerup{94.70} & \runnerup{80.69} \\
+SpaceGNN~\cite{dong2025spacegnn} & 33\% & 86.54/71.23 & 71.67/30.34 & 94.09/80.36 & 93.16/70.93 & 86.37 & 63.21 \\
+ConsisGAD~\cite{chen2024consisgad} & 33\% & 93.91/83.33 & 83.36/47.33 & 95.33/\best{86.63} & 94.31/58.38 & 91.73 & 68.92 \\
+SignGAD~\cite{huang2026signgad} & 33\% & 90.22/54.05 & 80.70/44.48 & 87.52/70.15 & 90.91/59.70 & 87.34 & 57.09 \\
+BRACE ($\mathrm{C0}$) & 33\% & \best{96.28}/\best{87.19} & 85.56/54.86 & 95.51/82.59 & 94.16/50.15 & 92.88 & 68.70 \\
+BRACE-Ultra\textsuperscript{*} & 33\% & \runnerup{96.10}/\runnerup{87.13} & \best{90.61}/\best{66.22} & \best{95.96}/\runnerup{85.16} & 97.29/\runnerup{90.93} & \best{94.99} & \best{82.36} \\
+\midrule
+Graph wt.\ (TV, B/S) & -- & 53.7/27.9\% & 94.4/100.0\% & 84.3/78.5\% & 98.2/95.2\% & \multicolumn{2}{c}{82.7/75.4\%} \\
+\bottomrule
+\end{tabular}

@@ -1,0 +1,39 @@
+{
+ "run": "2022Q2",
+ "epochs": 2000,
+ "command": [
+  "scripts/tgar/upstream/train.py",
+  "--net",
+  "TGAR",
+  "--year",
+  "2022",
+  "--quarter",
+  "2",
+  "--epochs",
+  "2000"
+ ],
+ "started_at_utc": "2026-09-24T08:22:44+00:00",
+ "seconds": 77.3321949730016,
+ "upstream_blobs": {
+  "TGAR.py": "5c66b6c34a2a7f7f499a02ff033d32dc7e94125f",
+  "train.py": "4eb29dd6b4b18c378bf5cbefb34a3b6ee1ef20bc",
+  "utils.py": "98070737b8ec0ceafcb12d76ffa6694fb1015742",
+  "GCN.py": "22a097245fc7e96047fc9a844eac89bb92b4cc33",
+  "GAT.py": "94870b02391a026eb08d6a99104497a69ca7718d"
+ },
+ "report": "\nTGAR epochs 2000\n              precision    recall  f1-score   support\n\n           0    0.77008   0.91573   0.83661      1068\n           1    0.84717   0.88701   0.86663      1956\n           2    0.00000   0.00000   0.00000       250\n           3    0.86423   0.83438   0.84904      1274\n\n    accuracy                        0.83026      4548\n   macro avg    0.62037   0.65928   0.63807      4548\nweighted avg    0.78728   0.83026   0.80702      4548\n\n",
+ "files": {
+  "train_file": "2021Q4",
+  "test_file": "2022Q1"
+ },
+ "versions": {
+  "python": "3.11.15",
+  "torch": "2.6.0+cu124",
+  "torch_geometric": "2.8.0.post1",
+  "pyg_lib": "0.5.0+pt26cu124",
+  "host": "server-b"
+ },
+ "device": "NVIDIA GeForce RTX 4090",
+ "acc": 0.83026,
+ "macro_f1": 0.63807
+}

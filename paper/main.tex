@@ -1,0 +1,59 @@
+\documentclass[runningheads]{llncs}
+
+\pdfsuppressptexinfo=-1
+\emergencystretch=1.5em
+
+\usepackage[T1]{fontenc}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb}
+\let\origRightarrow\Rightarrow
+\usepackage{marvosym}
+\let\Rightarrow\origRightarrow
+\usepackage{bm}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{multirow}
+\usepackage{makecell}
+\usepackage{array}
+\usepackage[section]{placeins}
+\usepackage[table]{xcolor}
+\usepackage{url}
+\usepackage[hidelinks,
+  pdftitle={BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection},
+  pdfauthor={Zihe Wei, Zilong Yang, and Sheng Xiang}
+]{hyperref}
+\renewcommand\UrlFont{\color{blue}\rmfamily}
+
+\newcommand{\best}[1]{\textbf{#1}}
+\newcommand{\runnerup}[1]{\underline{#1}}
+\newcommand{\corr}{\textsuperscript{(\Letter)}}
+
+\hyphenation{TabPFN Light-GBM HFTCRNet in-ter-bank Consis-GAD Space-GNN Sign-GAD Graph-SAGE GPR-GNN}
+
+\begin{document}
+
+\title{BRACE: Calibrated Multi-View Tabular Ensembles for Interbank Credit Rating and Graph Anomaly Detection}
+\titlerunning{BRACE: Calibrated Multi-View Tabular Ensembles}
+
+\author{Zihe Wei \and Zilong Yang \and Sheng Xiang\corr}
+\authorrunning{Z. Wei et al.}
+\institute{School of Computer Science and Technology, Tongji University, Shanghai, China\\
+\email{\{weizihe, 2353257, xiangsheng\}@tongji.edu.cn}}
+
+\maketitle
+
+\input{sections/00_abstract}
+\input{sections/01_intro}
+\input{sections/02_problem}
+\input{sections/03_method}
+\input{sections/04_setup}
+\input{sections/05_results}
+\input{sections/06_related}
+\input{sections/07_conclusion}
+
+\bibliographystyle{splncs04}
+\bibliography{refs}
+
+\input{sections/08_appendix}
+
+\end{document}

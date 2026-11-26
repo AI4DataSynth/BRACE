@@ -1,0 +1,237 @@
+{
+  "status": "passed",
+  "quarter": "2019Q1",
+  "episodes": 9,
+  "cells": 27,
+  "threads": {
+    "OMP": 4,
+    "OpenBLAS": 4,
+    "MKL": 4,
+    "torch": 4
+  },
+  "max_noise": 0.0,
+  "max_difference": 0.0,
+  "fold_mutant": "2019Q1/43: this scikit-learn's split differs from stage 1a's",
+  "posterior_mutant": "TabPFN-lag__2019Q1__0__43: posterior difference 0.010000000000000009 > 1e-06",
+  "repeat": [
+    {
+      "lag": {
+        "cell": "2019Q1__0__43",
+        "max_abs_diff": 0.0
+      },
+      "sl": {
+        "cell": "2019Q1__0__43",
+        "max_abs_diff": 0.0
+      },
+      "hs1": {
+        "cell": "2019Q1__0__43",
+        "max_abs_diff": 0.0
+      }
+    },
+    {
+      "lag": {
+        "cell": "2019Q1__0__43",
+        "max_abs_diff": 0.0
+      },
+      "sl": {
+        "cell": "2019Q1__0__43",
+        "max_abs_diff": 0.0
+      },
+      "hs1": {
+        "cell": "2019Q1__0__43",
+        "max_abs_diff": 0.0
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "structure": "lag",
+      "episode": "2019Q1__0__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "lag",
+      "episode": "2019Q1__1__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "lag",
+      "episode": "2019Q1__2__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "lag",
+      "episode": "2019Q1__0__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "lag",
+      "episode": "2019Q1__1__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "lag",
+      "episode": "2019Q1__2__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "lag",
+      "episode": "2019Q1__0__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "lag",
+      "episode": "2019Q1__1__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "lag",
+      "episode": "2019Q1__2__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__0__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__1__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__2__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__0__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__1__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__2__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__0__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__1__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "sl",
+      "episode": "2019Q1__2__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__0__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__1__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__2__43",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__0__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__1__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__2__44",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__0__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__1__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    },
+    {
+      "structure": "hs1",
+      "episode": "2019Q1__2__45",
+      "noise": 0.0,
+      "difference": 0.0,
+      "tolerance": 1e-06
+    }
+  ]
+}

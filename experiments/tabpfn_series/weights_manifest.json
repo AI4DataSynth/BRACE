@@ -1,0 +1,61 @@
+{
+  "source_package": {
+    "name": "tabpfn",
+    "version": "9.0.0",
+    "default_mapping": "https://github.com/PriorLabs/TabPFN/blob/v9.0.0/src/tabpfn/model_loading.py"
+  },
+  "candidates": {
+    "C2": {
+      "model_version": "v2.5",
+      "sha256": "2d0fbd257a5a274f2a219836d5a68e9c27224845936b4685d85dd42e2b8092aa",
+      "filename": "tabpfn-v2.5-classifier-v2.5_default-2.ckpt",
+      "repo": "Prior-Labs/tabpfn_2_5",
+      "revision": "6c45f3a6d0d07c6c5f62572e04a0c2929de91b8b",
+      "license": "tabpfn-2.5-license-v1.1",
+      "license_version": "v1.1",
+      "size_bytes": 42929867,
+      "is_package_default": false,
+      "remote_verified": true,
+      "status": "verified"
+    },
+    "C3": {
+      "model_version": "v2.6",
+      "sha256": "0578fa56f97e11024e31735aaec2c4e7332584b7730242fbaf6c0bbd0299206a",
+      "filename": "tabpfn-v2.6-classifier-v2.6_default.ckpt",
+      "repo": "Prior-Labs/tabpfn_2_6",
+      "revision": "24148873a9a5992b429833d07363690dcffd02a8",
+      "license": "tabpfn-2.6-license-v1.0",
+      "license_version": "v1.0",
+      "size_bytes": 43044699,
+      "is_package_default": true,
+      "remote_verified": true,
+      "status": "verified"
+    },
+    "C4": {
+      "model_version": "v3",
+      "sha256": "d0d865d54dfbc524f5703104be90620182dca7e5fb2c16de72e9959ea18f3988",
+      "filename": "tabpfn-v3-classifier-v3_default.ckpt",
+      "repo": "Prior-Labs/tabpfn_3",
+      "revision": "24a16a89d245878b846555110985634aa2e656d7",
+      "license": "tabpfn-3-license-v1.0",
+      "license_version": "v1.0",
+      "size_bytes": 212804803,
+      "is_package_default": true,
+      "remote_verified": true,
+      "status": "verified"
+    },
+    "C5": {
+      "model_version": "v3.5",
+      "sha256": "ece4d67eadfea42eb0e610df5189bea60cb7f31073d81e9c7a019b76eacf0be3",
+      "filename": "tabpfn-v3.5-20260909.safetensors",
+      "repo": "Prior-Labs/tabpfn_3_5",
+      "revision": "06bf2ba35c80a92a3b9abb436b99cf49e7a0365e",
+      "license": "tabpfn-3-5-license-v1.0",
+      "license_version": "v1.0",
+      "size_bytes": 876027932,
+      "is_package_default": true,
+      "remote_verified": true,
+      "status": "verified"
+    }
+  }
+}

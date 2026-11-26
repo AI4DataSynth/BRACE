@@ -1,0 +1,30 @@
+\section{Introduction}
+\label{sec:intro}
+
+Systemic credit defaults and organized digital fraud inflict severe economic losses, drawing continuous attention from financial institutions, platform operators, and regulators. Reliable risk assessment across networked entities is essential for safeguarding counterparty solvency, pricing credit, and curbing anomalies under uneven disclosures and uncertain relational links.
+
+Within this landscape, our primary scope is \emph{partial-disclosure interbank credit rating}. Quarterly bank filings arrive staggered, leaving updated grades for early filers while most banks await assessment. On AI4Risk~\cite{interbank_repo}, Tang et~al.~\cite{tang2025dptap} formalize predicting four-class quarter-$t$ grades for $\approx 4{,}150$ query banks from lagged ratios and ratings of all 4,548 banks up to $t-1$ plus $\le 400$ disclosed support banks across 2016--2023 (Fig.~\ref{fig:teaser}a), alongside U.S.\ Call Reports~\cite{fdic_callreports} and observed anomaly graphs~\cite{tang2023gadbench}.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig1_teaser.pdf}
+\caption{\textbf{Without reading the estimated interbank network, BRACE beats every graph and tabular baseline across 2019--2023, including preregistered 2023.} (a)~Annual query Macro-F1 of BRACE, top tabular and graph baselines (Table~\ref{tab:main}), and persistence. (b)~Quarterly accuracy of own prior rating vs.\ neighbors' majority prior rating relative to chance $\sum_k p_k^2$.}
+\label{fig:teaser}
+\end{figure}
+
+Prior methods span three classical paradigms: (1)~\emph{machine learning}, such as logistic regression and LightGBM~\cite{ke2017lightgbm,grinsztajn2022tree} fitted on historical panels or support banks; (2)~\emph{deep learning}, using MLPs and sequential encoders to model nonlinear attribute dynamics; and (3)~\emph{graph neural networks (GNNs)}, adapting spatial~\cite{kipf2017gcn,velickovic2018gat}, heterophilous~\cite{hamilton2017graphsage,chien2021gprgnn}, and spectral/fraud GNNs~\cite{tang2022bwgnn,xiang2023gtan,chen2024consisgad} to minimum-density bank networks~\cite{anand2015filling} via TGAR~\cite{tgar}, PSAGNN~\cite{psagnn}, HFTCRNet~\cite{hftcrnet}, and DPTAP~\cite{tang2025dptap}.
+
+Recently, \emph{Tabular Foundation Models (TFMs)} pretrained via in-context learning~\cite{muller2022pfn}---TabPFN~\cite{hollmann2025tabpfn,tabpfn25,tabpfn26}, TabICL~v2~\cite{tabiclv2}, and LimiX-16M~\cite{zhang2025limix}---have set a new state of the art under scarce labels, inferring posteriors in one pass to beat tuned GBDTs~\cite{baesens2026foundation}, while G2TFM~\cite{eremeev2025g2tfm}, GraphPFN~\cite{graphpfn}, and TFM4GAD~\cite{liu2026tfm4gad} flatten neighbor moments and Laplacian eigenvectors into TFM inputs.
+
+Despite these advances, existing GNN and TFM methods face sharp limitations. On interbank panels, confidential exposures force GNNs onto reconstructed graphs where neighbors' majority prior rating trails chance $\sum_k p_k^2$ in 18/20 quarters (Fig.~\ref{fig:teaser}b) under negative adjusted homophily~\cite{platonov2023characterizing}, leaving every GNN behind a matched MLP, whereas raw TFMs ignore \emph{cutoff drift} ($15\%$--$69\%$ re-cutting), \emph{label shift} ($\approx 17/36/34/12\%$), and non-decomposable Macro-F1~\cite{ye2012optimizing,narasimhan2024consistent}. On observed graphs, single-table TFM flattenings~\cite{liu2026tfm4gad} collapse multi-relation edges, seesaw across single backbones, alias disconnected component nullspaces, and lack noise gating.
+
+To overcome these limitations, we propose \textbf{BRACE} (\emph{Bank Rating with Calibrated Ensembles}), decoupling multi-view posteriors from calibrated decisions (Fig.~\ref{fig:framework}). Stage~1 omits estimated bank edges to cross-fit nine posteriors pairing cutoff-realigned historical GBDT heads with history-context TabPFN~v2, while \textbf{BRACE-Ultra} pools TabPFN and LimiX-16M over ego, per-relation, and component-deflated Beta wavelet views on graphs. Stage~2 gates views via KKT-certified log-score pooling before BCTS~\cite{alexandari2020bcts}, panel MAP-EM~\cite{saerens2002adjusting}, and F1-aligned decoding.
+
+Experiments across three banking panels and four anomaly graphs up to 5.78M nodes confirm both mechanisms. Support recalibration and MAP-EM alone lift tuned LightGBM from $56.37$ to $74.07$ ($\ge +7.29$ over all GNNs), while frozen BRACE hits $76.15$ on 2023---beating 12 published baselines, six hetero/spectral GNNs ($66.78$ HFTCRNet, $65.90$ BWGNN), and Stage-2 TabPFN ($75.58$) across 2019--2023 and eight FDIC years. Meanwhile, KKT pooling assigns $5.6\%$ graph weight on bank edges ($70.45$ dev MF1) versus $27.9\%$--$100.0\%$ on anomaly graphs, topping TFM4GAD and SignGAD~\cite{huang2026signgad} ($94.70/80.69$ vs.\ $92.03/73.61$ on S; $92.34/75.06$ vs.\ $89.90/72.20$ unscreened \texttt{12c} on B) and halving $100\%$-rewiring loss.
+
+Our main contributions are summarized as follows:
+\begin{itemize}
+\item \textbf{Diagnosing and solving partial-disclosure bank rating.} We show non-graph shifts dominate reconstructed bank graphs and design BRACE, achieving preregistered superiority on held-out 2023 (over 87 Base and 120 Base $\cup$ Matched arms) and transferring across eight U.S.\ Call Report years.
+\item \textbf{Adaptive multi-view spectral-relational pooling.} We introduce \emph{BRACE-Ultra} with per-relation and component-deflated Beta wavelet views gated by KKT pooling, adapting automatically from noisy bank edges ($\le 0.37$ pt GNN rewiring sensitivity) to 5.78M-node anomaly graphs.
+\item \textbf{Protocol forensics and reproducible audit.} We uncover evaluation confounds in bank GNN scripts, TFM4GAD eigensolvers, and cross-protocol GAD masks, releasing full code and KKT certificates.
+\end{itemize}

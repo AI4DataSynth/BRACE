@@ -1,0 +1,99 @@
+\section{Experimental Results}
+\label{sec:results}
+
+\subsection{RQ1: Decomposing Gains Over Graph and Tabular Baselines}
+\label{sec:rq1}
+
+\begin{table}[t]
+\centering
+\caption{\textbf{Output alignment rescues tabular baselines over GNNs, and Stage-1 history pooling lifts BRACE past Stage-2-calibrated TabPFN.} Query Macro-F1 and Acc ($\times 100$, 36 episodes/yr); bottom: cellwise MF1 leads $d$. \textsuperscript{\textdagger}Post-2023. \textsuperscript{\textdaggerdbl}2019--22 (2023 sealed). \texttt{R2}: support head $R(\cdot)$; \texttt{D*}: dev MAP-EM ($c^\star{=}300$), argmax.}
+\label{tab:main}
+\input{tables/tab_main}
+\end{table}
+
+\textbf{Three-step decomposition of the gain.} Table~\ref{tab:main} isolates three effects. \emph{First, tabular priors beat every GNN}: adding heterophilous GraphSAGE ($56.78$ dev MF1), spectral BWGNN ($59.23$ dev, $+12.30$ over GCN and ahead of TGAR and HFTCRNet), and GPR-GNN ($28.07$ under 2000-epoch decay) changes $0/45$ cell maxima over 2019--2023, leaving raw TabPFN~v2 ($66.67$ dev / $75.23$ in 2023) on top. \emph{Second, output alignment rescues single learners}: tuned LightGBM with support recalibration $R(\cdot)$ (\texttt{R2}) and dev MAP-EM ($c^\star{=}300$, argmax; \texttt{D*}) hits $66.41$ dev MF1 ($+10.75$ vs.\ argmax) and $74.07$ on 2023 ($+17.70$), topping every GNN by $\ge 7.29$ pts without F1 decoding or a TFM; Stage~2 on standalone TabPFN~v2 lifts MF1 from $66.67 \to 68.67$ dev ($+2.00$) and $75.23 \to 75.58$ on 2023. \emph{Third, Stage-1 history and KKT pooling top calibrated TabPFN}: frozen BRACE hits $69.86$ dev MF1 and $76.15$ ($78.36\%$ Acc) on held-out 2023, beating Stage-2 \texttt{TabPFN-lag} by $+1.18$ dev pts ($35/36$ cells) and $+0.56$ on 2023 ($9/9$ cells, superior yearly), and BWGNN by $+10.63$ dev pts ($180/180$ episodes; $+5.71$/$+5.65$ over BWGNN+\texttt{R2}/GraphSAGE+\texttt{R2}). Table~\ref{tab:heldout} and Fig.~\ref{fig:leads}a confirm preregistered 2023 superiority over Base ($87$ arms, $+0.57$, $9/9$; 95\% CI $[+0.30, +0.68]$), Base $\cup$ Matched ($120$ arms, $+0.40$, $9/9$), Published ($+0.89$), and the 18-arm set ($+0.89$), lifting minority tiers~3--4 by $+8.2$/$+8.0$ F1 and transition precision ($57.8\%$--$66.2\%$ vs.\ $49.8\%$--$55.6\%$).
+
+\begin{table}[tb]
+\centering
+\caption{\textbf{Frozen BRACE achieves preregistered superiority on held-out 2023, including over Matched Stage-2 TabPFN arms, and retains it against the 18-arm GNN set (\textsuperscript{\textdagger})} ($d$ in MF1 pts over 9 cells).}
+\label{tab:heldout}
+\input{tables/tab_heldout}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig3_leads.pdf}
+\caption{\textbf{BRACE wins every Interbank cell against published baselines and stays superior or non-inferior across all eight external Call Report years.} (a)~Interbank cell leads over Published (filled) and Base (open). (b)~Post-hoc external FDIC-1 and FDIC-2 leads over Published relative to the $-0.5$ non-inferiority margin.}
+\label{fig:leads}
+\end{figure}
+
+\subsection{RQ2: Transfer Under Low Churn and Zero Prior Shift}
+\label{sec:rq2}
+
+\begin{table}[tb]
+\centering
+\caption{\textbf{BRACE and BRACE-2.6 stay superior or non-inferior across all eight zero-prior-shift U.S.\ Call Report years.} Top: query Macro-F1 ($\times 100$). Bottom: mean cellwise lead $d$ and verdict (\textsuperscript{S}~superior, \textsuperscript{N}~non-inferior; vs.\ Base on FDIC-1 and BRACE-2.6 vs.\ BRACE on FDIC-2 are preregistered, vs.\ pub.\ post-hoc).}
+\label{tab:fdic}
+\input{tables/tab_fdic}
+\end{table}
+
+\textbf{Robustness without synthetic support-to-query shift.} FDIC-1 and FDIC-2 test whether BRACE relies on AI4Risk's balanced-support shift (Table~\ref{tab:fdic}, Fig.~\ref{fig:leads}b): grades are exact quartiles (\texttt{25/25/25/25\%}, zero shift), while lower churn ($17\%$--$30\%$) lifts Persistence to $75.60$--$80.52$ MF1 and narrows headroom. Without retuning, MAP-EM shrinks toward uniform priors, keeping BRACE preregistered non-inferior to all 87 Base arms on FDIC-1 (95\% CI $\ge -0.18$, all $36/36$ cells $\ge -0.23$ pts; superior in 2012, $7/9$ cells) and superior to Published in 2012--2014; on FDIC-2, BRACE-2.6 is preregistered superior to BRACE in 2016--2018 and superior to Published in 2016--2017 ($8/9$, $7/9$ cells; all $36/36$ cells $\ge -0.16$), while GNNs trail by $0.9$--$21.2$ pts.
+
+\subsection{RQ3: Stage-2 Ablation on Stored Posteriors}
+\label{sec:rq3}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig4_ablation.pdf}
+\caption{\textbf{Soft-count Macro-F1 decoding drives the largest Stage-2 gain, complemented by BCTS calibration and KKT pooling.} Change in (a)~Macro-F1 and (b)~accuracy on stored posteriors (2023 diagnostics are post-hoc).}
+\label{fig:ablation}
+\end{figure}
+
+\textbf{F1 decoding outweighs prior shift alone.} Fixing Stage-1 posteriors (Fig.~\ref{fig:ablation}), reverting from soft-count F1 ascent to calibrated argmax drops MF1 by $2.54$ dev pts ($36/36$ cells) and $0.48$ on 2023 ($9/9$); MAP-EM + argmax still loses $2.35$/$0.69$, showing F1 coordinate ascent (rather than prior adjustment alone) drives most of Stage~2. Dropping BCTS or using scalar $T$ costs $0.51$--$0.65$ dev and $0.33$--$0.37$ in 2023 (lifting Acc by $0.59$--$0.70$) and worsens prior-adjusted NLL ($0.592$--$0.595$ vs.\ $0.579$ dev; $0.558$--$0.560$ vs.\ $0.550$ in 2023), Brier, and ECE. KKT pooling tops the best single arm (\texttt{TabPFN-Level+H} by $+0.90$ dev; \texttt{TabPFN-Lag} by $+0.56$ in 2023), while equal weights lose $0.41$/$0.58$, logistic heads alone lose $1.55$/$1.80$, and dropping history costs $0.41$ dev.
+
+\subsection{RQ4: Why Message Passing Fails on Reconstructed Bank Graphs}
+\label{sec:rq4}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig5_graph.pdf}
+\caption{\textbf{Controlled falsification shows negative or negligible rating signal across homophilous, heterophilous, and spectral GNNs on $\mathcal{G}_{t-1}$.} (a)~Adjusted homophily and label informativeness. (b)~Transductive $\phi^{\mathrm{lev}}$ GNNs minus a 256-unit MLP. (c)~Self-loops or rewired edges. (d)~Lag-row TabPFN with 154 graph cols.}
+\label{fig:graph}
+\end{figure}
+
+\textbf{Five falsifications rule out homophily mismatch.} On $\mathcal{G}_{t-1}$ (Fig.~\ref{fig:graph}): (i)~adjusted homophily~\cite{platonov2023characterizing} is negative in all 20 quarters ($-0.165$ to $-0.015$) with label informativeness $0.001$--$0.054$ (Fig.~\ref{fig:graph}a); (ii)~in transductive tests (74-dim $\phi^{\mathrm{lev}}$, $80/20$ $\mathcal{S}_t$ split, 300 balanced epochs), GraphSAGE ($60.32$ dev / $69.97$ in 2023), GPR-GNN ($60.82$ / $70.89$), and BWGNN ($61.57$ / $70.73$) top GCN ($56.14$ / $65.27$), yet \emph{all four trail a 256-unit MLP yearly} ($64.70$ / $72.91$; $-3.14$ to $-8.56$ dev MF1, $\le 1/36$ positive dev cells; Fig.~\ref{fig:graph}b), while GPR-GNN drives odd-hop sums negative in $144/144$ dev episodes (mean $-0.594$) on 70 ratios and, given $\mathbf{e}_{y_{t-1}}$, lifts ego $\gamma_0$ ($0.100 \to +0.377$) while canceling $\sum_{k=1}^{10}\gamma_k$ ($0.900 \to 0.128$); (iii)~Correct and Smooth~\cite{huang2021cs} loses $0.99$/$7.68$ pts at $\alpha_s{=}0.2$/$0.5$; (iv)~loops/rewirings in TGAR/HFTCRNet move dev MF1 by $\le 0.37$ pts (Fig.~\ref{fig:graph}c); and (v)~154 neighbor cols in TabPFN shift MF1 by $-0.19$/$+0.01$ (Fig.~\ref{fig:graph}d).
+
+\subsection{RQ5: Counterfactual Part A: Bank Exposure Wavelets}
+\label{sec:rq5}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig6_backbones.pdf}
+\caption{\textbf{BRACE scales from 25 banks/class; KKT gives 5.6\%--8.2\% mean weight to wavelets.} (a)~Support sweep (2019--22). (b)~Backbones and pools.}
+\label{fig:backbones}
+\end{figure}
+
+\textbf{KKT gating down-weights weak exposure signal without hurting tabular priors.} For $k \in \{10, 25, 50, 100, 200\}$/class (Fig.~\ref{fig:backbones}a), BRACE wins $141/144$ cells from $k{=}25$ up ($+2.67$ at $k{=}25$, $+3.41$ at $k{=}200$). With \texttt{Lag+H} + Stage~2 (Fig.~\ref{fig:backbones}b), backbones hit $68.07$ dev MF1 for TabICL~v2~\cite{tabiclv2}, $68.63$ LimiX-16M~\cite{zhang2025limix} ($69.11$ \texttt{Level+H}), $68.95$ TabPFN~v2, $69.64$ v3.5~\cite{tabpfn35}, $69.71$ v2.5~\cite{tabpfn25}, and $70.05$ v2.6~\cite{tabpfn26}; stacking hits $70.07$ in \emph{BRACE-LimiX} ($76.15$ on 2023), $70.34$ in \emph{BRACE-2.6} ($76.79$ on 2023), and $70.37$ in \emph{BRACE-CF-13} ($20.4\%$ LimiX wt.; $70.43$ +v3.5). Adding counterparty momentum and $\log(1+|W|)$ wavelets (\emph{BRACE-Ultra-Bank}, 2023 sealed), \texttt{net-sl} ($68.62$) and \texttt{net-hssl} ($69.22$) edge graph-free peers ($+0.37$/$+0.11$), while KKT assigns $8.2\%$ ($15\mathrm{c}$, $70.38$, $+0.01$ vs.\ $13\mathrm{c}$; $70.39$ w/ net head) and $5.6\%$ ($18\mathrm{c}$, $70.45$ MF1, $75.02\%$ Acc; $+0.02$ vs.\ $16\mathrm{c}$, $+0.59$ vs.\ BRACE, $115/144$) mean weight.
+
+\subsection{RQ6: Counterfactual Part B: Informative Anomaly Graphs}
+\label{sec:rq6}
+
+\begin{table}[!t]
+\centering
+\caption{\textbf{On observed graphs, KKT pooling assigns 27.9\%--100.0\% weight to spectral/relational views and leads TFM4GAD in AUROC/AUPRC.} Test AUROC/AUPRC (\%; stds and all 25 GADBench / 18 ConsisGAD baselines in Appendix~\ref{app:gad}). \texttt{12c}: unscreened $3{\times}4$ TFM pool; \textsuperscript{*}10-TFM (S), \textsuperscript{\S}$\mathrm{C0}$ (unranked on B): S-val pools; SignGAD: \texttt{refit\_off}.}
+\label{tab:gad}
+\input{tables/tab_gad}
+\end{table}
+
+\begin{figure}[!t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig7_rewire.pdf}
+\caption{\textbf{Edge rewiring lowers KKT graph weight and halves YelpChi noise loss vs.\ \texttt{Ego-3TFM}.} Splits $0$--$4$: (a)~KKT weight; (b)~YelpChi gain ($\pm 1$ SEM).}
+\label{fig:rewire}
+\end{figure}
+
+\textbf{Spectral forensics of TFM4GAD.} On skewed anomaly graphs ($3\%$--$14.5\%$ anomalies, Table~\ref{tab:gad}), TFM4GAD~\cite{liu2026tfm4gad} (\texttt{Cloudy1225/TFM4GAD}) hits $\approx 97/87\%$ B/T-Social AUROC/AUPRC yet has three flaws: (i)~relation collapse caps YelpChi at $70.52$--$71.65 / 30.74$--$31.85$ (B) and $81.06$--$81.32 / 41.58$--$44.40$ (S); (ii)~backbones seesaw ($91.81/62.43$ LimiX S/Amazon; $94.46/79.52$ v2.5 B/T-Finance); and (iii)~on 3,437-component T-Social, \texttt{4bb8a51} runs \texttt{randomized\_\allowbreak svd}($L_{\mathrm{sym}}$) on \emph{highest-frequency} modes ($\sigma \in [1.80, 1.82]$), while \texttt{PR~\#1} (\texttt{5bb1367}) slices \texttt{eigsh}($2I - L_{\mathrm{sym}}, k{=}17, \texttt{tol}{=}10^{-4}$) without deflation, aliasing zero/$\sim 10^{-5}$ modes ($0.30$ drift; Split-0 LimiX-16M $84.16 \to 81.93$, 2M $71.88$ vs.\ $83.26$ PRC).
+
+\textbf{Disjoint Protocol~S and unscreened Protocol~B.} On Protocol~S (\textsuperscript{*}10-TFM S-val pool), \emph{BRACE-Ultra (TO)} (\texttt{Val=0} fit) hits $94.70/80.69$ AUROC/AUPRC, beating TFM4GAD-v2.5 ($+2.67/+7.08$) and LimiX ($+3.07/+10.32$) as YelpChi hits $90.35/65.24$ ($+20.84$ PRC); at \texttt{Val=33\%}, it hits $94.99/82.36$ ($88.24$ MF1; T-Social $94.16/50.15 \to 97.29/90.93$, vs.\ GNNs $34.46$--$65.81$ PRC). On Protocol~B (\emph{no S-val selection}), $3{\times}4$ \emph{BRACE-Ultra (12c, TO)} (\texttt{Val=0}) hits $92.34/75.06$ ($80.23$ MF1; $+2.44/+2.86$ vs.\ LimiX, $+2.26$ vs.\ $72.80$ oracle PRC) while \texttt{Val=100} hits $92.65/76.21$, matching S-val 10-TFM ($92.38/75.00$, $92.66/76.22$); \texttt{16c} ($92.20/75.01$, $92.62/76.28$) and B-val nested selection ($91.00/\allowbreak 72.29$ vs.\ $87.54/67.27$ LimiX, 3 graphs) win. YelpChi collapse (10-TFM TV) costs $-11.31$/$-7.70$ (B/S) PRC; dropping LR adds $+13.12$ PRC on S/Amazon TO ($83.89$ vs.\ $70.77$); on G ($n{=}10$), BRACE ($\mathrm{C4}$) tops SignGAD~\cite{huang2026signgad} ($98.98/92.60$, $97.38/90.30$, $98.16/93.34$, $99.72/96.38$ ROC/MF1).
+
+\textbf{Controlled edge rewiring.} Rewiring $\rho \in \{0,\allowbreak 25,\allowbreak 50,\allowbreak 75,\allowbreak 100\}\%$ of edges to Erd\H{o}s--R\'{e}nyi graphs (fixed $\mathbf{X}$, splits $0$--$4$, \texttt{12c}; Fig.~\ref{fig:rewire}), YelpChi ($R{=}3$) KKT graph weight falls monotonically under TV ($99.58 \to 88.19 \to 79.91 \to 79.67 \to 49.83\%$, \texttt{ego} $0.42\% \to 50.17\%$) and \texttt{Val=0} ($99.52 \to 94.63 \to 92.18 \to 80.32 \to 57.24\%$); at $100\%$, \texttt{12c} halves \texttt{JointFusion-\allowbreak only} loss vs.\ \texttt{Ego-3TFM} ($-2.13$ vs.\ $-4.67$ PRC; $-0.74$ vs.\ $-2.46$ TV, $-0.12$ vs.\ $-1.64$ \texttt{Val=0} MF1). T-Finance (deg.\ $1{,}078$, $\approx 270$ neighbors at $75\%$) keeps $+7.11$ PRC ($84.05$ vs.\ $76.94$) and $84.91\%$--$94.41\%$ weight ($74.18\%$ at $100\%$, $-2.23$ vs.\ $-4.06$); Amazon (\texttt{Ego-3TFM} $87.28$) drops $52.34\% \to 37.27\%$ ($\Delta\mathrm{PRC} \in [-0.12, +0.69]$).

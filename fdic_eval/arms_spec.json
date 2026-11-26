@@ -1,0 +1,1348 @@
+{
+ "about": "fdic_eval/arms_spec.py: the registered comparison sets (fdic_step6_rule appendix A, B)",
+ "part_b_selected": {
+  "path": "runs/step4b_20260924_220902/selected.json",
+  "sha256": "d6e2eb9ba4a1f8336ee1355f011cec58ba98ef056618f31777c46e4ac181a442"
+ },
+ "d_star": {
+  "part_a": {
+   "persistence+R": "300",
+   "support_LR": "300",
+   "P": "1000",
+   "M2": "300",
+   "TGAR+R1": "300",
+   "TGAR+R2": "300"
+  },
+  "part_b": {
+   "sl": "300",
+   "lag": "100"
+  },
+  "v8": {
+   "Prec": "1000",
+   "M2r": "300"
+  },
+  "part_c": {
+   "hs1": "inf",
+   "hs2": "inf"
+  },
+  "hs_u": {
+   "hs1": "1000",
+   "hs2": "1000"
+  },
+  "a1g": {
+   "HFT+R1": "300",
+   "HFT+R2": "300",
+   "GCN+R1": "1000",
+   "GCN+R2": "300",
+   "GAT+R1": "300",
+   "GAT+R2": "100"
+  }
+ },
+ "brace": {
+  "dir": "frozen/BRACE_2023_20260928",
+  "manifest": "frozen/BRACE_2023_20260928/MANIFEST.sha256",
+  "manifest_sha256": "52f5e4dc2c7eacee35af9d38649cb10129ed683d8f86901df5ed45e09164785d",
+  "form": "frozen: stage 1a (cpu) -> 1b (tabpfn) -> 2 (stack --mode frozen), no --compat"
+ },
+ "sets": {
+  "base": [
+   "persistence",
+   "persistence+R",
+   "support_LR",
+   "P",
+   "HFT_last",
+   "HFT_support",
+   "HFT+R1",
+   "HFT+R2",
+   "TGAR_last",
+   "TGAR_support",
+   "TGAR+R1",
+   "TGAR+R2",
+   "O",
+   "GCN_last",
+   "GCN_support",
+   "GCN+R1",
+   "GCN+R2",
+   "GAT_last",
+   "GAT_support",
+   "GAT+R1",
+   "GAT+R2",
+   "persistence+R+D100",
+   "persistence+R+D*",
+   "support_LR+D100",
+   "support_LR+D*",
+   "P+D100",
+   "P+D*",
+   "M2+D100",
+   "M2+D*",
+   "TGAR+R1+D100",
+   "TGAR+R1+D*",
+   "TGAR+R2+D100",
+   "TGAR+R2+D*",
+   "LGBM(tuned)+Dinf",
+   "LGBM(tuned)+D100",
+   "LGBM(tuned)+R2+Dinf",
+   "LGBM(tuned)+R2+D100",
+   "LGBM(tuned)+D*",
+   "LGBM(tuned)+R2+D*",
+   "LGBM(default)+Dinf",
+   "LGBM(default)+D100",
+   "LGBM(default)+R2+Dinf",
+   "LGBM(default)+R2+D100",
+   "LGBM+NFA(tuned)+Dinf",
+   "LGBM+NFA(tuned)+D100",
+   "LGBM+NFA(tuned)+R2+Dinf",
+   "LGBM+NFA(tuned)+R2+D100",
+   "LGBM+NFA(tuned)+D*",
+   "LGBM+NFA(tuned)+R2+D*",
+   "LGBM+NFA(default)+Dinf",
+   "LGBM+NFA(default)+D100",
+   "LGBM+NFA(default)+R2+Dinf",
+   "LGBM+NFA(default)+R2+D100",
+   "TabPFN-sl+Dinf",
+   "TabPFN-sl+D100",
+   "TabPFN-sl+D*",
+   "TabPFN-lag+Dinf",
+   "TabPFN-lag+D100",
+   "TabPFN-lag+D*",
+   "v8:Prec+D100",
+   "v8:Prec+D*",
+   "v8:M2r+D100",
+   "v8:M2r+D*",
+   "TabPFN-hs1+Dinf",
+   "TabPFN-hs1+D100",
+   "TabPFN-hs1+D*",
+   "TabPFN-hs1+Dbal",
+   "TabPFN-hs2+Dinf",
+   "TabPFN-hs2+D100",
+   "TabPFN-hs2+D*",
+   "TabPFN-hs2+Dbal",
+   "x13:TabPFN-hs1+U1000",
+   "x13:TabPFN-hs2+U1000",
+   "x13:TabPFN-hs1+Uadapt30",
+   "x13:TabPFN-hs2+Uadapt30",
+   "a1g:GAT+R1+D*",
+   "a1g:GAT+R1+D100",
+   "a1g:GAT+R2+D*",
+   "a1g:GAT+R2+D100",
+   "a1g:GCN+R1+D*",
+   "a1g:GCN+R1+D100",
+   "a1g:GCN+R2+D*",
+   "a1g:GCN+R2+D100",
+   "a1g:HFT+R1+D*",
+   "a1g:HFT+R1+D100",
+   "a1g:HFT+R2+D*",
+   "a1g:HFT+R2+D100"
+  ],
+  "matched": [
+   "A:persistence+R+Wopt10",
+   "A:support_LR+Wopt10",
+   "A:P+Wopt10",
+   "A:M2+Wopt10",
+   "A:TGAR+R1+Wopt10",
+   "A:TGAR+R2+Wopt10",
+   "SLPT0+Wopt10",
+   "SLPT0+BCTS+Wopt10",
+   "M2_0+Wopt10",
+   "M2_0+BCTS+Wopt10",
+   "TR2+Wopt10",
+   "TR2+BCTS+Wopt10",
+   "SLPTr+Wopt10",
+   "SLPTr+BCTS+Wopt10",
+   "M2r+Wopt10",
+   "M2r+BCTS+Wopt10",
+   "TabPFN-lag+Wopt10",
+   "TabPFN-lag+BCTS+Wopt10",
+   "TabPFN-sl+Wopt10",
+   "TabPFN-sl+BCTS+Wopt10",
+   "TabPFN-hs1+Wopt10",
+   "TabPFN-hs1+BCTS+Wopt10",
+   "TabPFN-hs2+Wopt10",
+   "TabPFN-hs2+BCTS+Wopt10",
+   "T2+BCTS+Wopt10",
+   "SLP0+Wopt10",
+   "SLP0+BCTS+Wopt10",
+   "SLPr+Wopt10",
+   "SLPr+BCTS+Wopt10",
+   "Gplain+Wopt10",
+   "Gplain+BCTS+Wopt10",
+   "TabPFN-hssl+Wopt10",
+   "TabPFN-hssl+BCTS+Wopt10"
+  ],
+  "b13": [
+   "persistence",
+   "persistence+R",
+   "support_LR",
+   "P",
+   "HFT_last",
+   "HFT_support",
+   "HFT+R1",
+   "HFT+R2",
+   "TGAR_last",
+   "TGAR_support",
+   "TGAR+R1",
+   "TGAR+R2",
+   "O"
+  ]
+ },
+ "b13_in_base": [
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13
+ ],
+ "part_b_fixed_arms": [
+  "G+Dinf",
+  "G+D100",
+  "G+R2+Dinf",
+  "G+R2+D100"
+ ],
+ "producers": {
+  "nongraph": "frozen v4 runner frozen/SOTA_v4_20260924/sota_v4_frozen.py -> <RUN>/v4/sota_v4_frozen_<y>",
+  "TGAR": "scripts/tgar/train_tgar.py --mode protocol (seeds 1234-1236) -> scripts/tgar/eval_tgar.py -> <RUN>/eval/eval_tgar.json|.npz",
+  "GCN": "scripts/tgar/train_tgar.py --mode protocol --net GCN (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GCN --seed-base 1234 -> <RUN>/eval/eval_GCN.json|.npz",
+  "GAT": "scripts/tgar/train_tgar.py --mode protocol --net GAT (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GAT --seed-base 1234 -> <RUN>/eval/eval_GAT.json|.npz",
+  "HFT": "scripts/hftcrnet/train_hft.py --mode protocol (seeds 1234-1236) -> scripts/hftcrnet/eval_hft.py + export_hft_preds.py -> <RUN>/eval/eval_hft.json, <RUN>/eval/hft_preds.npz|.json",
+  "O": "scripts/run_core_dptap_development.py -> run_core_dptap_2022.py -> run_o_fill.py -> <RUN>/o/fill",
+  "part_a": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+  "lgbm": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+  "tabpfn_b": "scripts/step4b_tabpfn.py --structure <sl|lag> -> <RUN>/part_b/tabpfn_<st>_<y>",
+  "v8": "fdic_eval/run_components.py tier1 -> <RUN>/comp/comp_<y>",
+  "part_c": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+  "hs_u": "arms layer: explore_x13_hs_uniform.decode_uniform on part C's posteriors (<RUN>/part_c/tabpfn_<st>_<y>)",
+  "a1g": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of"
+ },
+ "component_producers": {
+  "SLPT0": "q, o: part A <RUN>/part_a/step4a_<y> (post_slpt, oof_slpt)",
+  "M2_0": "q: part A (post__M2); o: <RUN>/comp/comp_<y> (oof__M2_0)",
+  "TR2": "q: part A (post__TGAR+R2); o: <RUN>/comp/comp_<y> (oof__TR2)",
+  "SLPTr": "q, o: <RUN>/comp/comp_<y> (post__SLPTr, oof__SLPTr)",
+  "M2r": "q, o: <RUN>/comp/comp_<y> (post__M2r, oof__M2r)",
+  "TabPFN-lag": "q: <RUN>/part_b/tabpfn_lag_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-lag)",
+  "TabPFN-sl": "q: <RUN>/part_b/tabpfn_sl_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-sl)",
+  "TabPFN-hs1": "q: <RUN>/part_c/tabpfn_hs1_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-hs1)",
+  "TabPFN-hs2": "q: <RUN>/part_c/tabpfn_hs2_<y>; o: scripts/explore_x8_tabpfn_ctx_oof.py -> <RUN>/x8/x8_hs2_<y>",
+  "TabPFN-hssl": "q, o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (q__TabPFN-hssl, o__TabPFN-hssl)",
+  "Gplain": "q: arms layer, analyze_v7.scaled_lr on part B plain config 47's posteriors (<RUN>/part_b/final_plain_<y>); o: fdic_eval/run_components.py gplain -> <RUN>/comp/gplain_<y>",
+  "SLP0": "arms layer: analyze_v8.sl_model / own_oof on the panel's node features of quarter t-1 and P0 from brace stage 1a <BRACE_OUT>/cpu_<y> (p0)",
+  "SLPr": "arms layer: analyze_v8.sl_model / own_oof on the panel's node features of quarter t-1 and Prec from brace stage 1a <BRACE_OUT>/cpu_<y> (prec)"
+ },
+ "stack_tail": "arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+ "base": [
+  {
+   "name": "persistence",
+   "family": "b_plus",
+   "graph": false,
+   "producer_key": "nongraph",
+   "producer": "frozen v4 runner frozen/SOTA_v4_20260924/sota_v4_frozen.py -> <RUN>/v4/sota_v4_frozen_<y>",
+   "fixed": "—"
+  },
+  {
+   "name": "persistence+R",
+   "family": "b_plus",
+   "graph": false,
+   "producer_key": "nongraph",
+   "producer": "frozen v4 runner frozen/SOTA_v4_20260924/sota_v4_frozen.py -> <RUN>/v4/sota_v4_frozen_<y>",
+   "fixed": "—"
+  },
+  {
+   "name": "support_LR",
+   "family": "b_plus",
+   "graph": false,
+   "producer_key": "nongraph",
+   "producer": "frozen v4 runner frozen/SOTA_v4_20260924/sota_v4_frozen.py -> <RUN>/v4/sota_v4_frozen_<y>",
+   "fixed": "—"
+  },
+  {
+   "name": "P",
+   "family": "b_plus",
+   "graph": false,
+   "producer_key": "nongraph",
+   "producer": "frozen v4 runner frozen/SOTA_v4_20260924/sota_v4_frozen.py -> <RUN>/v4/sota_v4_frozen_<y>",
+   "fixed": "—"
+  },
+  {
+   "name": "HFT_last",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "HFT",
+   "producer": "scripts/hftcrnet/train_hft.py --mode protocol (seeds 1234-1236) -> scripts/hftcrnet/eval_hft.py + export_hft_preds.py -> <RUN>/eval/eval_hft.json, <RUN>/eval/hft_preds.npz|.json",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "HFT_support",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "HFT",
+   "producer": "scripts/hftcrnet/train_hft.py --mode protocol (seeds 1234-1236) -> scripts/hftcrnet/eval_hft.py + export_hft_preds.py -> <RUN>/eval/eval_hft.json, <RUN>/eval/hft_preds.npz|.json",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "HFT+R1",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "HFT",
+   "producer": "scripts/hftcrnet/train_hft.py --mode protocol (seeds 1234-1236) -> scripts/hftcrnet/eval_hft.py + export_hft_preds.py -> <RUN>/eval/eval_hft.json, <RUN>/eval/hft_preds.npz|.json",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "HFT+R2",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "HFT",
+   "producer": "scripts/hftcrnet/train_hft.py --mode protocol (seeds 1234-1236) -> scripts/hftcrnet/eval_hft.py + export_hft_preds.py -> <RUN>/eval/eval_hft.json, <RUN>/eval/hft_preds.npz|.json",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "TGAR_last",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "TGAR",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol (seeds 1234-1236) -> scripts/tgar/eval_tgar.py -> <RUN>/eval/eval_tgar.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "TGAR_support",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "TGAR",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol (seeds 1234-1236) -> scripts/tgar/eval_tgar.py -> <RUN>/eval/eval_tgar.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "TGAR+R1",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "TGAR",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol (seeds 1234-1236) -> scripts/tgar/eval_tgar.py -> <RUN>/eval/eval_tgar.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "TGAR+R2",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "TGAR",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol (seeds 1234-1236) -> scripts/tgar/eval_tgar.py -> <RUN>/eval/eval_tgar.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "O",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "O",
+   "producer": "scripts/run_core_dptap_development.py -> run_core_dptap_2022.py -> run_o_fill.py -> <RUN>/o/fill",
+   "fixed": "one run per (quarter, support seed), shared by the model seeds"
+  },
+  {
+   "name": "GCN_last",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "GCN",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol --net GCN (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GCN --seed-base 1234 -> <RUN>/eval/eval_GCN.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "GCN_support",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "GCN",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol --net GCN (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GCN --seed-base 1234 -> <RUN>/eval/eval_GCN.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "GCN+R1",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "GCN",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol --net GCN (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GCN --seed-base 1234 -> <RUN>/eval/eval_GCN.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "GCN+R2",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "GCN",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol --net GCN (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GCN --seed-base 1234 -> <RUN>/eval/eval_GCN.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "GAT_last",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "GAT",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol --net GAT (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GAT --seed-base 1234 -> <RUN>/eval/eval_GAT.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "GAT_support",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "GAT",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol --net GAT (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GAT --seed-base 1234 -> <RUN>/eval/eval_GAT.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "GAT+R1",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "GAT",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol --net GAT (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GAT --seed-base 1234 -> <RUN>/eval/eval_GAT.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "GAT+R2",
+   "family": "b_plus",
+   "graph": true,
+   "producer_key": "GAT",
+   "producer": "scripts/tgar/train_tgar.py --mode protocol --net GAT (seeds 1234-1236) -> scripts/tgar/eval_variant.py --net GAT --seed-base 1234 -> <RUN>/eval/eval_GAT.json|.npz",
+   "fixed": "run seed 1234 + model seed"
+  },
+  {
+   "name": "persistence+R+D100",
+   "family": "part_a",
+   "graph": false,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "persistence+R+D*",
+   "family": "part_a",
+   "graph": false,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "support_LR+D100",
+   "family": "part_a",
+   "graph": false,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "support_LR+D*",
+   "family": "part_a",
+   "graph": false,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "P+D100",
+   "family": "part_a",
+   "graph": false,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "P+D*",
+   "family": "part_a",
+   "graph": false,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 1000 (D*)"
+  },
+  {
+   "name": "M2+D100",
+   "family": "part_a",
+   "graph": false,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "M2+D*",
+   "family": "part_a",
+   "graph": false,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "TGAR+R1+D100",
+   "family": "part_a",
+   "graph": true,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "TGAR+R1+D*",
+   "family": "part_a",
+   "graph": true,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "TGAR+R2+D100",
+   "family": "part_a",
+   "graph": true,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "TGAR+R2+D*",
+   "family": "part_a",
+   "graph": true,
+   "producer_key": "part_a",
+   "producer": "fdic_eval/run_part_a.py (step4a on the TGAR export and eval_tgar) -> <RUN>/part_a/step4a_<y>",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "LGBM(tuned)+Dinf",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json plain G+Dinf: config 80, c = ∞"
+  },
+  {
+   "name": "LGBM(tuned)+D100",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json plain G+D100: config 10, c = 100"
+  },
+  {
+   "name": "LGBM(tuned)+R2+Dinf",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json plain G+R2+Dinf: config 89, c = ∞"
+  },
+  {
+   "name": "LGBM(tuned)+R2+D100",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json plain G+R2+D100: config 10, c = 100"
+  },
+  {
+   "name": "LGBM(tuned)+D*",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json plain G+D*: config 76, c = 1000"
+  },
+  {
+   "name": "LGBM(tuned)+R2+D*",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json plain G+R2+D*: config 47, c = 300"
+  },
+  {
+   "name": "LGBM(default)+Dinf",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "LightGBM defaults, c = ∞"
+  },
+  {
+   "name": "LGBM(default)+D100",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "LightGBM defaults, c = 100"
+  },
+  {
+   "name": "LGBM(default)+R2+Dinf",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "LightGBM defaults, c = ∞"
+  },
+  {
+   "name": "LGBM(default)+R2+D100",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "LightGBM defaults, c = 100"
+  },
+  {
+   "name": "LGBM+NFA(tuned)+Dinf",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json nfa G+Dinf: config 80, c = ∞"
+  },
+  {
+   "name": "LGBM+NFA(tuned)+D100",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json nfa G+D100: config 10, c = 100"
+  },
+  {
+   "name": "LGBM+NFA(tuned)+R2+Dinf",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json nfa G+R2+Dinf: config 89, c = ∞"
+  },
+  {
+   "name": "LGBM+NFA(tuned)+R2+D100",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json nfa G+R2+D100: config 92, c = 100"
+  },
+  {
+   "name": "LGBM+NFA(tuned)+D*",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json nfa G+D*: config 80, c = 1000"
+  },
+  {
+   "name": "LGBM+NFA(tuned)+R2+D*",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "selected.json nfa G+R2+D*: config 92, c = 300"
+  },
+  {
+   "name": "LGBM+NFA(default)+Dinf",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "LightGBM defaults, c = ∞"
+  },
+  {
+   "name": "LGBM+NFA(default)+D100",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "LightGBM defaults, c = 100"
+  },
+  {
+   "name": "LGBM+NFA(default)+R2+Dinf",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "LightGBM defaults, c = ∞"
+  },
+  {
+   "name": "LGBM+NFA(default)+R2+D100",
+   "family": "part_b",
+   "graph": true,
+   "producer_key": "lgbm",
+   "producer": "scripts/step4b_lgbm.py --mode final --selected <development selected.json> -> <RUN>/part_b/final_<plain|nfa>_<y>",
+   "fixed": "LightGBM defaults, c = 100"
+  },
+  {
+   "name": "TabPFN-sl+Dinf",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "tabpfn_b",
+   "producer": "scripts/step4b_tabpfn.py --structure <sl|lag> -> <RUN>/part_b/tabpfn_<st>_<y>",
+   "fixed": "c = ∞"
+  },
+  {
+   "name": "TabPFN-sl+D100",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "tabpfn_b",
+   "producer": "scripts/step4b_tabpfn.py --structure <sl|lag> -> <RUN>/part_b/tabpfn_<st>_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "TabPFN-sl+D*",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "tabpfn_b",
+   "producer": "scripts/step4b_tabpfn.py --structure <sl|lag> -> <RUN>/part_b/tabpfn_<st>_<y>",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "TabPFN-lag+Dinf",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "tabpfn_b",
+   "producer": "scripts/step4b_tabpfn.py --structure <sl|lag> -> <RUN>/part_b/tabpfn_<st>_<y>",
+   "fixed": "c = ∞"
+  },
+  {
+   "name": "TabPFN-lag+D100",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "tabpfn_b",
+   "producer": "scripts/step4b_tabpfn.py --structure <sl|lag> -> <RUN>/part_b/tabpfn_<st>_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "TabPFN-lag+D*",
+   "family": "part_b",
+   "graph": false,
+   "producer_key": "tabpfn_b",
+   "producer": "scripts/step4b_tabpfn.py --structure <sl|lag> -> <RUN>/part_b/tabpfn_<st>_<y>",
+   "fixed": "c = 100 (D*)"
+  },
+  {
+   "name": "v8:Prec+D100",
+   "family": "v8",
+   "graph": false,
+   "producer_key": "v8",
+   "producer": "fdic_eval/run_components.py tier1 -> <RUN>/comp/comp_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "v8:Prec+D*",
+   "family": "v8",
+   "graph": false,
+   "producer_key": "v8",
+   "producer": "fdic_eval/run_components.py tier1 -> <RUN>/comp/comp_<y>",
+   "fixed": "c = 1000 (D*)"
+  },
+  {
+   "name": "v8:M2r+D100",
+   "family": "v8",
+   "graph": false,
+   "producer_key": "v8",
+   "producer": "fdic_eval/run_components.py tier1 -> <RUN>/comp/comp_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "v8:M2r+D*",
+   "family": "v8",
+   "graph": false,
+   "producer_key": "v8",
+   "producer": "fdic_eval/run_components.py tier1 -> <RUN>/comp/comp_<y>",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "TabPFN-hs1+Dinf",
+   "family": "part_c",
+   "graph": false,
+   "producer_key": "part_c",
+   "producer": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+   "fixed": "c = ∞"
+  },
+  {
+   "name": "TabPFN-hs1+D100",
+   "family": "part_c",
+   "graph": false,
+   "producer_key": "part_c",
+   "producer": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "TabPFN-hs1+D*",
+   "family": "part_c",
+   "graph": false,
+   "producer_key": "part_c",
+   "producer": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+   "fixed": "c = ∞ (D*)"
+  },
+  {
+   "name": "TabPFN-hs1+Dbal",
+   "family": "part_c",
+   "graph": false,
+   "producer_key": "part_c",
+   "producer": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+   "fixed": "balanced decoding (analyze_step4c.balanced)"
+  },
+  {
+   "name": "TabPFN-hs2+Dinf",
+   "family": "part_c",
+   "graph": false,
+   "producer_key": "part_c",
+   "producer": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+   "fixed": "c = ∞"
+  },
+  {
+   "name": "TabPFN-hs2+D100",
+   "family": "part_c",
+   "graph": false,
+   "producer_key": "part_c",
+   "producer": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "TabPFN-hs2+D*",
+   "family": "part_c",
+   "graph": false,
+   "producer_key": "part_c",
+   "producer": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+   "fixed": "c = ∞ (D*)"
+  },
+  {
+   "name": "TabPFN-hs2+Dbal",
+   "family": "part_c",
+   "graph": false,
+   "producer_key": "part_c",
+   "producer": "scripts/step4c_tabpfn_hs.py --structure <hs1|hs2> -> <RUN>/part_c/tabpfn_<st>_<y>",
+   "fixed": "balanced decoding (analyze_step4c.balanced)"
+  },
+  {
+   "name": "x13:TabPFN-hs1+U1000",
+   "family": "hs_u",
+   "graph": false,
+   "producer_key": "hs_u",
+   "producer": "arms layer: explore_x13_hs_uniform.decode_uniform on part C's posteriors (<RUN>/part_c/tabpfn_<st>_<y>)",
+   "fixed": "U* = U1000"
+  },
+  {
+   "name": "x13:TabPFN-hs2+U1000",
+   "family": "hs_u",
+   "graph": false,
+   "producer_key": "hs_u",
+   "producer": "arms layer: explore_x13_hs_uniform.decode_uniform on part C's posteriors (<RUN>/part_c/tabpfn_<st>_<y>)",
+   "fixed": "U* = U1000"
+  },
+  {
+   "name": "x13:TabPFN-hs1+Uadapt30",
+   "family": "hs_u",
+   "graph": false,
+   "producer_key": "hs_u",
+   "producer": "arms layer: explore_x13_hs_uniform.decode_uniform on part C's posteriors (<RUN>/part_c/tabpfn_<st>_<y>)",
+   "fixed": "Uadapt30"
+  },
+  {
+   "name": "x13:TabPFN-hs2+Uadapt30",
+   "family": "hs_u",
+   "graph": false,
+   "producer_key": "hs_u",
+   "producer": "arms layer: explore_x13_hs_uniform.decode_uniform on part C's posteriors (<RUN>/part_c/tabpfn_<st>_<y>)",
+   "fixed": "Uadapt30"
+  },
+  {
+   "name": "a1g:GAT+R1+D*",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "a1g:GAT+R1+D100",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "a1g:GAT+R2+D*",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 100 (D*)"
+  },
+  {
+   "name": "a1g:GAT+R2+D100",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "a1g:GCN+R1+D*",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 1000 (D*)"
+  },
+  {
+   "name": "a1g:GCN+R1+D100",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "a1g:GCN+R2+D*",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "a1g:GCN+R2+D100",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "a1g:HFT+R1+D*",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "a1g:HFT+R1+D100",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 100"
+  },
+  {
+   "name": "a1g:HFT+R2+D*",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 300 (D*)"
+  },
+  {
+   "name": "a1g:HFT+R2+D100",
+   "family": "a1g",
+   "graph": true,
+   "producer_key": "a1g",
+   "producer": "fdic_eval/export_nets_last_logp.py (the protocol runs' last snapshots) -> <RUN>/eval/nets/<net>_last_logp; arms layer: complete_partA_graph_nets.load_logp / arms_of",
+   "fixed": "c = 100"
+  }
+ ],
+ "matched": [
+  {
+   "name": "A:persistence+R+Wopt10",
+   "development_names": [
+    "x15_hs1:A:persistence+R+Wopt10",
+    "x15_hs1_hs2:A:persistence+R+Wopt10"
+   ],
+   "components": [],
+   "graph": false,
+   "producer": "q: part A (post persistence+R); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior; Wopt10"
+  },
+  {
+   "name": "A:support_LR+Wopt10",
+   "development_names": [
+    "x15_hs1:A:support_LR+Wopt10",
+    "x15_hs1_hs2:A:support_LR+Wopt10"
+   ],
+   "components": [],
+   "graph": false,
+   "producer": "q: part A (post support_LR); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior; Wopt10"
+  },
+  {
+   "name": "A:P+Wopt10",
+   "development_names": [
+    "x15_hs1:A:P+Wopt10",
+    "x15_hs1_hs2:A:P+Wopt10"
+   ],
+   "components": [],
+   "graph": false,
+   "producer": "q: part A (post P); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior; Wopt10"
+  },
+  {
+   "name": "A:M2+Wopt10",
+   "development_names": [
+    "x15_hs1:A:M2+Wopt10",
+    "x15_hs1_hs2:A:M2+Wopt10"
+   ],
+   "components": [],
+   "graph": false,
+   "producer": "q: part A (post M2); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior; Wopt10"
+  },
+  {
+   "name": "A:TGAR+R1+Wopt10",
+   "development_names": [
+    "x15_hs1:A:TGAR+R1+Wopt10",
+    "x15_hs1_hs2:A:TGAR+R1+Wopt10"
+   ],
+   "components": [],
+   "graph": true,
+   "producer": "q: part A (post TGAR+R1); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior; Wopt10"
+  },
+  {
+   "name": "A:TGAR+R2+Wopt10",
+   "development_names": [
+    "x15_hs1:A:TGAR+R2+Wopt10",
+    "x15_hs1_hs2:A:TGAR+R2+Wopt10"
+   ],
+   "components": [],
+   "graph": true,
+   "producer": "q: part A (post TGAR+R2); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior; Wopt10"
+  },
+  {
+   "name": "SLPT0+Wopt10",
+   "development_names": [
+    "x15_hs1:SLPT0+Wopt10",
+    "x15_hs1_hs2:SLPT0+Wopt10"
+   ],
+   "components": [
+    "SLPT0"
+   ],
+   "graph": true,
+   "producer": "SLPT0: q, o: part A <RUN>/part_a/step4a_<y> (post_slpt, oof_slpt); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "SLPT0+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:SLPT0+BCTS+Wopt10",
+    "x15_hs1_hs2:SLPT0+BCTS+Wopt10"
+   ],
+   "components": [
+    "SLPT0"
+   ],
+   "graph": true,
+   "producer": "SLPT0: q, o: part A <RUN>/part_a/step4a_<y> (post_slpt, oof_slpt); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "M2_0+Wopt10",
+   "development_names": [
+    "x15_hs1:M2_0+Wopt10",
+    "x15_hs1_hs2:M2_0+Wopt10"
+   ],
+   "components": [
+    "M2_0"
+   ],
+   "graph": false,
+   "producer": "M2_0: q: part A (post__M2); o: <RUN>/comp/comp_<y> (oof__M2_0); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "M2_0+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:M2_0+BCTS+Wopt10",
+    "x15_hs1_hs2:M2_0+BCTS+Wopt10"
+   ],
+   "components": [
+    "M2_0"
+   ],
+   "graph": false,
+   "producer": "M2_0: q: part A (post__M2); o: <RUN>/comp/comp_<y> (oof__M2_0); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "TR2+Wopt10",
+   "development_names": [
+    "x15_hs1:TR2+Wopt10",
+    "x15_hs1_hs2:TR2+Wopt10"
+   ],
+   "components": [
+    "TR2"
+   ],
+   "graph": true,
+   "producer": "TR2: q: part A (post__TGAR+R2); o: <RUN>/comp/comp_<y> (oof__TR2); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "TR2+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:TR2+BCTS+Wopt10",
+    "x15_hs1_hs2:TR2+BCTS+Wopt10"
+   ],
+   "components": [
+    "TR2"
+   ],
+   "graph": true,
+   "producer": "TR2: q: part A (post__TGAR+R2); o: <RUN>/comp/comp_<y> (oof__TR2); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "SLPTr+Wopt10",
+   "development_names": [
+    "x15_hs1:SLPTr+Wopt10",
+    "x15_hs1_hs2:SLPTr+Wopt10"
+   ],
+   "components": [
+    "SLPTr"
+   ],
+   "graph": true,
+   "producer": "SLPTr: q, o: <RUN>/comp/comp_<y> (post__SLPTr, oof__SLPTr); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "SLPTr+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:SLPTr+BCTS+Wopt10",
+    "x15_hs1_hs2:SLPTr+BCTS+Wopt10"
+   ],
+   "components": [
+    "SLPTr"
+   ],
+   "graph": true,
+   "producer": "SLPTr: q, o: <RUN>/comp/comp_<y> (post__SLPTr, oof__SLPTr); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "M2r+Wopt10",
+   "development_names": [
+    "x15_hs1:M2r+Wopt10",
+    "x15_hs1_hs2:M2r+Wopt10"
+   ],
+   "components": [
+    "M2r"
+   ],
+   "graph": false,
+   "producer": "M2r: q, o: <RUN>/comp/comp_<y> (post__M2r, oof__M2r); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "M2r+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:M2r+BCTS+Wopt10",
+    "x15_hs1_hs2:M2r+BCTS+Wopt10"
+   ],
+   "components": [
+    "M2r"
+   ],
+   "graph": false,
+   "producer": "M2r: q, o: <RUN>/comp/comp_<y> (post__M2r, oof__M2r); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "TabPFN-lag+Wopt10",
+   "development_names": [
+    "x15_hs1:TabPFN-lag+Wopt10",
+    "x15_hs1_hs2:TabPFN-lag+Wopt10"
+   ],
+   "components": [
+    "TabPFN-lag"
+   ],
+   "graph": false,
+   "producer": "TabPFN-lag: q: <RUN>/part_b/tabpfn_lag_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-lag); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "TabPFN-lag+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:TabPFN-lag+BCTS+Wopt10",
+    "x15_hs1_hs2:TabPFN-lag+BCTS+Wopt10"
+   ],
+   "components": [
+    "TabPFN-lag"
+   ],
+   "graph": false,
+   "producer": "TabPFN-lag: q: <RUN>/part_b/tabpfn_lag_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-lag); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "TabPFN-sl+Wopt10",
+   "development_names": [
+    "x15_hs1:TabPFN-sl+Wopt10",
+    "x15_hs1_hs2:TabPFN-sl+Wopt10"
+   ],
+   "components": [
+    "TabPFN-sl"
+   ],
+   "graph": false,
+   "producer": "TabPFN-sl: q: <RUN>/part_b/tabpfn_sl_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-sl); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "TabPFN-sl+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:TabPFN-sl+BCTS+Wopt10",
+    "x15_hs1_hs2:TabPFN-sl+BCTS+Wopt10"
+   ],
+   "components": [
+    "TabPFN-sl"
+   ],
+   "graph": false,
+   "producer": "TabPFN-sl: q: <RUN>/part_b/tabpfn_sl_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-sl); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "TabPFN-hs1+Wopt10",
+   "development_names": [
+    "x15_hs1:TabPFN-hs1+Wopt10",
+    "x15_hs1_hs2:TabPFN-hs1+Wopt10"
+   ],
+   "components": [
+    "TabPFN-hs1"
+   ],
+   "graph": false,
+   "producer": "TabPFN-hs1: q: <RUN>/part_c/tabpfn_hs1_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-hs1); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "TabPFN-hs1+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:TabPFN-hs1+BCTS+Wopt10",
+    "x15_hs1_hs2:TabPFN-hs1+BCTS+Wopt10"
+   ],
+   "components": [
+    "TabPFN-hs1"
+   ],
+   "graph": false,
+   "producer": "TabPFN-hs1: q: <RUN>/part_c/tabpfn_hs1_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-hs1); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "TabPFN-hs2+Wopt10",
+   "development_names": [
+    "x15_hs1_hs2:TabPFN-hs2+Wopt10"
+   ],
+   "components": [
+    "TabPFN-hs2"
+   ],
+   "graph": false,
+   "producer": "TabPFN-hs2: q: <RUN>/part_c/tabpfn_hs2_<y>; o: scripts/explore_x8_tabpfn_ctx_oof.py -> <RUN>/x8/x8_hs2_<y>; arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "TabPFN-hs2+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1_hs2:TabPFN-hs2+BCTS+Wopt10"
+   ],
+   "components": [
+    "TabPFN-hs2"
+   ],
+   "graph": false,
+   "producer": "TabPFN-hs2: q: <RUN>/part_c/tabpfn_hs2_<y>; o: scripts/explore_x8_tabpfn_ctx_oof.py -> <RUN>/x8/x8_hs2_<y>; arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "T2+BCTS+Wopt10",
+   "development_names": [
+    "x15_hs1:T2+BCTS+Wopt10",
+    "x15_hs1_hs2:T2+BCTS+Wopt10"
+   ],
+   "components": [
+    "TabPFN-lag",
+    "TabPFN-sl"
+   ],
+   "graph": false,
+   "producer": "TabPFN-lag: q: <RUN>/part_b/tabpfn_lag_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-lag); TabPFN-sl: q: <RUN>/part_b/tabpfn_sl_<y>; o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (o__TabPFN-sl); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "T2 weights (analyze_v8.weights_vectorised on the out-of-fold posteriors), BCTS, Wopt10"
+  },
+  {
+   "name": "SLP0+Wopt10",
+   "development_names": [
+    "x16:SLP0+Wopt10"
+   ],
+   "components": [
+    "SLP0"
+   ],
+   "graph": false,
+   "producer": "SLP0: arms layer: analyze_v8.sl_model / own_oof on the panel's node features of quarter t-1 and P0 from brace stage 1a <BRACE_OUT>/cpu_<y> (p0); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "SLP0+BCTS+Wopt10",
+   "development_names": [
+    "x16:SLP0+BCTS+Wopt10"
+   ],
+   "components": [
+    "SLP0"
+   ],
+   "graph": false,
+   "producer": "SLP0: arms layer: analyze_v8.sl_model / own_oof on the panel's node features of quarter t-1 and P0 from brace stage 1a <BRACE_OUT>/cpu_<y> (p0); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "SLPr+Wopt10",
+   "development_names": [
+    "x16:SLPr+Wopt10"
+   ],
+   "components": [
+    "SLPr"
+   ],
+   "graph": false,
+   "producer": "SLPr: arms layer: analyze_v8.sl_model / own_oof on the panel's node features of quarter t-1 and Prec from brace stage 1a <BRACE_OUT>/cpu_<y> (prec); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "SLPr+BCTS+Wopt10",
+   "development_names": [
+    "x16:SLPr+BCTS+Wopt10"
+   ],
+   "components": [
+    "SLPr"
+   ],
+   "graph": false,
+   "producer": "SLPr: arms layer: analyze_v8.sl_model / own_oof on the panel's node features of quarter t-1 and Prec from brace stage 1a <BRACE_OUT>/cpu_<y> (prec); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  },
+  {
+   "name": "Gplain+Wopt10",
+   "development_names": [
+    "x20_grid:Gplain+Wopt10"
+   ],
+   "components": [
+    "Gplain"
+   ],
+   "graph": false,
+   "producer": "Gplain: q: arms layer, analyze_v7.scaled_lr on part B plain config 47's posteriors (<RUN>/part_b/final_plain_<y>); o: fdic_eval/run_components.py gplain -> <RUN>/comp/gplain_<y>; arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10; Gplain = part B plain config 47 (selected.json G+R2+D*), R2 refitted"
+  },
+  {
+   "name": "Gplain+BCTS+Wopt10",
+   "development_names": [
+    "x20_grid:Gplain+BCTS+Wopt10"
+   ],
+   "components": [
+    "Gplain"
+   ],
+   "graph": false,
+   "producer": "Gplain: q: arms layer, analyze_v7.scaled_lr on part B plain config 47's posteriors (<RUN>/part_b/final_plain_<y>); o: fdic_eval/run_components.py gplain -> <RUN>/comp/gplain_<y>; arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10; Gplain = part B plain config 47 (selected.json G+R2+D*), R2 refitted"
+  },
+  {
+   "name": "TabPFN-hssl+Wopt10",
+   "development_names": [
+    "x23:TabPFN-hssl+Wopt10"
+   ],
+   "components": [
+    "TabPFN-hssl"
+   ],
+   "graph": false,
+   "producer": "TabPFN-hssl: q, o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (q__TabPFN-hssl, o__TabPFN-hssl); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "raw posterior, Wopt10"
+  },
+  {
+   "name": "TabPFN-hssl+BCTS+Wopt10",
+   "development_names": [
+    "x23:TabPFN-hssl+BCTS+Wopt10"
+   ],
+   "components": [
+    "TabPFN-hssl"
+   ],
+   "graph": false,
+   "producer": "TabPFN-hssl: q, o: brace stage 1b <BRACE_OUT>/tabpfn_<y> (q__TabPFN-hssl, o__TabPFN-hssl); arms layer: explore_x14_stack_hs.bcts (when +BCTS) -> explore_x15_decoders.decoders Wopt10",
+   "fixed": "BCTS, Wopt10"
+  }
+ ]
+}

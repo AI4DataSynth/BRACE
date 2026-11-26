@@ -1,0 +1,59 @@
+{
+ "mode": "native",
+ "target": "2021Q1",
+ "seed": 1234,
+ "epochs": 2000,
+ "hyperparameters": {
+  "d_model": 256,
+  "d_k": 64,
+  "d_v": 64,
+  "n_layers_lt3": 3,
+  "n_layers_stcgt": 2,
+  "n_layers_arct": 2,
+  "n_heads": 4,
+  "cross_trans_heads": 1,
+  "lr": 0.001,
+  "num_nodes": 4548,
+  "in_channels": 70,
+  "time_steps": 7,
+  "epochs": 2000,
+  "semi_epoch": 1000
+ },
+ "plan": {
+  "train_last": "2020Q3",
+  "train_label": "2020Q4",
+  "test_last": "2020Q4",
+  "test_label": "2021Q1"
+ },
+ "files": {
+  "train": [
+   "2019Q1",
+   "2019Q2",
+   "2019Q3",
+   "2019Q4",
+   "2020Q1",
+   "2020Q2",
+   "2020Q3"
+  ],
+  "test": [
+   "2019Q2",
+   "2019Q3",
+   "2019Q4",
+   "2020Q1",
+   "2020Q2",
+   "2020Q3",
+   "2020Q4"
+  ]
+ },
+ "started_at_utc": "2026-09-23T16:22:53+00:00",
+ "device": "NVIDIA GeForce RTX 4090",
+ "torch": "2.6.0+cu124",
+ "upstream_blobs": {
+  "model.py": "74073acfe2cfe066acd7ddf949ea315c5f769711",
+  "generate_contagionlist.py": "b75486ebc89fd24fafbebd42d55800be6a4de561"
+ },
+ "seconds": 507.11403549399984,
+ "best_f1": 0.5648661476529906,
+ "best_acc": 0.6246701846965699,
+ "report": "Best F1: 0.565; Best Accuracy: 0.625"
+}

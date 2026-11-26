@@ -1,0 +1,14 @@
+{
+  "status": "PASSED",
+  "protocol": "G",
+  "metrics_module_path": "experiments/gad/metrics.py",
+  "metrics_module_sha256": "fa3e631cd60d40f798b861699d44308cd34d7c2ea7d88d61b7ff818bd3d9b718",
+  "verified_runs": 40,
+  "verified_arms": 200,
+  "local_npz_verified_runs": 30,
+  "remote_shard_npz_verified_runs": 10,
+  "verification_note": "Amazon, YelpChi, and T-Finance (30 runs / 150 arm-runs) are verified locally from predictions.npz; 5.78M-node T-Social (10 runs / 50 arm-runs, ~1.7 GB predictions.npz per seed) was verified directly on the execution shards via verify_g_ultra.py against the identical SHA256-locked metrics.py before archiving record.json.",
+  "max_metric_abs_diff": 0.0,
+  "max_kkt_residual": 2.548341493380235e-08,
+  "max_bcts_grad": 8.941596032069392e-10
+}

@@ -1,0 +1,47 @@
+{
+  "target": "2019Q1",
+  "seed": 1234,
+  "epochs": 2000,
+  "snapshot_every": 20,
+  "parity_passed": true,
+  "max_abs_diff_2n_vs_disjoint_halves": 9.5367431640625e-07,
+  "max_abs_diff_csc_edge_order": 9.5367431640625e-07,
+  "pair_2n_seconds": 10.107253478025086,
+  "disjoint_halves_seconds": 7.986362110008486,
+  "last_train_mf1_2n": 0.31527917470184724,
+  "last_train_mf1_disjoint_halves": 0.3181777099598928,
+  "max_abs_gap_vs_archived_a800_gcn": 0.006688283448517074,
+  "episode_gcn_scores_vs_archived": {
+    "43": {
+      "support_epoch": 280,
+      "gcn_support_mf1": 0.28423501175402716,
+      "archived_gcn_support_mf1": 0.2814203367488511,
+      "abs_diff_support": 0.0028146750051760705,
+      "gcn_last_mf1": 0.2730976120688484,
+      "archived_gcn_last_mf1": 0.27866812585115575,
+      "abs_diff_last": 0.005570513782307329,
+      "gcn_support_acc": 0.3989463601532567
+    },
+    "44": {
+      "support_epoch": 100,
+      "gcn_support_mf1": 0.28656300502050897,
+      "archived_gcn_support_mf1": 0.284874744653606,
+      "abs_diff_support": 0.0016882603669029494,
+      "gcn_last_mf1": 0.27408868286981614,
+      "archived_gcn_last_mf1": 0.27990533443172017,
+      "abs_diff_last": 0.005816651561904029,
+      "gcn_support_acc": 0.4027117031398668
+    },
+    "45": {
+      "support_epoch": 120,
+      "gcn_support_mf1": 0.28113681291987064,
+      "archived_gcn_support_mf1": 0.2830876547333182,
+      "abs_diff_support": 0.001950841813447568,
+      "gcn_last_mf1": 0.27206794621243197,
+      "archived_gcn_last_mf1": 0.27875622966094904,
+      "abs_diff_last": 0.006688283448517074,
+      "gcn_support_acc": 0.3973256924546323
+    }
+  },
+  "completed_at_utc": "2026-11-20T10:36:58+00:00"
+}

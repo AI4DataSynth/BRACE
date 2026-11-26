@@ -1,0 +1,712 @@
+{
+ "banks": 4887,
+ "file_quarters": 28,
+ "columns": 70,
+ "hashes_checked": 114,
+ "hash_mismatches": [],
+ "primary": {
+  "node_files": {
+   "2016Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2016Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2016Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2016Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2017Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2017Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2017Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2017Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2018Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2018Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2018Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2018Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2019Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2019Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2019Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2019Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2020Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2020Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2020Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2020Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2021Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2021Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2021Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2021Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2022Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2022Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2022Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2022Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   }
+  },
+  "edge_files": {
+   "edge_2016Q1": {
+    "edges": 8374,
+    "banks_with_edges": 4258
+   },
+   "edge_2016Q2": {
+    "edges": 11138,
+    "banks_with_edges": 4257
+   },
+   "edge_2016Q3": {
+    "edges": 14036,
+    "banks_with_edges": 4234
+   },
+   "edge_2016Q4": {
+    "edges": 15978,
+    "banks_with_edges": 4227
+   },
+   "edge_2017Q1": {
+    "edges": 16990,
+    "banks_with_edges": 4215
+   },
+   "edge_2017Q2": {
+    "edges": 17658,
+    "banks_with_edges": 4225
+   },
+   "edge_2017Q3": {
+    "edges": 15038,
+    "banks_with_edges": 4225
+   },
+   "edge_2017Q4": {
+    "edges": 19483,
+    "banks_with_edges": 4244
+   },
+   "edge_2018Q1": {
+    "edges": 19702,
+    "banks_with_edges": 4187
+   },
+   "edge_2018Q2": {
+    "edges": 19394,
+    "banks_with_edges": 4203
+   },
+   "edge_2018Q3": {
+    "edges": 19169,
+    "banks_with_edges": 4225
+   },
+   "edge_2018Q4": {
+    "edges": 21114,
+    "banks_with_edges": 4197
+   },
+   "edge_2019Q1": {
+    "edges": 23421,
+    "banks_with_edges": 4170
+   },
+   "edge_2019Q2": {
+    "edges": 22393,
+    "banks_with_edges": 4177
+   },
+   "edge_2019Q3": {
+    "edges": 23600,
+    "banks_with_edges": 4171
+   },
+   "edge_2019Q4": {
+    "edges": 24502,
+    "banks_with_edges": 4161
+   },
+   "edge_2020Q1": {
+    "edges": 24788,
+    "banks_with_edges": 4147
+   },
+   "edge_2020Q2": {
+    "edges": 26719,
+    "banks_with_edges": 4165
+   },
+   "edge_2020Q3": {
+    "edges": 27309,
+    "banks_with_edges": 4156
+   },
+   "edge_2020Q4": {
+    "edges": 25741,
+    "banks_with_edges": 4180
+   },
+   "edge_2021Q1": {
+    "edges": 22231,
+    "banks_with_edges": 4013
+   },
+   "edge_2021Q2": {
+    "edges": 21835,
+    "banks_with_edges": 4146
+   },
+   "edge_2021Q3": {
+    "edges": 21774,
+    "banks_with_edges": 4015
+   },
+   "edge_2021Q4": {
+    "edges": 23147,
+    "banks_with_edges": 4154
+   },
+   "edge_2022Q1": {
+    "edges": 21497,
+    "banks_with_edges": 3985
+   },
+   "edge_2022Q2": {
+    "edges": 21059,
+    "banks_with_edges": 4030
+   },
+   "edge_2022Q3": {
+    "edges": 21321,
+    "banks_with_edges": 4049
+   },
+   "edge_2022Q4": {
+    "edges": 22738,
+    "banks_with_edges": 4055
+   }
+  }
+ },
+ "secondary": {
+  "node_files": {
+   "2016Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2016Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2016Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2016Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2017Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2017Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2017Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2017Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2018Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2018Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2018Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2018Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2019Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2019Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2019Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2019Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2020Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2020Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2020Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2020Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2021Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2021Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2021Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2021Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2022Q1": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2022Q2": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2022Q3": {
+    "rows": 4887,
+    "feature_columns": 70
+   },
+   "2022Q4": {
+    "rows": 4887,
+    "feature_columns": 70
+   }
+  },
+  "edge_files": {
+   "edge_2016Q1": {
+    "edges": 8374,
+    "banks_with_edges": 4258
+   },
+   "edge_2016Q2": {
+    "edges": 11138,
+    "banks_with_edges": 4257
+   },
+   "edge_2016Q3": {
+    "edges": 14036,
+    "banks_with_edges": 4234
+   },
+   "edge_2016Q4": {
+    "edges": 15978,
+    "banks_with_edges": 4227
+   },
+   "edge_2017Q1": {
+    "edges": 16990,
+    "banks_with_edges": 4215
+   },
+   "edge_2017Q2": {
+    "edges": 17658,
+    "banks_with_edges": 4225
+   },
+   "edge_2017Q3": {
+    "edges": 15038,
+    "banks_with_edges": 4225
+   },
+   "edge_2017Q4": {
+    "edges": 19483,
+    "banks_with_edges": 4244
+   },
+   "edge_2018Q1": {
+    "edges": 19702,
+    "banks_with_edges": 4187
+   },
+   "edge_2018Q2": {
+    "edges": 19394,
+    "banks_with_edges": 4203
+   },
+   "edge_2018Q3": {
+    "edges": 19169,
+    "banks_with_edges": 4225
+   },
+   "edge_2018Q4": {
+    "edges": 21114,
+    "banks_with_edges": 4197
+   },
+   "edge_2019Q1": {
+    "edges": 23421,
+    "banks_with_edges": 4170
+   },
+   "edge_2019Q2": {
+    "edges": 22393,
+    "banks_with_edges": 4177
+   },
+   "edge_2019Q3": {
+    "edges": 23600,
+    "banks_with_edges": 4171
+   },
+   "edge_2019Q4": {
+    "edges": 24502,
+    "banks_with_edges": 4161
+   },
+   "edge_2020Q1": {
+    "edges": 24788,
+    "banks_with_edges": 4147
+   },
+   "edge_2020Q2": {
+    "edges": 26719,
+    "banks_with_edges": 4165
+   },
+   "edge_2020Q3": {
+    "edges": 27309,
+    "banks_with_edges": 4156
+   },
+   "edge_2020Q4": {
+    "edges": 25741,
+    "banks_with_edges": 4180
+   },
+   "edge_2021Q1": {
+    "edges": 22231,
+    "banks_with_edges": 4013
+   },
+   "edge_2021Q2": {
+    "edges": 21835,
+    "banks_with_edges": 4146
+   },
+   "edge_2021Q3": {
+    "edges": 21774,
+    "banks_with_edges": 4015
+   },
+   "edge_2021Q4": {
+    "edges": 23147,
+    "banks_with_edges": 4154
+   },
+   "edge_2022Q1": {
+    "edges": 21497,
+    "banks_with_edges": 3985
+   },
+   "edge_2022Q2": {
+    "edges": 21059,
+    "banks_with_edges": 4030
+   },
+   "edge_2022Q3": {
+    "edges": 21321,
+    "banks_with_edges": 4049
+   },
+   "edge_2022Q4": {
+    "edges": 22738,
+    "banks_with_edges": 4055
+   }
+  }
+ },
+ "primary_secondary_same_features": true,
+ "primary_secondary_same_edges": true,
+ "network": [
+  {
+   "quarter": "2012Q1",
+   "file": "2016Q1",
+   "edges": 8374,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2012Q2",
+   "file": "2016Q2",
+   "edges": 11138,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2012Q3",
+   "file": "2016Q3",
+   "edges": 14036,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2012Q4",
+   "file": "2016Q4",
+   "edges": 15978,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2013Q1",
+   "file": "2017Q1",
+   "edges": 16990,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2013Q2",
+   "file": "2017Q2",
+   "edges": 17658,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2013Q3",
+   "file": "2017Q3",
+   "edges": 15038,
+   "iterations": 55515,
+   "converged": true
+  },
+  {
+   "quarter": "2013Q4",
+   "file": "2017Q4",
+   "edges": 19483,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2014Q1",
+   "file": "2018Q1",
+   "edges": 19702,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2014Q2",
+   "file": "2018Q2",
+   "edges": 19394,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2014Q3",
+   "file": "2018Q3",
+   "edges": 19169,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2014Q4",
+   "file": "2018Q4",
+   "edges": 21114,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2015Q1",
+   "file": "2019Q1",
+   "edges": 23421,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2015Q2",
+   "file": "2019Q2",
+   "edges": 22393,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2015Q3",
+   "file": "2019Q3",
+   "edges": 23600,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2015Q4",
+   "file": "2019Q4",
+   "edges": 24502,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2016Q1",
+   "file": "2020Q1",
+   "edges": 24788,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2016Q2",
+   "file": "2020Q2",
+   "edges": 26719,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2016Q3",
+   "file": "2020Q3",
+   "edges": 27309,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2016Q4",
+   "file": "2020Q4",
+   "edges": 25741,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2017Q1",
+   "file": "2021Q1",
+   "edges": 22231,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2017Q2",
+   "file": "2021Q2",
+   "edges": 21835,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2017Q3",
+   "file": "2021Q3",
+   "edges": 21774,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2017Q4",
+   "file": "2021Q4",
+   "edges": 23147,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2018Q1",
+   "file": "2022Q1",
+   "edges": 21497,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2018Q2",
+   "file": "2022Q2",
+   "edges": 21059,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2018Q3",
+   "file": "2022Q3",
+   "edges": 21321,
+   "iterations": 100000,
+   "converged": false
+  },
+  {
+   "quarter": "2018Q4",
+   "file": "2022Q4",
+   "edges": 22738,
+   "iterations": 100000,
+   "converged": false
+  }
+ ],
+ "panel_steps": [
+  {
+   "step": "any financials row 2011Q1-2018Q4",
+   "banks": 7685
+  },
+  {
+   "step": "a row in every quarter 2011Q1-2018Q4",
+   "banks": 5456,
+   "removed": 2229
+  },
+  {
+   "step": "never on the thrift form (FORMTFR = 1)",
+   "banks": 4973,
+   "removed": 483
+  },
+  {
+   "step": "ASSET > 0 and LNLSGR > 0 in every quarter",
+   "banks": 4902,
+   "removed": 71
+  },
+  {
+   "step": "c1-c4 finite in every quarter 2012Q1-2018Q4",
+   "banks": 4887,
+   "removed": 15
+  }
+ ],
+ "frozen_loader": {
+  "primary": {
+   "file_quarters_read": 27,
+   "episodes_drawn": 48,
+   "x_shape": [
+    4887,
+    70
+   ]
+  },
+  "secondary": {
+   "file_quarters_read": 27,
+   "episodes_drawn": 48,
+   "x_shape": [
+    4887,
+    70
+   ]
+  }
+ },
+ "failures": []
+}

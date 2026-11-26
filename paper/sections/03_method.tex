@@ -1,0 +1,57 @@
+\section{Methodology: BRACE and BRACE-Ultra}
+\label{sec:method}
+
+Fitting one model on historical quarters imports stale cutoffs, fitting on $\mathcal{S}_t$ alone starves nonlinear learners and bakes in support priors, and end-to-end message passing overfits when edges are noisy. BRACE separates \emph{multi-view posterior generation} from \emph{certified pooling and F1 calibration} (Fig.~\ref{fig:framework}): Stage~1 maps $\mathcal{I}_t$ into $M$ cross-fitted posteriors ($M{=}9$ in BRACE; $M{=}15$--$18$ in Ultra-Bank; $M{=}10$--$12$ in Ultra on observed graphs), and Stage~2 gates views via KKT log-score pooling before BCTS, MAP-EM, and Macro-F1 decoding.
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\textwidth]{figures/fig2_framework.pdf}
+\caption{\textbf{BRACE pairs obstacle-targeted posterior views with certified mixing and Macro-F1 calibration.} (a)~Information $\mathcal{I}_t$. (b)~Stage~1 fixes cutoff drift via realigned history heads and scarce $\mathcal{S}_t$ via frozen TFMs. (c)~Stage~2 gates noisy views via KKT pooling, recalibrates via BCTS, adapts priors via MAP-EM, and aligns decisions to Macro-F1.}
+\label{fig:framework}
+\end{figure}
+
+\subsection{Stage 1: Realigning History and Scarce Disclosures}
+\label{sec:components}
+
+\textbf{Support-realigned history heads (fixing cutoff drift).} Multi-year transitions $(\phi_i(\tau), y_{i,\tau})$ ($\tau \le t-1$) capture migration dynamics, yet raw historical posteriors misalign when quarter-$t$ cutoffs shift. Using inputs up to $t-1$, bank $i$ has lag vector $\phi^{\mathrm{lag}}_i(t) = [\mathbf{x}_{i,t-1}; \allowbreak \mathbf{e}_{y_{i,t-1}}; \allowbreak \mathbf{x}_{i,t-1}-\mathbf{x}_{i,t-2}; \allowbreak \mathbf{e}_{y_{i,t-2}}] \in \mathbb{R}^{148}$ and level vector $\phi^{\mathrm{lev}}_i(t) = [\mathrm{mm}_{t-1}(\mathbf{x}_{i,t-1}); \allowbreak \mathbf{e}_{y_{i,t-1}}] \in \mathbb{R}^{74}$, where $\mathbf{e}_k \in \{0,1\}^K$ is one-hot and $\mathrm{mm}_{t-1}$ min--max scales across $\mathcal{V}$ at $t-1$. Three class-balanced GBDTs fit historical transitions: $P_{\mathrm{pool}}$ (annual histogram GBDT on $\le 12$ quarters of $\phi^{\mathrm{lag}}$), $P_{\mathrm{rec}}$ (quarterly refit on 12 trailing quarters, half-life 4), and $P_{\mathrm{lgb}}$ (annual LightGBM~\cite{ke2017lightgbm} on 8 quarters of unscaled level rows, decay $0.8$). Five multinomial logistic heads on $\mathcal{S}_t$ realign $\boldsymbol{\ell}_H(i) = \log\max\{p_H(\cdot \mid i), 10^{-6}\}$ to current cutoffs: $A(P_{\mathrm{pool}}), A(P_{\mathrm{rec}})$ on $[\phi^{\mathrm{lev}}_i(t);\, \boldsymbol{\ell}_H(i)]$, and $R(P_{\mathrm{pool}}), R(P_{\mathrm{rec}}), R(P_{\mathrm{lgb}})$ on $[\boldsymbol{\ell}_H(i);\, \mathbf{e}_{y_{i,t-1}}]$.
+
+\textbf{History-context foundation models (fixing scarce support).} Frozen TFMs (TabPFN~v2~\cite{hollmann2025tabpfn} by default, or TabPFN-2.6~\cite{tabpfn26} and LimiX-16M~\cite{zhang2025limix}) supply Bayesian priors on $\le 400$ rows: $\mathcal{S}_t$ alone yields \texttt{Lag} and \texttt{Level}, while \texttt{Lag+H} and \texttt{Level+H} prepend all $N$ prior transitions with a regime flag:
+\begin{equation}
+\mathcal{D}^{\mathrm{H}}_t = \big\{([\phi_j(t-1); 0],\, y_{j,t-1}) : j \in \mathcal{V}\big\} \cup \big\{([\phi_i(t); 1],\, y_{i,t}) : i \in \mathcal{S}_t\big\},
+\label{eq:history}
+\end{equation}
+scoring queries at $[\phi_i(t); 1]$ ($\approx 4{,}950$ rows). One shared stratified 5-fold split of $\mathcal{S}_t$ yields OOF posteriors $p_m^{\mathrm{oof}}(\cdot \mid i)$ (keeping $t-1$ rows fixed) and full-$\mathcal{S}_t$ query posteriors $p_m(\cdot \mid i)$ (Table~\ref{tab:components}).
+
+\begin{table}[tb]
+\centering
+\caption{\textbf{History-augmented TabPFN views draw 48\% of KKT weight in baseline BRACE.} Stage-1 components across 2019--2023 (180 episodes).}
+\label{tab:components}
+\input{tables/tab_components}
+\end{table}
+
+\subsection{Stage 2: View Gating, Calibration, and Macro-F1 Decoding}
+\label{sec:stage2}
+
+\textbf{KKT-certified simplex pool (gating noisy views).} Uniformly averaging views lets weak backbones or noisy graphs dilute strong predictors. BRACE forms $\bar{p}(k \mid i) = \allowbreak \sum_{m=1}^{M} \hat{w}_m p_m(k \mid i)$ on $\Delta^{M-1}$ by maximizing class-balanced log score~\cite{hall2007combining}:
+\begin{equation}
+\hat{\mathbf{w}} = \arg\max_{\mathbf{w} \in \Delta^{M-1}} \sum_{i \in \mathcal{R}} r_i \log \sum_{m=1}^{M} w_m\, p_m(y_i \mid i), \qquad \mathcal{R} = \mathcal{R}_S \cup \mathcal{R}_P,
+\label{eq:weights}
+\end{equation}
+combining OOF support rows $\mathcal{R}_S$ with prior-quarter query posteriors $\mathcal{R}_P$ scored on $y_{i,t-1}$, each source class-balanced via $1/n_{s,y_i}$ ($s \in \{S, P\}$) and normalized to $1/2$ total mass (2019Q1 uses uniform $1/|\mathcal{S}_t|$ on $\mathcal{R}_S$ alone). Active-set Newton steps certify KKT optimality ($g_m = \allowbreak \sum_i r_i p_m(y_i \mid i) / \allowbreak \bar{p}(y_i \mid i) = 1$ if $\hat{w}_m > 0$ and $\le 1$ else, to $10^{-7}$; max residual $4.9 \times 10^{-9}$ BRACE, $2.2 \times 10^{-8}$ Ultra-Bank), pruning dominated views to exact $\hat{w}_m{=}0$.
+
+\textbf{BCTS, MAP-EM, and soft-count F1 decoding.} Fitting $(T, \mathbf{b})$ ($b_1{=}0$) by maximum likelihood on $\bar{p}^{\mathrm{oof}}$ yields BCTS posteriors~\cite{alexandari2020bcts} $\tilde{p}(k \mid i) \propto \bar{p}(k \mid i)^{1/T} e^{b_k}$. Regularized MAP-EM~\cite{saerens2002adjusting} with strength $c \in \{0, 10, 30, 100, 300, 1000, \infty\}$ adapts $\tilde{p}$ to $\mathcal{Q}_t$ from $\pi^{(0)}_k = 1/K$ ($c{=}\infty$ preserves uniform priors when no shift exists):
+\begin{align}
+\gamma^{(j)}_{ik} &= \frac{\tilde{p}(k \mid i)\, \pi^{(j)}_k}{\sum_{k'} \tilde{p}(k' \mid i)\, \pi^{(j)}_{k'}}, \qquad
+\pi^{(j+1)}_k = \frac{\sum_{i \in \mathcal{Q}_t} \gamma^{(j)}_{ik} + c}{|\mathcal{Q}_t| + Kc}, \label{eq:mapem}\\
+\mathrm{EF1}(\hat{\mathbf{y}}; \boldsymbol{\rho}) &= \frac{1}{K}\sum_{k=1}^{K}\frac{2\sum_{i:\hat{y}_i=k}\rho_{ik}}{\sum_{i \in \mathcal{Q}_t}\rho_{ik} + |\{i:\hat{y}_i=k\}|}. \label{eq:ef1}
+\end{align}
+Denoting converged MAP-EM posteriors and priors at strength $c$ by $\boldsymbol{\gamma}(c)$ and $\boldsymbol{\pi}(c)$, BRACE sets $\boldsymbol{\rho} = \boldsymbol{\gamma}(10)$ to target Macro-F1~\cite{ye2012optimizing,lipton2014thresholding}, selects $c^\star$ maximizing $\mathrm{EF1}(\arg\max_k \gamma_{ik}(c); \boldsymbol{\rho})$, and from $\boldsymbol{\lambda} = \log(K\boldsymbol{\pi}(c^\star))$ runs coordinate ascent on $\hat{y}_i(\boldsymbol{\lambda}) = \arg\max_k(\log \tilde{p}(k \mid i) + \lambda_k)$ over step grid $\delta \in \{-1.50, -1.45, \dots, 1.50\}$ ($\le 30$ sweeps; 11 s/yr vs.\ 41--60 min Stage~1).
+
+\subsection{Extending Stage 1 to Informative Graphs: BRACE-Ultra}
+\label{sec:gad_method}
+
+\textbf{Why naive graph flattenings break.} When observed graphs $\mathcal{G} = (\mathcal{V}, \{\mathcal{E}_r\}_{r=1}^R)$ carry fraud signal ($K{=}2$), 1-hop relation means (\emph{BRACE $\mathrm{C0}$}; 2-hop + OOF neighbor rates in Protocol~G $\mathrm{C4}$) smooth away heterophilous anomalies. Meanwhile, single-table TFM4GAD~\cite{liu2026tfm4gad} suffers from three bottlenecks: it collapses multi-relation edges into one graph, relies on one TFM backbone whose inductive bias seesaws across graph densities, and slices raw Laplacian eigensolvers without deflating disconnected components, so on a graph with $C_{\mathrm{comp}}$ components ($3{,}437$ on T-Social, $26$ on YelpChi), leading slices capture trivial degree-scaled component indicators ($\lambda{=}0$) rather than structural Fiedler modes.
+
+\textbf{Multi-scale views and nullspace deflation.} \emph{BRACE-Ultra} builds four label-free views on $\tilde{L} = I - \tilde{D}^{-1/2}(A_{\mathrm{sym}}+I)\tilde{D}^{-1/2}$ (schemas in Appendix~\ref{app:schemas}): (i)~\texttt{ego} ($\mathbf{x}_i$), preserving pure attributes when edges are noisy; (ii)~\texttt{rel-lowpass}, recording per-relation 1-hop moments, residuals $\mathbf{x}_i - \boldsymbol{\mu}_{i,r}$, and 1/2-hop SAGE means; (iii)~\texttt{spec-wavelet}, combining $C{=}3$ Beta band-pass wavelets~\cite{tang2022bwgnn} (plus per-relation high-pass filters when $R{>}1$), random-walk structural stats, and \emph{component-deflated} \texttt{LapPE}($k{=}16$), projecting out the $C_{\mathrm{comp}}$ component zero modes ($M_\perp = M - 2U_0 U_0^\top$) before Lanczos to recover the 16 lowest nonzero Laplacian eigenvectors (sign-fixed); and (iv)~\texttt{joint-fusion}, combining residuals, 2-hop means, wavelets, and \texttt{LapPE}.
+
+\textbf{Cross-foundation pooling and bank exposure views.} Because $\ell_2$ logistic heads over-smooth OOF log loss under $<100$ labels (\S\ref{sec:rq6}), BRACE-Ultra pools pure TFMs across TabPFN~v2, v2.5, and LimiX-16M ($M{=}12$ symmetric $3{\times}4$ pool on B; $M{=}10$ S-val pool dropping v2.5/LimiX \texttt{ego} on S) via Eq.~\eqref{eq:weights} and box-constrained BCTS ($T \in [0.1, e^{10}]$) under \emph{Train-Only} (\textbf{TO}, \texttt{Val=0} at fit: train-OOF weights, BCTS, threshold) and \emph{Train+Val} (\textbf{TV}, $1/2$ train-OOF + $1/2$ val weights, val threshold). On 2016--2022 bank panels (2023/FDIC sealed), \emph{BRACE-Ultra-Bank} pools counterparty momentum and $\log(1+|W|)$ Beta wavelets (\texttt{net-sl} $150\mathrm{d}$, \texttt{net-hssl} $135\mathrm{d}$; Appendix~\ref{app:schemas}).

@@ -1,0 +1,205 @@
+{
+  "note": "computed after the 2023 scores of BRACE-2.6 were read; report only, not a registered reading",
+  "checks": {
+    "episodes": 36,
+    "arm_scores_differing_from_record": 0,
+    "brace_predictions_equal_to_frozen_run": "36/36",
+    "brace26_max_gap_to_2023_scoring": 2.220446049250313e-16
+  },
+  "brace26": {
+    "base": {
+      "arms": 87,
+      "mean_d": 0.01215327764625498,
+      "cells_positive": 9,
+      "cells_at_least_margin": 9,
+      "min_d": 0.004037583114108623,
+      "d_by_cell": {
+        "0/43": 0.00514220135940302,
+        "0/44": 0.016988300104867404,
+        "0/45": 0.012451976719381475,
+        "1/43": 0.004037583114108623,
+        "1/44": 0.015132430960095755,
+        "1/45": 0.018538897835333468,
+        "2/43": 0.00564607171576248,
+        "2/44": 0.018895761139513967,
+        "2/45": 0.012546275867828638
+      },
+      "strongest_by_cell": {
+        "0/43": "x13:TabPFN-hs1+U1000",
+        "0/44": "TabPFN-hs1+Dinf",
+        "0/45": "TabPFN-hs1+Dinf",
+        "1/43": "TabPFN-hs1+Dinf",
+        "1/44": "TabPFN-lag+Dinf",
+        "1/45": "TabPFN-hs1+Dinf",
+        "2/43": "x13:TabPFN-hs1+U1000",
+        "2/44": "TabPFN-sl+D*",
+        "2/45": "x13:TabPFN-hs1+U1000"
+      },
+      "SUPERIOR": true,
+      "NON_INFERIOR": true
+    },
+    "base+matched": {
+      "arms": 120,
+      "mean_d": 0.010475456321858657,
+      "cells_positive": 9,
+      "cells_at_least_margin": 9,
+      "min_d": 0.004037583114108623,
+      "d_by_cell": {
+        "0/43": 0.005041278500885538,
+        "0/44": 0.013792216934361945,
+        "0/45": 0.012451976719381475,
+        "1/43": 0.004037583114108623,
+        "1/44": 0.010207625724253266,
+        "1/45": 0.015150795005066553,
+        "2/43": 0.00564607171576248,
+        "2/44": 0.015405283315079399,
+        "2/45": 0.012546275867828638
+      },
+      "strongest_by_cell": {
+        "0/43": "TabPFN-lag+Wopt10",
+        "0/44": "TabPFN-lag+BCTS+Wopt10",
+        "0/45": "TabPFN-hs1+Dinf",
+        "1/43": "TabPFN-hs1+Dinf",
+        "1/44": "TabPFN-lag+BCTS+Wopt10",
+        "1/45": "T2+BCTS+Wopt10",
+        "2/43": "x13:TabPFN-hs1+U1000",
+        "2/44": "T2+BCTS+Wopt10",
+        "2/45": "x13:TabPFN-hs1+U1000"
+      },
+      "SUPERIOR": true,
+      "NON_INFERIOR": true
+    },
+    "published": {
+      "arms": 12,
+      "mean_d": 0.015373681713890284,
+      "cells_positive": 9,
+      "cells_at_least_margin": 9,
+      "min_d": 0.009014267445878743,
+      "d_by_cell": {
+        "0/43": 0.009014267445878743,
+        "0/44": 0.017543113644038932,
+        "0/45": 0.017223218479501923,
+        "1/43": 0.00980495067731102,
+        "1/44": 0.015132430960095755,
+        "1/45": 0.01992864232102154,
+        "2/43": 0.009494782567003313,
+        "2/44": 0.01933457176587805,
+        "2/45": 0.020887157564283276
+      },
+      "strongest_by_cell": {
+        "0/43": "TabPFN-sl+Dinf",
+        "0/44": "TabPFN-lag+Dinf",
+        "0/45": "TabPFN-lag+Dinf",
+        "1/43": "TabPFN-sl+Dinf",
+        "1/44": "TabPFN-lag+Dinf",
+        "1/45": "TabPFN-lag+Dinf",
+        "2/43": "TabPFN-lag+Dinf",
+        "2/44": "TabPFN-lag+Dinf",
+        "2/45": "TabPFN-lag+Dinf"
+      },
+      "SUPERIOR": true,
+      "NON_INFERIOR": true
+    }
+  },
+  "brace_reproduced": {
+    "base": {
+      "arms": 87,
+      "mean_d": 0.005707147714923842,
+      "cells_positive": 9,
+      "cells_at_least_margin": 9,
+      "min_d": 0.0007398590244559466,
+      "d_by_cell": {
+        "0/43": 0.0007398590244559466,
+        "0/44": 0.01250399504100197,
+        "0/45": 0.0038635583594430756,
+        "1/43": 0.0018726720734092428,
+        "1/44": 0.011515687066042446,
+        "1/45": 0.005578187325224304,
+        "2/43": 0.002143749640134529,
+        "2/44": 0.01203743994744677,
+        "2/45": 0.001109180957156286
+      },
+      "strongest_by_cell": {
+        "0/43": "x13:TabPFN-hs1+U1000",
+        "0/44": "TabPFN-hs1+Dinf",
+        "0/45": "TabPFN-hs1+Dinf",
+        "1/43": "TabPFN-hs1+Dinf",
+        "1/44": "TabPFN-lag+Dinf",
+        "1/45": "TabPFN-hs1+Dinf",
+        "2/43": "x13:TabPFN-hs1+U1000",
+        "2/44": "TabPFN-sl+D*",
+        "2/45": "x13:TabPFN-hs1+U1000"
+      },
+      "SUPERIOR": true,
+      "NON_INFERIOR": true
+    },
+    "base+matched": {
+      "arms": 120,
+      "mean_d": 0.004029326390527517,
+      "cells_positive": 9,
+      "cells_at_least_margin": 9,
+      "min_d": 0.000638936165938464,
+      "d_by_cell": {
+        "0/43": 0.000638936165938464,
+        "0/44": 0.00930791187049651,
+        "0/45": 0.0038635583594430756,
+        "1/43": 0.0018726720734092428,
+        "1/44": 0.006590881830199957,
+        "1/45": 0.0021900844949573894,
+        "2/43": 0.002143749640134529,
+        "2/44": 0.008546962123012203,
+        "2/45": 0.001109180957156286
+      },
+      "strongest_by_cell": {
+        "0/43": "TabPFN-lag+Wopt10",
+        "0/44": "TabPFN-lag+BCTS+Wopt10",
+        "0/45": "TabPFN-hs1+Dinf",
+        "1/43": "TabPFN-hs1+Dinf",
+        "1/44": "TabPFN-lag+BCTS+Wopt10",
+        "1/45": "T2+BCTS+Wopt10",
+        "2/43": "x13:TabPFN-hs1+U1000",
+        "2/44": "T2+BCTS+Wopt10",
+        "2/45": "x13:TabPFN-hs1+U1000"
+      },
+      "SUPERIOR": true,
+      "NON_INFERIOR": true
+    },
+    "published": {
+      "arms": 12,
+      "mean_d": 0.008927551782559143,
+      "cells_positive": 9,
+      "cells_at_least_margin": 9,
+      "min_d": 0.0046119251109316695,
+      "d_by_cell": {
+        "0/43": 0.0046119251109316695,
+        "0/44": 0.013058808580173498,
+        "0/45": 0.008634800119563524,
+        "1/43": 0.00764003963661164,
+        "1/44": 0.011515687066042446,
+        "1/45": 0.006967931810912376,
+        "2/43": 0.005992460491375362,
+        "2/44": 0.012476250573810854,
+        "2/45": 0.009450062653610924
+      },
+      "strongest_by_cell": {
+        "0/43": "TabPFN-sl+Dinf",
+        "0/44": "TabPFN-lag+Dinf",
+        "0/45": "TabPFN-lag+Dinf",
+        "1/43": "TabPFN-sl+Dinf",
+        "1/44": "TabPFN-lag+Dinf",
+        "1/45": "TabPFN-lag+Dinf",
+        "2/43": "TabPFN-lag+Dinf",
+        "2/44": "TabPFN-lag+Dinf",
+        "2/45": "TabPFN-lag+Dinf"
+      },
+      "SUPERIOR": true,
+      "NON_INFERIOR": true
+    }
+  },
+  "inputs": {
+    "arms_npz": "8eb4c70ffb6c2d983f6f0a98f522ecd77f146fb23722e0bf7d77d502c227ff12",
+    "brace26_npz": "fc1c361661d7a62c5bf664ba0d60a88aac4f9c838463fbaf0930d912f4622e99",
+    "score_json": "edb9d83a392fd7d53b4b629f3b902d486b1ee54aef929d65d03e3663472be715",
+    "script": "0d3b7ff6a6e9552655e9554fb4ff16c0545291749d25c32da433dcd279583d6f"
+  }
+}

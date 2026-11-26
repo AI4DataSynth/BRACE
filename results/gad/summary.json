@@ -1,0 +1,6076 @@
+{
+  "status": "complete",
+  "units": "percent",
+  "std_ddof": 0,
+  "datasets": [
+    "Amazon",
+    "YelpChi",
+    "T-Finance",
+    "T-Social"
+  ],
+  "protocol": {
+    "revision": "36811c5",
+    "split_source": "experiments/gad/data.py:make_split",
+    "random_state": 2,
+    "test_fraction_of_remainder": 0.67,
+    "training_percent": {
+      "Amazon": 1.0,
+      "YelpChi": 1.0,
+      "T-Finance": 1.0,
+      "T-Social": 0.01
+    },
+    "seeds": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ]
+  },
+  "source": "https://proceedings.iclr.cc/paper_files/paper/2024/file/80eecea10dc05e23db2f90c9d4567153-Paper-Conference.pdf",
+  "runs": {
+    "g1": "results/raw/runs/gad_formal_g1_20261029T141501Z",
+    "g2": "results/raw/runs/gad_formal_g2_20261029T153105Z",
+    "brace": "results/raw/runs/brace_b2_20261029T170051Z"
+  },
+  "rows": [
+    {
+      "dataset": "Amazon",
+      "key": "MLP",
+      "model": "MLP",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "MLP/seed0/record.json",
+        "1": "MLP/seed1/record.json",
+        "2": "MLP/seed2/record.json",
+        "3": "MLP/seed3/record.json",
+        "4": "MLP/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 91.36440027314187,
+          "std": 0.8658246910297496,
+          "published_mean": 92.39,
+          "published_std": 0.72,
+          "delta": -1.0255997268581325,
+          "tolerance": 1.7316493820594991,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 92.44111705119995,
+            "1": 89.94622077081202,
+            "2": 91.75102693561001,
+            "3": 91.80399240014577,
+            "4": 90.87964420794164
+          }
+        },
+        "auprc": {
+          "mean": 77.46073927985724,
+          "std": 2.0203142207368106,
+          "published_mean": 79.37,
+          "published_std": 1.83,
+          "delta": -1.9092607201427683,
+          "tolerance": 4.040628441473621,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 80.09941284463392,
+            "1": 75.29634916258048,
+            "2": 79.68192469588654,
+            "3": 75.80097588963581,
+            "4": 76.42503380654941
+          }
+        },
+        "macro_f1": {
+          "mean": 87.04954233494534,
+          "std": 0.8586771777333897,
+          "published_mean": 87.53,
+          "published_std": 1.61,
+          "delta": -0.4804576650546579,
+          "tolerance": 3.22,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 88.12760647124097,
+            "1": 87.21534429668803,
+            "2": 87.69689938479755,
+            "3": 85.7234795435198,
+            "4": 86.4843819784803
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "MLP",
+      "model": "MLP",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "MLP/seed0/record.json",
+        "1": "MLP/seed1/record.json",
+        "2": "MLP/seed2/record.json",
+        "3": "MLP/seed3/record.json",
+        "4": "MLP/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 72.35714019471413,
+          "std": 0.20021869808117318,
+          "published_mean": 72.18,
+          "published_std": 0.39,
+          "delta": 0.17714019471412712,
+          "tolerance": 1.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 72.42474410652402,
+            "1": 72.32609236376337,
+            "2": 72.56843707371543,
+            "3": 71.98873318112494,
+            "4": 72.47769424844299
+          }
+        },
+        "auprc": {
+          "mean": 31.80920342240114,
+          "std": 0.38019809752790706,
+          "published_mean": 31.09,
+          "published_std": 0.52,
+          "delta": 0.7192034224011401,
+          "tolerance": 1.04,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 32.02028071529091,
+            "1": 31.194639571184258,
+            "2": 32.34332763277269,
+            "3": 31.80171558224345,
+            "4": 31.6860536105144
+          }
+        },
+        "macro_f1": {
+          "mean": 61.69397987225356,
+          "std": 0.12108635878427186,
+          "published_mean": 61.61,
+          "published_std": 0.33,
+          "delta": 0.08397987225355763,
+          "tolerance": 1.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 61.80887200781703,
+            "1": 61.48861058688563,
+            "2": 61.78205988765817,
+            "3": 61.62386286264532,
+            "4": 61.766494016261596
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "MLP",
+      "model": "MLP",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "MLP/seed0/record.json",
+        "1": "MLP/seed1/record.json",
+        "2": "MLP/seed2/record.json",
+        "3": "MLP/seed3/record.json",
+        "4": "MLP/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 92.238835392698,
+          "std": 0.3191377966523081,
+          "published_mean": 92.17,
+          "published_std": 0.64,
+          "delta": 0.06883539269799144,
+          "tolerance": 1.28,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 92.09794725896168,
+            "1": 91.80248056884382,
+            "2": 92.08505804843927,
+            "3": 92.54052213386252,
+            "4": 92.66816895338269
+          }
+        },
+        "auprc": {
+          "mean": 58.69571171584535,
+          "std": 1.88033147290479,
+          "published_mean": 52.79,
+          "published_std": 5.41,
+          "delta": 5.905711715845349,
+          "tolerance": 10.82,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 60.51341963033866,
+            "1": 58.30634491548508,
+            "2": 58.87877463508416,
+            "3": 60.428783040811176,
+            "4": 55.35123635750766
+          }
+        },
+        "macro_f1": {
+          "mean": 83.61502062876379,
+          "std": 0.7751022066689909,
+          "published_mean": 82.33,
+          "published_std": 0.54,
+          "delta": 1.2850206287637889,
+          "tolerance": 1.5502044133379818,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 84.51986991022666,
+            "1": 83.40342903505773,
+            "2": 82.29076858514924,
+            "3": 83.62418994667559,
+            "4": 84.23684566670973
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "MLP",
+      "model": "MLP",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "MLP/seed0/record.json",
+        "1": "MLP/seed1/record.json",
+        "2": "MLP/seed2/record.json",
+        "3": "MLP/seed3/record.json",
+        "4": "MLP/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 66.52361197400526,
+          "std": 1.0519170982286048,
+          "published_mean": 66.95,
+          "published_std": 0.71,
+          "delta": -0.4263880259947399,
+          "tolerance": 2.1038341964572096,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 64.71922265965944,
+            "1": 66.36493584693007,
+            "2": 67.98076986654263,
+            "3": 66.79014236265598,
+            "4": 66.76298913423825
+          }
+        },
+        "auprc": {
+          "mean": 6.117877014112082,
+          "std": 0.40744407483988637,
+          "published_mean": 6.0,
+          "published_std": 0.33,
+          "delta": 0.11787701411208218,
+          "tolerance": 1.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 5.520909275702161,
+            "1": 6.00509630543216,
+            "2": 6.795026200650392,
+            "3": 6.103346262178859,
+            "4": 6.16500702659684
+          }
+        },
+        "macro_f1": {
+          "mean": 53.78374554264847,
+          "std": 0.5629375982704425,
+          "published_mean": 54.09,
+          "published_std": 0.61,
+          "delta": -0.30625445735153534,
+          "tolerance": 1.22,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 53.06925450869051,
+            "1": 53.92271208910275,
+            "2": 54.62790970849425,
+            "3": 53.258281368349856,
+            "4": 54.040570038604955
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "GCN",
+      "model": "GCN",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GCN/seed0/record.json",
+        "1": "GCN/seed1/record.json",
+        "2": "GCN/seed2/record.json",
+        "3": "GCN/seed3/record.json",
+        "4": "GCN/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 87.02896648351066,
+          "std": 0.7998199938306985,
+          "published_mean": 87.34,
+          "published_std": 0.59,
+          "delta": -0.31103351648934563,
+          "tolerance": 1.599639987661397,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 86.89320577277569,
+            "1": 86.44510449799566,
+            "2": 87.04702498257483,
+            "3": 88.51834685479963,
+            "4": 86.24115030940747
+          }
+        },
+        "auprc": {
+          "mean": 46.062586818085116,
+          "std": 2.2103464510879247,
+          "published_mean": 48.06,
+          "published_std": 2.73,
+          "delta": -1.9974131819148866,
+          "tolerance": 5.46,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 46.93585656267358,
+            "1": 45.74111185855975,
+            "2": 45.07588878052581,
+            "3": 49.63369820166776,
+            "4": 42.9263786869987
+          }
+        },
+        "macro_f1": {
+          "mean": 73.46674449130413,
+          "std": 1.6136721756227062,
+          "published_mean": 70.94,
+          "published_std": 2.43,
+          "delta": 2.526744491304129,
+          "tolerance": 4.86,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 75.2821786707848,
+            "1": 74.50840473354822,
+            "2": 72.63507932920905,
+            "3": 74.17100151921562,
+            "4": 70.73705820376291
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "GCN",
+      "model": "GCN",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GCN/seed0/record.json",
+        "1": "GCN/seed1/record.json",
+        "2": "GCN/seed2/record.json",
+        "3": "GCN/seed3/record.json",
+        "4": "GCN/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 54.829006837989745,
+          "std": 0.7700222643390439,
+          "published_mean": 54.65,
+          "published_std": 0.53,
+          "delta": 0.17900683798974626,
+          "tolerance": 1.5400445286780877,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 54.495353822964546,
+            "1": 54.99324383800127,
+            "2": 53.89695573147664,
+            "3": 54.557840424234826,
+            "4": 56.201640373271445
+          }
+        },
+        "auprc": {
+          "mean": 17.141696459564574,
+          "std": 0.6005100000322169,
+          "published_mean": 17.07,
+          "published_std": 0.44,
+          "delta": 0.07169645956457416,
+          "tolerance": 1.2010200000644338,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 16.623774610108157,
+            "1": 17.023550477117585,
+            "2": 16.797326377717578,
+            "3": 16.953078256014017,
+            "4": 18.310752576865536
+          }
+        },
+        "macro_f1": {
+          "mean": 42.44869123751524,
+          "std": 11.3256147218712,
+          "published_mean": 35.59,
+          "published_std": 10.27,
+          "delta": 6.858691237515238,
+          "tolerance": 22.6512294437424,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 47.78930554814459,
+            "1": 52.25869360545733,
+            "2": 46.072625858367665,
+            "3": 45.85232341492485,
+            "4": 20.27050776068177
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "GCN",
+      "model": "GCN",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GCN/seed0/record.json",
+        "1": "GCN/seed1/record.json",
+        "2": "GCN/seed2/record.json",
+        "3": "GCN/seed3/record.json",
+        "4": "GCN/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 88.70363979221518,
+          "std": 0.45433802576007504,
+          "published_mean": 89.29,
+          "published_std": 0.19,
+          "delta": -0.5863602077848213,
+          "tolerance": 1.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 89.10733490062553,
+            "1": 88.89588471675289,
+            "2": 88.82746113433109,
+            "3": 88.8718819187201,
+            "4": 87.81563629064631
+          }
+        },
+        "auprc": {
+          "mean": 53.244805023428725,
+          "std": 5.045124747658497,
+          "published_mean": 53.94,
+          "published_std": 3.22,
+          "delta": -0.6951949765712726,
+          "tolerance": 10.090249495316995,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 59.9264543788627,
+            "1": 53.64501802950261,
+            "2": 53.41649804768489,
+            "3": 54.915446451034946,
+            "4": 44.32060821005853
+          }
+        },
+        "macro_f1": {
+          "mean": 77.7049134526955,
+          "std": 1.598326289977224,
+          "published_mean": 77.16,
+          "published_std": 1.2,
+          "delta": 0.5449134526954964,
+          "tolerance": 3.196652579954448,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 79.25688708587856,
+            "1": 79.20104641742425,
+            "2": 76.94223635400105,
+            "3": 78.13269675865688,
+            "4": 74.99170064751672
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "GCN",
+      "model": "GCN",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GCN/seed0/record.json",
+        "1": "GCN/seed1/record.json",
+        "2": "GCN/seed2/record.json",
+        "3": "GCN/seed3/record.json",
+        "4": "GCN/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 82.65559314027863,
+          "std": 0.6822314219731963,
+          "published_mean": 83.3,
+          "published_std": 1.6,
+          "delta": -0.6444068597213715,
+          "tolerance": 3.2,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 81.68880236757967,
+            "1": 82.51046416443677,
+            "2": 83.6073070123783,
+            "3": 82.25984973141695,
+            "4": 83.21154242558141
+          }
+        },
+        "auprc": {
+          "mean": 21.379970125243542,
+          "std": 0.6478649478153339,
+          "published_mean": 23.79,
+          "published_std": 2.43,
+          "delta": -2.4100298747564572,
+          "tolerance": 4.86,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 21.592285566105822,
+            "1": 20.201537619996902,
+            "2": 21.570468000247644,
+            "3": 22.172614212868677,
+            "4": 21.362945226998665
+          }
+        },
+        "macro_f1": {
+          "mean": 62.910368235745274,
+          "std": 2.1098473560516613,
+          "published_mean": 65.16,
+          "published_std": 0.92,
+          "delta": -2.2496317642547226,
+          "tolerance": 4.219694712103323,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 63.78088952158667,
+            "1": 62.48138907149568,
+            "2": 63.61810592006225,
+            "3": 59.16128867902594,
+            "4": 65.5101679865558
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "GraphSAGE",
+      "model": "GraphSAGE",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GraphSAGE/seed0/record.json",
+        "1": "GraphSAGE/seed1/record.json",
+        "2": "GraphSAGE/seed2/record.json",
+        "3": "GraphSAGE/seed3/record.json",
+        "4": "GraphSAGE/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 90.67916090250037,
+          "std": 0.7372063901155371,
+          "published_mean": 90.12,
+          "published_std": 0.48,
+          "delta": 0.5591609025003663,
+          "tolerance": 1.4744127802310742,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 89.99819556533645,
+            "1": 89.6748656403797,
+            "2": 91.18377990142832,
+            "3": 91.65252603162361,
+            "4": 90.88643737373377
+          }
+        },
+        "auprc": {
+          "mean": 75.2716518549047,
+          "std": 1.8392307250021402,
+          "published_mean": 73.17,
+          "published_std": 4.65,
+          "delta": 2.101651854904702,
+          "tolerance": 9.3,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 75.70071894822293,
+            "1": 72.78213016855933,
+            "2": 73.52845584561415,
+            "3": 76.81332425621068,
+            "4": 77.53363005591638
+          }
+        },
+        "macro_f1": {
+          "mean": 84.97600076949554,
+          "std": 0.5781121276099138,
+          "published_mean": 84.25,
+          "published_std": 2.26,
+          "delta": 0.7260007694955419,
+          "tolerance": 4.52,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 85.40993919501778,
+            "1": 83.98190253222108,
+            "2": 84.88060192669069,
+            "3": 84.93597934639381,
+            "4": 85.67158084715433
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "GraphSAGE",
+      "model": "GraphSAGE",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GraphSAGE/seed0/record.json",
+        "1": "GraphSAGE/seed1/record.json",
+        "2": "GraphSAGE/seed2/record.json",
+        "3": "GraphSAGE/seed3/record.json",
+        "4": "GraphSAGE/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 73.25375569367745,
+          "std": 0.2419381409225521,
+          "published_mean": 73.7,
+          "published_std": 0.52,
+          "delta": -0.44624430632255496,
+          "tolerance": 1.04,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 73.08951089394454,
+            "1": 73.20293660896904,
+            "2": 73.33188896937142,
+            "3": 73.67409567885295,
+            "4": 72.97034631724931
+          }
+        },
+        "auprc": {
+          "mean": 34.070758379889675,
+          "std": 0.5722286307683633,
+          "published_mean": 34.57,
+          "published_std": 0.78,
+          "delta": -0.49924162011032536,
+          "tolerance": 1.56,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 33.347480446572995,
+            "1": 34.12194708775803,
+            "2": 34.24131379556084,
+            "3": 35.01312471570974,
+            "4": 33.62992585384674
+          }
+        },
+        "macro_f1": {
+          "mean": 63.06514609511176,
+          "std": 0.26980939190858966,
+          "published_mean": 63.33,
+          "published_std": 0.51,
+          "delta": -0.26485390488824123,
+          "tolerance": 1.02,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 62.89146358503162,
+            "1": 63.04407665573966,
+            "2": 63.13694180518941,
+            "3": 63.527037914515425,
+            "4": 62.72621051508269
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "GraphSAGE",
+      "model": "GraphSAGE",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GraphSAGE/seed0/record.json",
+        "1": "GraphSAGE/seed1/record.json",
+        "2": "GraphSAGE/seed2/record.json",
+        "3": "GraphSAGE/seed3/record.json",
+        "4": "GraphSAGE/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 90.49314119458815,
+          "std": 0.7305645760418404,
+          "published_mean": 89.42,
+          "published_std": 1.36,
+          "delta": 1.0731411945881462,
+          "tolerance": 2.72,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 89.68597989551684,
+            "1": 90.86803630192438,
+            "2": 90.15526296003404,
+            "3": 90.02210466038945,
+            "4": 91.73432215507599
+          }
+        },
+        "auprc": {
+          "mean": 56.1934629113732,
+          "std": 4.169127306736991,
+          "published_mean": 49.08,
+          "published_std": 6.34,
+          "delta": 7.113462911373205,
+          "tolerance": 12.68,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 61.89416756948146,
+            "1": 55.03348247410682,
+            "2": 51.90943064074055,
+            "3": 51.901065639117625,
+            "4": 60.22916823341955
+          }
+        },
+        "macro_f1": {
+          "mean": 79.77629263132363,
+          "std": 0.7440757369431238,
+          "published_mean": 77.62,
+          "published_std": 1.87,
+          "delta": 2.1562926313236233,
+          "tolerance": 3.74,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 80.55052815596878,
+            "1": 79.02422826360555,
+            "2": 78.92957971460648,
+            "3": 79.6659045733974,
+            "4": 80.71122244903998
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "GraphSAGE",
+      "model": "GraphSAGE",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GraphSAGE/seed0/record.json",
+        "1": "GraphSAGE/seed1/record.json",
+        "2": "GraphSAGE/seed2/record.json",
+        "3": "GraphSAGE/seed3/record.json",
+        "4": "GraphSAGE/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 71.69012916735372,
+          "std": 0.7160529608623654,
+          "published_mean": 71.45,
+          "published_std": 2.24,
+          "delta": 0.24012916735371448,
+          "tolerance": 4.48,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 72.02956191574448,
+            "1": 70.85039364902481,
+            "2": 72.8979210547633,
+            "3": 71.46726091169255,
+            "4": 71.20550830554346
+          }
+        },
+        "auprc": {
+          "mean": 9.20210902486088,
+          "std": 0.6880273882482477,
+          "published_mean": 8.73,
+          "published_std": 0.91,
+          "delta": 0.47210902486087925,
+          "tolerance": 1.82,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 9.896465971447723,
+            "1": 9.904216392148651,
+            "2": 9.291997893260554,
+            "3": 8.085355660800998,
+            "4": 8.83250920664648
+          }
+        },
+        "macro_f1": {
+          "mean": 56.7741152759891,
+          "std": 1.0881602735119698,
+          "published_mean": 56.47,
+          "published_std": 0.64,
+          "delta": 0.3041152759890977,
+          "tolerance": 2.1763205470239395,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 57.74877250539807,
+            "1": 58.03718117438549,
+            "2": 57.07775627280595,
+            "3": 55.667305212217634,
+            "4": 55.339561215138325
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "GAT",
+      "model": "GAT",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GAT/seed0/record.json",
+        "1": "GAT/seed1/record.json",
+        "2": "GAT/seed2/record.json",
+        "3": "GAT/seed3/record.json",
+        "4": "GAT/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 79.52802711605345,
+          "std": 7.577138032679345,
+          "published_mean": 80.74,
+          "published_std": 3.64,
+          "delta": -1.2119728839465438,
+          "tolerance": 15.15427606535869,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 64.76547656534707,
+            "1": 81.01228784624801,
+            "2": 83.41460955218177,
+            "3": 86.18876863255696,
+            "4": 82.25899298393345
+          }
+        },
+        "auprc": {
+          "mean": 43.6758476970774,
+          "std": 14.484822440466605,
+          "published_mean": 45.46,
+          "published_std": 11.09,
+          "delta": -1.7841523029225996,
+          "tolerance": 28.96964488093321,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 23.335807393454715,
+            "1": 38.990976669134994,
+            "2": 45.454766490199134,
+            "3": 68.33787216890244,
+            "4": 42.259815763695734
+          }
+        },
+        "macro_f1": {
+          "mean": 65.46318363476635,
+          "std": 10.597206792300618,
+          "published_mean": 63.45,
+          "published_std": 12.82,
+          "delta": 2.0131836347663494,
+          "tolerance": 25.64,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 59.439769040494994,
+            "1": 47.8727516656434,
+            "2": 71.91770854987676,
+            "3": 77.71143323149336,
+            "4": 70.37425568632328
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "GAT",
+      "model": "GAT",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GAT/seed0/record.json",
+        "1": "GAT/seed1/record.json",
+        "2": "GAT/seed2/record.json",
+        "3": "GAT/seed3/record.json",
+        "4": "GAT/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 69.97218021374132,
+          "std": 0.7433911961086245,
+          "published_mean": 70.14,
+          "published_std": 1.91,
+          "delta": -0.16781978625867566,
+          "tolerance": 3.82,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 68.83409903342645,
+            "1": 70.92015835133026,
+            "2": 69.52027388946982,
+            "3": 70.57510127699899,
+            "4": 70.01126851748103
+          }
+        },
+        "auprc": {
+          "mean": 28.430166321295957,
+          "std": 1.0108348972057544,
+          "published_mean": 28.9,
+          "published_std": 1.98,
+          "delta": -0.4698336787040418,
+          "tolerance": 3.96,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 27.719173411315413,
+            "1": 29.634287824955386,
+            "2": 26.861362189270245,
+            "3": 28.72943429264556,
+            "4": 29.206573888293175
+          }
+        },
+        "macro_f1": {
+          "mean": 60.95357233633204,
+          "std": 0.6708815299567624,
+          "published_mean": 61.22,
+          "published_std": 1.32,
+          "delta": -0.26642766366796167,
+          "tolerance": 2.64,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 60.8264119343344,
+            "1": 61.61751244123048,
+            "2": 59.91337800698899,
+            "3": 61.745976662491756,
+            "4": 60.66458263661454
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "GAT",
+      "model": "GAT",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GAT/seed0/record.json",
+        "1": "GAT/seed1/record.json",
+        "2": "GAT/seed2/record.json",
+        "3": "GAT/seed3/record.json",
+        "4": "GAT/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 72.41805080228622,
+          "std": 11.936030651858292,
+          "published_mean": 87.4,
+          "published_std": 4.41,
+          "delta": -14.981949197713789,
+          "tolerance": 23.872061303716585,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 88.3517536039441,
+            "1": 60.788987512234684,
+            "2": 64.29904344603783,
+            "3": 85.50631604881251,
+            "4": 63.14415340040197
+          }
+        },
+        "auprc": {
+          "mean": 21.002085970681303,
+          "std": 17.362583666790183,
+          "published_mean": 45.6,
+          "published_std": 14.62,
+          "delta": -24.597914029318698,
+          "tolerance": 34.725167333580366,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 42.498404786085864,
+            "1": 6.45064910704185,
+            "2": 7.426946915965861,
+            "3": 42.025912463295064,
+            "4": 6.608516581017875
+          }
+        },
+        "macro_f1": {
+          "mean": 61.710246890419434,
+          "std": 12.002360581412914,
+          "published_mean": 75.49,
+          "published_std": 5.63,
+          "delta": -13.779753109580561,
+          "tolerance": 24.004721162825827,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 75.28546730713487,
+            "1": 50.653192333393605,
+            "2": 54.199264203266054,
+            "3": 77.3379016640518,
+            "4": 51.07540894425085
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "GAT",
+      "model": "GAT",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GAT/seed0/record.json",
+        "1": "GAT/seed1/record.json",
+        "2": "GAT/seed2/record.json",
+        "3": "GAT/seed3/record.json",
+        "4": "GAT/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 72.34718782164398,
+          "std": 4.8019325880748625,
+          "published_mean": 73.46,
+          "published_std": 3.32,
+          "delta": -1.112812178356009,
+          "tolerance": 9.603865176149725,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 64.04846586594888,
+            "1": 76.60456875869205,
+            "2": 72.78309823677681,
+            "3": 70.86287395159559,
+            "4": 77.4369322952066
+          }
+        },
+        "auprc": {
+          "mean": 11.072139763537587,
+          "std": 1.644137324638741,
+          "published_mean": 13.47,
+          "published_std": 2.83,
+          "delta": -2.3978602364624138,
+          "tolerance": 5.66,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 9.763755624882313,
+            "1": 12.281873228212762,
+            "2": 12.473029484568032,
+            "3": 8.48063260822445,
+            "4": 12.361407871800385
+          }
+        },
+        "macro_f1": {
+          "mean": 59.583684856255005,
+          "std": 1.9484245989391054,
+          "published_mean": 61.98,
+          "published_std": 2.06,
+          "delta": -2.3963151437449923,
+          "tolerance": 4.12,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 60.02618347302965,
+            "1": 60.22435796214213,
+            "2": 62.00770234599424,
+            "3": 56.048310780262035,
+            "4": 59.61186971984698
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "GIN",
+      "model": "GIN",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GIN/seed0/record.json",
+        "1": "GIN/seed1/record.json",
+        "2": "GIN/seed2/record.json",
+        "3": "GIN/seed3/record.json",
+        "4": "GIN/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 84.25741145002249,
+          "std": 0.37273828779286233,
+          "published_mean": 84.35,
+          "published_std": 0.75,
+          "delta": -0.09258854997750632,
+          "tolerance": 1.5,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 84.74746759978348,
+            "1": 84.28280798338504,
+            "2": 84.15816046731321,
+            "3": 84.47204364609023,
+            "4": 83.62657755354041
+          }
+        },
+        "auprc": {
+          "mean": 45.53063247953049,
+          "std": 2.19793923006086,
+          "published_mean": 39.96,
+          "published_std": 2.0,
+          "delta": 5.570632479530488,
+          "tolerance": 4.39587846012172,
+          "within_tolerance": false,
+          "welch_p": null,
+          "values": {
+            "0": 47.31681736482855,
+            "1": 47.224393022452446,
+            "2": 43.39087620567901,
+            "3": 47.372389080038275,
+            "4": 42.348686724654186
+          }
+        },
+        "macro_f1": {
+          "mean": 69.78530865017177,
+          "std": 2.4437785809304087,
+          "published_mean": 71.2,
+          "published_std": 1.37,
+          "delta": -1.4146913498282316,
+          "tolerance": 4.887557161860817,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 72.53884537303374,
+            "1": 69.63241515464887,
+            "2": 71.10522545866138,
+            "3": 65.29250499176099,
+            "4": 70.35755227275389
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "GIN",
+      "model": "GIN",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GIN/seed0/record.json",
+        "1": "GIN/seed1/record.json",
+        "2": "GIN/seed2/record.json",
+        "3": "GIN/seed3/record.json",
+        "4": "GIN/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 58.04359120422646,
+          "std": 0.6968406946457467,
+          "published_mean": 56.98,
+          "published_std": 0.82,
+          "delta": 1.0635912042264621,
+          "tolerance": 1.64,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 59.283190698239466,
+            "1": 57.73370411359993,
+            "2": 57.98643935239537,
+            "3": 57.15379656161762,
+            "4": 58.060825295279905
+          }
+        },
+        "auprc": {
+          "mean": 18.941509570101125,
+          "std": 0.6157199185510682,
+          "published_mean": 18.34,
+          "published_std": 0.64,
+          "delta": 0.6015095701011255,
+          "tolerance": 1.28,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 19.41141598120184,
+            "1": 18.66974491065659,
+            "2": 19.25243579020384,
+            "3": 17.85792889949777,
+            "4": 19.516022268945576
+          }
+        },
+        "macro_f1": {
+          "mean": 53.782353907613356,
+          "std": 0.39145565656704023,
+          "published_mean": 53.58,
+          "published_std": 0.41,
+          "delta": 0.20235390761335736,
+          "tolerance": 1.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 53.980564129277056,
+            "1": 53.43674461444817,
+            "2": 54.01740442818408,
+            "3": 53.21490406010738,
+            "4": 54.26215230605006
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "GIN",
+      "model": "GIN",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GIN/seed0/record.json",
+        "1": "GIN/seed1/record.json",
+        "2": "GIN/seed2/record.json",
+        "3": "GIN/seed3/record.json",
+        "4": "GIN/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 81.72170851855978,
+          "std": 0.2642098263989208,
+          "published_mean": 81.29,
+          "published_std": 1.66,
+          "delta": 0.4317085185597733,
+          "tolerance": 3.32,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 81.71458555146354,
+            "1": 81.58493486249495,
+            "2": 81.76792808626102,
+            "3": 81.36844647419674,
+            "4": 82.1726476183827
+          }
+        },
+        "auprc": {
+          "mean": 35.7637076390152,
+          "std": 4.0716309881404165,
+          "published_mean": 21.66,
+          "published_std": 3.98,
+          "delta": 14.103707639015202,
+          "tolerance": 8.143261976280833,
+          "within_tolerance": false,
+          "welch_p": null,
+          "values": {
+            "0": 35.72255104874143,
+            "1": 41.262839101519184,
+            "2": 29.01669723218182,
+            "3": 34.63399344903927,
+            "4": 38.18245736359429
+          }
+        },
+        "macro_f1": {
+          "mean": 74.37067558440201,
+          "std": 1.1616538414977602,
+          "published_mean": 65.38,
+          "published_std": 3.05,
+          "delta": 8.990675584402013,
+          "tolerance": 6.1,
+          "within_tolerance": false,
+          "welch_p": null,
+          "values": {
+            "0": 75.19134530616608,
+            "1": 75.24220549638916,
+            "2": 72.10315333611916,
+            "3": 74.59926128007363,
+            "4": 74.71741250326195
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "GIN",
+      "model": "GIN",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GIN/seed0/record.json",
+        "1": "GIN/seed1/record.json",
+        "2": "GIN/seed2/record.json",
+        "3": "GIN/seed3/record.json",
+        "4": "GIN/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 77.79542286099031,
+          "std": 2.344490984465181,
+          "published_mean": 78.7,
+          "published_std": 2.19,
+          "delta": -0.9045771390096888,
+          "tolerance": 4.688981968930362,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 77.55882912182136,
+            "1": 79.07423141677913,
+            "2": 77.96887048278205,
+            "3": 80.72474164580133,
+            "4": 73.6504416377677
+          }
+        },
+        "auprc": {
+          "mean": 12.114468390788495,
+          "std": 2.4554812662060486,
+          "published_mean": 16.24,
+          "published_std": 5.53,
+          "delta": -4.125531609211503,
+          "tolerance": 11.06,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 9.352123651776516,
+            "1": 16.405684882907128,
+            "2": 13.082749459920295,
+            "3": 10.713577393334878,
+            "4": 11.018206566003656
+          }
+        },
+        "macro_f1": {
+          "mean": 57.68033792962892,
+          "std": 3.6391596953260645,
+          "published_mean": 61.62,
+          "published_std": 5.93,
+          "delta": -3.939662070371078,
+          "tolerance": 11.86,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 53.18281131712658,
+            "1": 63.112450264274614,
+            "2": 59.945176794632616,
+            "3": 54.31509845342693,
+            "4": 57.84615281868389
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "GATv2",
+      "model": "GATv2",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GATv2/seed0/record.json",
+        "1": "GATv2/seed1/record.json",
+        "2": "GATv2/seed2/record.json",
+        "3": "GATv2/seed3/record.json",
+        "4": "GATv2/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 83.49212948057048,
+          "std": 4.242819608287918,
+          "published_mean": 85.39,
+          "published_std": 3.19,
+          "delta": -1.8978705194295173,
+          "tolerance": 8.485639216575835,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 88.56308622013395,
+            "1": 78.7587081663052,
+            "2": 78.55422326163949,
+            "3": 83.93179236971805,
+            "4": 87.65283738505575
+          }
+        },
+        "auprc": {
+          "mean": 52.04178853872831,
+          "std": 17.08261211563724,
+          "published_mean": 62.74,
+          "published_std": 15.12,
+          "delta": -10.69821146127169,
+          "tolerance": 34.16522423127448,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 71.88432243717273,
+            "1": 33.57035245904727,
+            "2": 29.70282521244183,
+            "3": 60.89736220341242,
+            "4": 64.1540803815673
+          }
+        },
+        "macro_f1": {
+          "mean": 73.77473184201965,
+          "std": 7.718673869014444,
+          "published_mean": 76.2,
+          "published_std": 13.69,
+          "delta": -2.425268157980355,
+          "tolerance": 27.38,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 83.30148905761605,
+            "1": 64.48728247231854,
+            "2": 64.78004383124716,
+            "3": 77.24659100357529,
+            "4": 79.05825284534122
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "GATv2",
+      "model": "GATv2",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GATv2/seed0/record.json",
+        "1": "GATv2/seed1/record.json",
+        "2": "GATv2/seed2/record.json",
+        "3": "GATv2/seed3/record.json",
+        "4": "GATv2/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 73.1640690373446,
+          "std": 0.6661926142414138,
+          "published_mean": 72.83,
+          "published_std": 0.75,
+          "delta": 0.33406903734460514,
+          "tolerance": 1.5,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 73.9217342330387,
+            "1": 74.02892970394501,
+            "2": 72.59726094410757,
+            "3": 72.73233781907156,
+            "4": 72.54008248656018
+          }
+        },
+        "auprc": {
+          "mean": 32.34148961639602,
+          "std": 1.2015639231159245,
+          "published_mean": 31.87,
+          "published_std": 1.47,
+          "delta": 0.47148961639601694,
+          "tolerance": 2.94,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 33.626864576980445,
+            "1": 33.80789635530014,
+            "2": 32.11579916909062,
+            "3": 31.37402571190172,
+            "4": 30.782862268707174
+          }
+        },
+        "macro_f1": {
+          "mean": 62.30406556052418,
+          "std": 0.5866845317229515,
+          "published_mean": 62.23,
+          "published_std": 0.56,
+          "delta": 0.07406556052418267,
+          "tolerance": 1.173369063445903,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 63.07992464652787,
+            "1": 62.92001188334461,
+            "2": 61.80936923933187,
+            "3": 61.640429988805515,
+            "4": 62.07059204461104
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "GATv2",
+      "model": "GATv2",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GATv2/seed0/record.json",
+        "1": "GATv2/seed1/record.json",
+        "2": "GATv2/seed2/record.json",
+        "3": "GATv2/seed3/record.json",
+        "4": "GATv2/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 88.04502966532358,
+          "std": 3.66287707597334,
+          "published_mean": 73.25,
+          "published_std": 10.0,
+          "delta": 14.795029665323582,
+          "tolerance": 20.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 85.30709383210997,
+            "1": 85.26250018461108,
+            "2": 84.63086845083771,
+            "3": 92.14200049945691,
+            "4": 92.88268535960226
+          }
+        },
+        "auprc": {
+          "mean": 45.838524517495,
+          "std": 13.361301180784052,
+          "published_mean": 18.7,
+          "published_std": 15.26,
+          "delta": 27.138524517495004,
+          "tolerance": 30.52,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 41.88220894042022,
+            "1": 43.14072680874986,
+            "2": 24.274847374942265,
+            "3": 61.76088058835302,
+            "4": 58.13395887500962
+          }
+        },
+        "macro_f1": {
+          "mean": 77.29538790978921,
+          "std": 5.057931709509948,
+          "published_mean": 63.16,
+          "published_std": 9.02,
+          "delta": 14.135387909789216,
+          "tolerance": 18.04,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 78.33262358158737,
+            "1": 76.56798360435022,
+            "2": 68.02881113843115,
+            "3": 81.36922270093054,
+            "4": 82.1782985236468
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "GATv2",
+      "model": "GATv2",
+      "section": "baseline",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "GATv2/seed0/record.json",
+        "1": "GATv2/seed1/record.json",
+        "2": "GATv2/seed2/record.json",
+        "3": "GATv2/seed3/record.json",
+        "4": "GATv2/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 73.44125917934892,
+          "std": 3.918795051451384,
+          "published_mean": 79.89,
+          "published_std": 4.8,
+          "delta": -6.448740820651082,
+          "tolerance": 9.6,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 74.49145695139818,
+            "1": 76.82680439389996,
+            "2": 74.75863470554579,
+            "3": 75.35715633527406,
+            "4": 65.77224351062662
+          }
+        },
+        "auprc": {
+          "mean": 13.472528287219973,
+          "std": 3.794968778829992,
+          "published_mean": 16.74,
+          "published_std": 2.1,
+          "delta": -3.2674717127800257,
+          "tolerance": 7.589937557659984,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 13.640897594505407,
+            "1": 19.82894090099408,
+            "2": 13.552554617627294,
+            "3": 12.379022120697055,
+            "4": 7.9612262022760225
+          }
+        },
+        "macro_f1": {
+          "mean": 61.63887011385206,
+          "std": 2.8251411986239297,
+          "published_mean": 62.99,
+          "published_std": 1.34,
+          "delta": -1.3511298861479446,
+          "tolerance": 5.650282397247859,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 62.84833267417537,
+            "1": 65.52305152156002,
+            "2": 62.02023545349267,
+            "3": 60.92919016720568,
+            "4": 56.87354075282652
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "ConsisGAD(GNN)",
+      "model": "ConsisGAD(GNN)",
+      "section": "control",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "ConsisGAD(GNN)/seed0/record.json",
+        "1": "ConsisGAD(GNN)/seed1/record.json",
+        "2": "ConsisGAD(GNN)/seed2/record.json",
+        "3": "ConsisGAD(GNN)/seed3/record.json",
+        "4": "ConsisGAD(GNN)/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 90.90493105998155,
+          "std": 0.2854483511917958,
+          "published_mean": 92.01,
+          "published_std": 0.71,
+          "delta": -1.1050689400184552,
+          "tolerance": 1.42,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 91.17468696596696,
+            "1": 90.65398373178319,
+            "2": 90.52065016257603,
+            "3": 90.91854569642334,
+            "4": 91.2567887431582
+          }
+        },
+        "auprc": {
+          "mean": 77.2137768340321,
+          "std": 0.9469411939120861,
+          "published_mean": 78.49,
+          "published_std": 0.4,
+          "delta": -1.2762231659678918,
+          "tolerance": 1.8938823878241722,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 77.05869359048275,
+            "1": 77.22449302258086,
+            "2": 77.51176955501671,
+            "3": 75.66069803751472,
+            "4": 78.6132299645655
+          }
+        },
+        "macro_f1": {
+          "mean": 87.13504448993595,
+          "std": 0.6416185781945457,
+          "published_mean": 85.53,
+          "published_std": 0.51,
+          "delta": 1.605044489935949,
+          "tolerance": 1.2832371563890914,
+          "within_tolerance": false,
+          "welch_p": null,
+          "values": {
+            "0": 86.58473782771536,
+            "1": 86.78452612851484,
+            "2": 87.74242618074824,
+            "3": 86.50051573487261,
+            "4": 88.06301657782869
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "ConsisGAD(GNN)",
+      "model": "ConsisGAD(GNN)",
+      "section": "control",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "ConsisGAD(GNN)/seed0/record.json",
+        "1": "ConsisGAD(GNN)/seed1/record.json",
+        "2": "ConsisGAD(GNN)/seed2/record.json",
+        "3": "ConsisGAD(GNN)/seed3/record.json",
+        "4": "ConsisGAD(GNN)/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 81.26053169296758,
+          "std": 0.4248009473857139,
+          "published_mean": 80.95,
+          "published_std": 0.36,
+          "delta": 0.3105316929675723,
+          "tolerance": 1.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 81.70333340246198,
+            "1": 80.49358968198084,
+            "2": 81.54676482852913,
+            "3": 81.14652299210104,
+            "4": 81.41244755976487
+          }
+        },
+        "auprc": {
+          "mean": 44.579474338125905,
+          "std": 0.45640260960963064,
+          "published_mean": 43.25,
+          "published_std": 0.31,
+          "delta": 1.3294743381259053,
+          "tolerance": 1.0,
+          "within_tolerance": false,
+          "welch_p": null,
+          "values": {
+            "0": 45.29996920133745,
+            "1": 44.54857547152643,
+            "2": 44.62393578304301,
+            "3": 43.85885536112908,
+            "4": 44.56603587359354
+          }
+        },
+        "macro_f1": {
+          "mean": 68.29912624363027,
+          "std": 0.3928500994091137,
+          "published_mean": 67.62,
+          "published_std": 0.31,
+          "delta": 0.6791262436302645,
+          "tolerance": 1.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 68.81533906553159,
+            "1": 68.50068914118384,
+            "2": 67.89279259569145,
+            "3": 68.49762802507975,
+            "4": 67.78918239066472
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "ConsisGAD(GNN)",
+      "model": "ConsisGAD(GNN)",
+      "section": "control",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "ConsisGAD(GNN)/seed0/record.json",
+        "1": "ConsisGAD(GNN)/seed1/record.json",
+        "2": "ConsisGAD(GNN)/seed2/record.json",
+        "3": "ConsisGAD(GNN)/seed3/record.json",
+        "4": "ConsisGAD(GNN)/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 95.48437015395893,
+          "std": 0.2713628663114997,
+          "published_mean": 94.72,
+          "published_std": 0.11,
+          "delta": 0.7643701539589358,
+          "tolerance": 1.0,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 95.26561843371924,
+            "1": 95.74749700930036,
+            "2": 95.0718959491628,
+            "3": 95.5871253569707,
+            "4": 95.74971402064153
+          }
+        },
+        "auprc": {
+          "mean": 85.94375046450808,
+          "std": 0.7555164269182433,
+          "published_mean": 83.92,
+          "published_std": 0.15,
+          "delta": 2.0237504645080833,
+          "tolerance": 1.5110328538364866,
+          "within_tolerance": false,
+          "welch_p": null,
+          "values": {
+            "0": 85.69390419486444,
+            "1": 86.73966155466401,
+            "2": 84.65324239837973,
+            "3": 86.64431549985433,
+            "4": 85.98762867477791
+          }
+        },
+        "macro_f1": {
+          "mean": 89.75388101605824,
+          "std": 1.0868139266191839,
+          "published_mean": 89.73,
+          "published_std": 0.38,
+          "delta": 0.023881016058240334,
+          "tolerance": 2.1736278532383677,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 90.63519516730682,
+            "1": 90.78166306176401,
+            "2": 89.40121728435464,
+            "3": 87.80580169920067,
+            "4": 90.14552786766508
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "ConsisGAD(GNN)",
+      "model": "ConsisGAD(GNN)",
+      "section": "control",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "ConsisGAD(GNN)/seed0/record.json",
+        "1": "ConsisGAD(GNN)/seed1/record.json",
+        "2": "ConsisGAD(GNN)/seed2/record.json",
+        "3": "ConsisGAD(GNN)/seed3/record.json",
+        "4": "ConsisGAD(GNN)/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 94.61070293040845,
+          "std": 0.2492823028458562,
+          "published_mean": 93.54,
+          "published_std": 0.35,
+          "delta": 1.0707029304084443,
+          "tolerance": 1.0,
+          "within_tolerance": false,
+          "welch_p": null,
+          "values": {
+            "0": 94.87177309563693,
+            "1": 94.52336955559376,
+            "2": 94.1722253655153,
+            "3": 94.80478704902589,
+            "4": 94.68135958627035
+          }
+        },
+        "auprc": {
+          "mean": 50.15648150060879,
+          "std": 1.022463476663504,
+          "published_mean": 53.4,
+          "published_std": 1.28,
+          "delta": -3.2435184993912074,
+          "tolerance": 2.56,
+          "within_tolerance": false,
+          "welch_p": null,
+          "values": {
+            "0": 50.421855018909845,
+            "1": 51.63922904484045,
+            "2": 49.49680709918473,
+            "3": 48.62974454712597,
+            "4": 50.59477179298294
+          }
+        },
+        "macro_f1": {
+          "mean": 77.94724155600153,
+          "std": 0.2564923450441462,
+          "published_mean": 76.45,
+          "published_std": 1.06,
+          "delta": 1.4972415560015264,
+          "tolerance": 2.12,
+          "within_tolerance": true,
+          "welch_p": null,
+          "values": {
+            "0": 78.11602987358123,
+            "1": 78.24462204080109,
+            "2": 77.49023058447546,
+            "3": 77.9821341835651,
+            "4": 77.9031910975848
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "BRACE-v2",
+      "model": "BRACE",
+      "section": "main",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "results/gad/records/amazon/seed0/record.json",
+        "1": "results/gad/records/amazon/seed1/record.json",
+        "2": "results/gad/records/amazon/seed2/record.json",
+        "3": "results/gad/records/amazon/seed3/record.json",
+        "4": "results/gad/records/amazon/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 96.28043745157217,
+          "std": 0.10290099596645556,
+          "values": {
+            "0": 96.24330855478937,
+            "1": 96.42700707975249,
+            "2": 96.11208015935635,
+            "3": 96.30886968089811,
+            "4": 96.31092178306449
+          }
+        },
+        "auprc": {
+          "mean": 87.18922390299329,
+          "std": 0.2908692078335672,
+          "values": {
+            "0": 86.89745617676596,
+            "1": 87.68233346000238,
+            "2": 87.2432128990286,
+            "3": 87.23364467699186,
+            "4": 86.88947230217767
+          }
+        },
+        "macro_f1": {
+          "mean": 90.92551469832439,
+          "std": 0.6682228447032261,
+          "values": {
+            "0": 90.02051043434449,
+            "1": 91.4724875755141,
+            "2": 91.57923159417302,
+            "3": 91.3448297986565,
+            "4": 90.21051408893383
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "BRACE-v2",
+      "model": "BRACE",
+      "section": "main",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "results/gad/records/yelp/seed0/record.json",
+        "1": "results/gad/records/yelp/seed1/record.json",
+        "2": "results/gad/records/yelp/seed2/record.json",
+        "3": "results/gad/records/yelp/seed3/record.json",
+        "4": "results/gad/records/yelp/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 85.56434654449853,
+          "std": 0.8268253552777681,
+          "values": {
+            "0": 85.36711949624686,
+            "1": 87.08537818556763,
+            "2": 85.67756054041912,
+            "3": 84.7447519942956,
+            "4": 84.94692250596347
+          }
+        },
+        "auprc": {
+          "mean": 54.86274022872702,
+          "std": 1.7893895302231255,
+          "values": {
+            "0": 54.154362248702945,
+            "1": 58.2930213145931,
+            "2": 54.534355304708846,
+            "3": 53.046043454638756,
+            "4": 54.285918820991476
+          }
+        },
+        "macro_f1": {
+          "mean": 72.32097990020392,
+          "std": 0.7189984966989126,
+          "values": {
+            "0": 72.17046026443236,
+            "1": 73.66941590313934,
+            "2": 72.33007377538176,
+            "3": 71.6298996244894,
+            "4": 71.80504993357684
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "BRACE-v2",
+      "model": "BRACE",
+      "section": "main",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "results/gad/records/tfinance/seed0/record.json",
+        "1": "results/gad/records/tfinance/seed1/record.json",
+        "2": "results/gad/records/tfinance/seed2/record.json",
+        "3": "results/gad/records/tfinance/seed3/record.json",
+        "4": "results/gad/records/tfinance/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 95.50894726030431,
+          "std": 0.08014275762471372,
+          "values": {
+            "0": 95.54417306987429,
+            "1": 95.36254596816097,
+            "2": 95.55200393657972,
+            "3": 95.5943201545631,
+            "4": 95.4916931723435
+          }
+        },
+        "auprc": {
+          "mean": 82.58762162777832,
+          "std": 0.35163959192543176,
+          "values": {
+            "0": 83.21278096147185,
+            "1": 82.72388278570631,
+            "2": 82.24651868749561,
+            "3": 82.33176777834723,
+            "4": 82.42315792587061
+          }
+        },
+        "macro_f1": {
+          "mean": 88.03333014502607,
+          "std": 0.3874335351480951,
+          "values": {
+            "0": 88.63379012167185,
+            "1": 88.34542961735909,
+            "2": 87.63542439658227,
+            "3": 87.74598449880558,
+            "4": 87.80602209071154
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "BRACE-v2",
+      "model": "BRACE",
+      "section": "main",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "results/gad/records/tsocial/seed0/record.json",
+        "1": "results/gad/records/tsocial/seed1/record.json",
+        "2": "results/gad/records/tsocial/seed2/record.json",
+        "3": "results/gad/records/tsocial/seed3/record.json",
+        "4": "results/gad/records/tsocial/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 94.15680401519515,
+          "std": 0.03670278472874011,
+          "values": {
+            "0": 94.21540980498737,
+            "1": 94.14772787028666,
+            "2": 94.17946360215984,
+            "3": 94.12775771651017,
+            "4": 94.11366108203173
+          }
+        },
+        "auprc": {
+          "mean": 50.15076116062582,
+          "std": 0.4042753024511997,
+          "values": {
+            "0": 50.77039906186162,
+            "1": 50.44192530876215,
+            "2": 50.06333654391825,
+            "3": 49.76945870052147,
+            "4": 49.708686188065634
+          }
+        },
+        "macro_f1": {
+          "mean": 77.76247733427626,
+          "std": 0.13936419015884355,
+          "values": {
+            "0": 77.94019143658139,
+            "1": 77.84094673415522,
+            "2": 77.74054188382522,
+            "3": 77.51994417843744,
+            "4": 77.770762438382
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "BRACE-v2-ego",
+      "model": "BRACE, ego view only",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "amazon/seed0/record.json",
+        "1": "amazon/seed1/record.json",
+        "2": "amazon/seed2/record.json",
+        "3": "amazon/seed3/record.json",
+        "4": "amazon/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 96.27568931173201,
+          "std": 0.10503037982757928,
+          "values": {
+            "0": 96.21956785558861,
+            "1": 96.42700707975249,
+            "2": 96.11208015935635,
+            "3": 96.30886968089811,
+            "4": 96.31092178306449
+          }
+        },
+        "auprc": {
+          "mean": 87.21346790278483,
+          "std": 0.2698309633485947,
+          "values": {
+            "0": 87.01867617572363,
+            "1": 87.68233346000238,
+            "2": 87.2432128990286,
+            "3": 87.23364467699186,
+            "4": 86.88947230217767
+          }
+        },
+        "macro_f1": {
+          "mean": 90.96966129970419,
+          "std": 0.6118919307025982,
+          "values": {
+            "0": 90.24124344124344,
+            "1": 91.4724875755141,
+            "2": 91.57923159417302,
+            "3": 91.3448297986565,
+            "4": 90.21051408893383
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "BRACE-v2-ego",
+      "model": "BRACE, ego view only",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "yelp/seed0/record.json",
+        "1": "yelp/seed1/record.json",
+        "2": "yelp/seed2/record.json",
+        "3": "yelp/seed3/record.json",
+        "4": "yelp/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 77.4476703042516,
+          "std": 0.9282005371579785,
+          "values": {
+            "0": 76.79135529492794,
+            "1": 78.59658954409042,
+            "2": 77.54997093000506,
+            "3": 76.06173382415997,
+            "4": 78.23870192807466
+          }
+        },
+        "auprc": {
+          "mean": 40.089733231112994,
+          "std": 1.5743123961263548,
+          "values": {
+            "0": 38.74589601777445,
+            "1": 42.161542055324546,
+            "2": 40.45563587078998,
+            "3": 37.87518671464046,
+            "4": 41.21040549703553
+          }
+        },
+        "macro_f1": {
+          "mean": 65.64826675868838,
+          "std": 1.0022055889576604,
+          "values": {
+            "0": 64.7156877433132,
+            "1": 66.81696703496502,
+            "2": 65.9766156518974,
+            "3": 64.24367033520983,
+            "4": 66.48839302805644
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "BRACE-v2-ego",
+      "model": "BRACE, ego view only",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tfinance/seed0/record.json",
+        "1": "tfinance/seed1/record.json",
+        "2": "tfinance/seed2/record.json",
+        "3": "tfinance/seed3/record.json",
+        "4": "tfinance/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 93.98117503950677,
+          "std": 0.18364305405548514,
+          "values": {
+            "0": 94.06282348897503,
+            "1": 93.62762802275483,
+            "2": 94.1595059941542,
+            "3": 94.04773908478549,
+            "4": 94.0081786068643
+          }
+        },
+        "auprc": {
+          "mean": 76.17583578935971,
+          "std": 0.7294215912473705,
+          "values": {
+            "0": 76.52071603228441,
+            "1": 75.02048131990196,
+            "2": 75.99000157564265,
+            "3": 77.25521429828763,
+            "4": 76.09276572068185
+          }
+        },
+        "macro_f1": {
+          "mean": 85.21448730456635,
+          "std": 0.4972295077586044,
+          "values": {
+            "0": 85.54016714120745,
+            "1": 84.67934618329774,
+            "2": 84.749254424541,
+            "3": 85.99887733823925,
+            "4": 85.10479143554635
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "BRACE-v2-ego",
+      "model": "BRACE, ego view only",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tsocial/seed0/record.json",
+        "1": "tsocial/seed1/record.json",
+        "2": "tsocial/seed2/record.json",
+        "3": "tsocial/seed3/record.json",
+        "4": "tsocial/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 69.1833307563628,
+          "std": 0.32875161738356246,
+          "values": {
+            "0": 69.25268500505311,
+            "1": 68.62991313717018,
+            "2": 69.63334731897753,
+            "3": 69.31483681712866,
+            "4": 69.08587150348457
+          }
+        },
+        "auprc": {
+          "mean": 7.503626972835289,
+          "std": 0.16452408356416534,
+          "values": {
+            "0": 7.462344486626406,
+            "1": 7.444109679019934,
+            "2": 7.82308470578614,
+            "3": 7.43977010376391,
+            "4": 7.348825888980054
+          }
+        },
+        "macro_f1": {
+          "mean": 56.25727457800095,
+          "std": 0.12445653779136424,
+          "values": {
+            "0": 56.071355605168925,
+            "1": 56.26819986026208,
+            "2": 56.3585803892932,
+            "3": 56.416151512288835,
+            "4": 56.17208552299171
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "TabPFN-ego",
+      "model": "TabPFN, ego view",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "amazon/seed0/record.json",
+        "1": "amazon/seed1/record.json",
+        "2": "amazon/seed2/record.json",
+        "3": "amazon/seed3/record.json",
+        "4": "amazon/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 96.22047361102757,
+          "std": 0.15221182613816717,
+          "values": {
+            "0": 96.02996069162919,
+            "1": 96.40659220130414,
+            "2": 96.04917261363516,
+            "3": 96.30030746151425,
+            "4": 96.31633508705514
+          }
+        },
+        "auprc": {
+          "mean": 87.47814914233513,
+          "std": 0.26516582325645954,
+          "values": {
+            "0": 87.3059495866091,
+            "1": 87.94379171878975,
+            "2": 87.25381490573344,
+            "3": 87.28176920935893,
+            "4": 87.60542029118449
+          }
+        },
+        "macro_f1": {
+          "mean": 91.69697400925844,
+          "std": 0.330500534112489,
+          "values": {
+            "0": 92.08314243022156,
+            "1": 91.80361009602339,
+            "2": 91.94389885078719,
+            "3": 91.48692810457517,
+            "4": 91.16729056468489
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "TabPFN-ego",
+      "model": "TabPFN, ego view",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "yelp/seed0/record.json",
+        "1": "yelp/seed1/record.json",
+        "2": "yelp/seed2/record.json",
+        "3": "yelp/seed3/record.json",
+        "4": "yelp/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 78.5441850360144,
+          "std": 0.8032272364411375,
+          "values": {
+            "0": 77.9536459437978,
+            "1": 79.82773613338016,
+            "2": 77.99085798122567,
+            "3": 77.7984345213866,
+            "4": 79.15025060028174
+          }
+        },
+        "auprc": {
+          "mean": 42.66867572316103,
+          "std": 1.4684762974431806,
+          "values": {
+            "0": 41.11054347015447,
+            "1": 44.93616568433572,
+            "2": 41.52144340139367,
+            "3": 41.93871439202563,
+            "4": 43.836511667895635
+          }
+        },
+        "macro_f1": {
+          "mean": 67.1447024015012,
+          "std": 0.7021259890685944,
+          "values": {
+            "0": 66.39975153146167,
+            "1": 68.19801951517805,
+            "2": 66.78495800362909,
+            "3": 66.59171199361683,
+            "4": 67.74907096362045
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "TabPFN-ego",
+      "model": "TabPFN, ego view",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tfinance/seed0/record.json",
+        "1": "tfinance/seed1/record.json",
+        "2": "tfinance/seed2/record.json",
+        "3": "tfinance/seed3/record.json",
+        "4": "tfinance/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 93.60165424961299,
+          "std": 0.15493444018046,
+          "values": {
+            "0": 93.62981146844359,
+            "1": 93.31576954628635,
+            "2": 93.78679298988062,
+            "3": 93.62077895138218,
+            "4": 93.65511829207219
+          }
+        },
+        "auprc": {
+          "mean": 76.08872053367682,
+          "std": 0.7147544561040017,
+          "values": {
+            "0": 76.4237881849632,
+            "1": 74.96691955861738,
+            "2": 75.89915015254024,
+            "3": 77.15615664817634,
+            "4": 75.99758812408693
+          }
+        },
+        "macro_f1": {
+          "mean": 85.26269419123415,
+          "std": 0.5133308142795624,
+          "values": {
+            "0": 85.58208919657481,
+            "1": 84.56097724190799,
+            "2": 84.86814854684881,
+            "3": 86.01561041819406,
+            "4": 85.2866455526451
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "TabPFN-ego",
+      "model": "TabPFN, ego view",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tsocial/seed0/record.json",
+        "1": "tsocial/seed1/record.json",
+        "2": "tsocial/seed2/record.json",
+        "3": "tsocial/seed3/record.json",
+        "4": "tsocial/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 67.05862553980784,
+          "std": 1.6560408603945265,
+          "values": {
+            "0": 65.68946398695317,
+            "1": 64.89281234905678,
+            "2": 69.62288959575514,
+            "3": 67.31990862604573,
+            "4": 67.76805314122834
+          }
+        },
+        "auprc": {
+          "mean": 7.388217745844166,
+          "std": 0.2649099649289371,
+          "values": {
+            "0": 7.210236856201763,
+            "1": 7.291644469225476,
+            "2": 7.906243453765274,
+            "3": 7.343595601864947,
+            "4": 7.189368348163372
+          }
+        },
+        "macro_f1": {
+          "mean": 56.25066944802838,
+          "std": 0.09859924159045337,
+          "values": {
+            "0": 56.19541366597519,
+            "1": 56.20304476073471,
+            "2": 56.34819828432892,
+            "3": 56.383271293550074,
+            "4": 56.12341923555297
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "TabPFN-graph",
+      "model": "TabPFN, graph view",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "amazon/seed0/record.json",
+        "1": "amazon/seed1/record.json",
+        "2": "amazon/seed2/record.json",
+        "3": "amazon/seed3/record.json",
+        "4": "amazon/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 95.40409429763265,
+          "std": 0.1389049730531756,
+          "values": {
+            "0": 95.38928024285569,
+            "1": 95.35365150351865,
+            "2": 95.40176976121315,
+            "3": 95.22408601846185,
+            "4": 95.65168396211394
+          }
+        },
+        "auprc": {
+          "mean": 82.11917804214343,
+          "std": 0.862610890150483,
+          "values": {
+            "0": 82.46429379654401,
+            "1": 81.01519681611902,
+            "2": 82.16903360575897,
+            "3": 81.44199137419096,
+            "4": 83.50537461810414
+          }
+        },
+        "macro_f1": {
+          "mean": 84.51443622557281,
+          "std": 0.6720135000903128,
+          "values": {
+            "0": 84.83691310901365,
+            "1": 83.80381088197792,
+            "2": 84.54407414107567,
+            "3": 83.8037792295099,
+            "4": 85.58360376628688
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "TabPFN-graph",
+      "model": "TabPFN, graph view",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "yelp/seed0/record.json",
+        "1": "yelp/seed1/record.json",
+        "2": "yelp/seed2/record.json",
+        "3": "yelp/seed3/record.json",
+        "4": "yelp/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 86.18232470990647,
+          "std": 0.7581955474065163,
+          "values": {
+            "0": 86.26437517900901,
+            "1": 87.4191104977603,
+            "2": 86.06092247980841,
+            "3": 86.13418396285938,
+            "4": 85.03303143009529
+          }
+        },
+        "auprc": {
+          "mean": 56.2512537501819,
+          "std": 1.498818319978983,
+          "values": {
+            "0": 55.97647423333522,
+            "1": 59.0756721373218,
+            "2": 55.180152656499224,
+            "3": 56.19723818792113,
+            "4": 54.826731535832096
+          }
+        },
+        "macro_f1": {
+          "mean": 71.98184338920835,
+          "std": 0.5896980325317182,
+          "values": {
+            "0": 72.24374036253325,
+            "1": 72.93223143100134,
+            "2": 71.63184105973177,
+            "3": 71.91990662898495,
+            "4": 71.18149746379045
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "TabPFN-graph",
+      "model": "TabPFN, graph view",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tfinance/seed0/record.json",
+        "1": "tfinance/seed1/record.json",
+        "2": "tfinance/seed2/record.json",
+        "3": "tfinance/seed3/record.json",
+        "4": "tfinance/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 94.33053306283892,
+          "std": 0.20063592061332639,
+          "values": {
+            "0": 94.4707233666618,
+            "1": 94.40415596481783,
+            "2": 93.93212890821671,
+            "3": 94.43761756369754,
+            "4": 94.40803951080075
+          }
+        },
+        "auprc": {
+          "mean": 79.65975067335361,
+          "std": 0.7011759146466542,
+          "values": {
+            "0": 80.4166676038434,
+            "1": 80.40226704800114,
+            "2": 78.55836146982583,
+            "3": 79.31632159526062,
+            "4": 79.60513564983708
+          }
+        },
+        "macro_f1": {
+          "mean": 87.3675918433041,
+          "std": 0.2821442734938911,
+          "values": {
+            "0": 87.90997791127933,
+            "1": 87.14689170410081,
+            "2": 87.1595644579045,
+            "3": 87.25879512107414,
+            "4": 87.36273002216173
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "TabPFN-graph",
+      "model": "TabPFN, graph view",
+      "section": "ablation",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tsocial/seed0/record.json",
+        "1": "tsocial/seed1/record.json",
+        "2": "tsocial/seed2/record.json",
+        "3": "tsocial/seed3/record.json",
+        "4": "tsocial/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 94.61689711949535,
+          "std": 0.041818516746529075,
+          "values": {
+            "0": 94.66829338442513,
+            "1": 94.61768854231183,
+            "2": 94.5437007908058,
+            "3": 94.6112249866347,
+            "4": 94.64357789329925
+          }
+        },
+        "auprc": {
+          "mean": 51.92306421212466,
+          "std": 0.5774653381691015,
+          "values": {
+            "0": 52.89560216589484,
+            "1": 52.14071150094154,
+            "2": 51.84026423514767,
+            "3": 51.53387654983484,
+            "4": 51.20486660880442
+          }
+        },
+        "macro_f1": {
+          "mean": 77.79015326470372,
+          "std": 0.18072825753428431,
+          "values": {
+            "0": 78.03616982475043,
+            "1": 77.86893400059859,
+            "2": 77.8214548837542,
+            "3": 77.48521812399815,
+            "4": 77.73898949041728
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "BRACE-v1",
+      "model": "BRACE v1 (pre-registered)",
+      "section": "appendix",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "amazon/seed0/record.json",
+        "1": "amazon/seed1/record.json",
+        "2": "amazon/seed2/record.json",
+        "3": "amazon/seed3/record.json",
+        "4": "amazon/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 84.49285125443592,
+          "std": 2.0791757625505456,
+          "values": {
+            "0": 83.45326337316064,
+            "1": 83.45326337316064,
+            "2": 83.45326337316064,
+            "3": 88.651202779537,
+            "4": 83.45326337316064
+          }
+        },
+        "auprc": {
+          "mean": 47.85546978705621,
+          "std": 7.592716133407123,
+          "values": {
+            "0": 44.05911172035265,
+            "1": 44.05911172035265,
+            "2": 44.05911172035265,
+            "3": 63.040902053870454,
+            "4": 44.05911172035265
+          }
+        },
+        "macro_f1": {
+          "mean": 75.61806360985909,
+          "std": 1.1308372486844467,
+          "values": {
+            "0": 75.15645690984223,
+            "1": 75.05749496060106,
+            "2": 75.09449559870085,
+            "3": 77.87381453811979,
+            "4": 74.90805604203152
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "BRACE-v1",
+      "model": "BRACE v1 (pre-registered)",
+      "section": "appendix",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "yelp/seed0/record.json",
+        "1": "yelp/seed1/record.json",
+        "2": "yelp/seed2/record.json",
+        "3": "yelp/seed3/record.json",
+        "4": "yelp/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 80.4984254225783,
+          "std": 0.4944518582935415,
+          "values": {
+            "0": 79.79095568053579,
+            "1": 80.21663760822688,
+            "2": 80.36901296527753,
+            "3": 81.06203294347524,
+            "4": 81.05348791537601
+          }
+        },
+        "auprc": {
+          "mean": 45.952142160403,
+          "std": 0.660543657489734,
+          "values": {
+            "0": 44.92944740668754,
+            "1": 46.02008616592001,
+            "2": 45.74261132407034,
+            "3": 46.08185080600274,
+            "4": 46.986715099334404
+          }
+        },
+        "macro_f1": {
+          "mean": 68.39548995550876,
+          "std": 0.32650454553237845,
+          "values": {
+            "0": 67.94248790747352,
+            "1": 68.16035630993828,
+            "2": 68.35737628000832,
+            "3": 68.69796944594306,
+            "4": 68.81925983418066
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "BRACE-v1",
+      "model": "BRACE v1 (pre-registered)",
+      "section": "appendix",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tfinance/seed0/record.json",
+        "1": "tfinance/seed1/record.json",
+        "2": "tfinance/seed2/record.json",
+        "3": "tfinance/seed3/record.json",
+        "4": "tfinance/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 93.43111992470553,
+          "std": 0.2749834193428492,
+          "values": {
+            "0": 93.77737446781657,
+            "1": 93.51250790471116,
+            "2": 92.99529476684626,
+            "3": 93.6106907945527,
+            "4": 93.25973168960094
+          }
+        },
+        "auprc": {
+          "mean": 79.83341460435412,
+          "std": 0.7171057922692669,
+          "values": {
+            "0": 80.77346748478324,
+            "1": 80.40646837733524,
+            "2": 78.69943114950003,
+            "3": 79.61808610697861,
+            "4": 79.66961990317346
+          }
+        },
+        "macro_f1": {
+          "mean": 87.56187417026783,
+          "std": 0.2769342381712339,
+          "values": {
+            "0": 88.00816559687004,
+            "1": 87.56886992196877,
+            "2": 87.16937128527104,
+            "3": 87.41246100977733,
+            "4": 87.65050303745198
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "BRACE-v1",
+      "model": "BRACE v1 (pre-registered)",
+      "section": "appendix",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tsocial/seed0/record.json",
+        "1": "tsocial/seed1/record.json",
+        "2": "tsocial/seed2/record.json",
+        "3": "tsocial/seed3/record.json",
+        "4": "tsocial/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 93.25386755787594,
+          "std": 0.053466034946967285,
+          "values": {
+            "0": 93.2355124739776,
+            "1": 93.16062245548635,
+            "2": 93.29006986530068,
+            "3": 93.31510900257759,
+            "4": 93.2680239920375
+          }
+        },
+        "auprc": {
+          "mean": 44.72455583607778,
+          "std": 0.7217744974579717,
+          "values": {
+            "0": 44.57590378163053,
+            "1": 43.406697065823565,
+            "2": 45.184441667713784,
+            "3": 45.48065385217663,
+            "4": 44.975082813044416
+          }
+        },
+        "macro_f1": {
+          "mean": 75.91452574898742,
+          "std": 0.3433460950623384,
+          "values": {
+            "0": 75.81492260040359,
+            "1": 75.29707984427301,
+            "2": 76.13183570136715,
+            "3": 76.27880524792076,
+            "4": 76.04998535097256
+          }
+        }
+      }
+    },
+    {
+      "dataset": "Amazon",
+      "key": "BRACE-v1-ego",
+      "model": "BRACE v1, ego view only",
+      "section": "appendix",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "amazon/seed0/record.json",
+        "1": "amazon/seed1/record.json",
+        "2": "amazon/seed2/record.json",
+        "3": "amazon/seed3/record.json",
+        "4": "amazon/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 84.49285125443592,
+          "std": 2.0791757625505456,
+          "values": {
+            "0": 83.45326337316064,
+            "1": 83.45326337316064,
+            "2": 83.45326337316064,
+            "3": 88.651202779537,
+            "4": 83.45326337316064
+          }
+        },
+        "auprc": {
+          "mean": 47.85546978705621,
+          "std": 7.592716133407123,
+          "values": {
+            "0": 44.05911172035265,
+            "1": 44.05911172035265,
+            "2": 44.05911172035265,
+            "3": 63.040902053870454,
+            "4": 44.05911172035265
+          }
+        },
+        "macro_f1": {
+          "mean": 75.61806360985909,
+          "std": 1.1308372486844467,
+          "values": {
+            "0": 75.15645690984223,
+            "1": 75.05749496060106,
+            "2": 75.09449559870085,
+            "3": 77.87381453811979,
+            "4": 74.90805604203152
+          }
+        }
+      }
+    },
+    {
+      "dataset": "YelpChi",
+      "key": "BRACE-v1-ego",
+      "model": "BRACE v1, ego view only",
+      "section": "appendix",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "yelp/seed0/record.json",
+        "1": "yelp/seed1/record.json",
+        "2": "yelp/seed2/record.json",
+        "3": "yelp/seed3/record.json",
+        "4": "yelp/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 73.65180762833032,
+          "std": 0.09771508290310538,
+          "values": {
+            "0": 73.54392309537108,
+            "1": 73.7649481335427,
+            "2": 73.69443691891696,
+            "3": 73.5270245656645,
+            "4": 73.7287054281563
+          }
+        },
+        "auprc": {
+          "mean": 34.62331943137099,
+          "std": 0.22064142111970597,
+          "values": {
+            "0": 34.379770454203694,
+            "1": 34.93267721595526,
+            "2": 34.75539133276923,
+            "3": 34.36410826582339,
+            "4": 34.68464988810337
+          }
+        },
+        "macro_f1": {
+          "mean": 62.76365670592346,
+          "std": 0.13729683495414138,
+          "values": {
+            "0": 62.63713928237619,
+            "1": 62.99643732498939,
+            "2": 62.61210023625774,
+            "3": 62.79193918939977,
+            "4": 62.7806674965942
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Finance",
+      "key": "BRACE-v1-ego",
+      "model": "BRACE v1, ego view only",
+      "section": "appendix",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tfinance/seed0/record.json",
+        "1": "tfinance/seed1/record.json",
+        "2": "tfinance/seed2/record.json",
+        "3": "tfinance/seed3/record.json",
+        "4": "tfinance/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 92.78028796644509,
+          "std": 0.18607117167712614,
+          "values": {
+            "0": 92.8512813352148,
+            "1": 92.78697961490798,
+            "2": 92.82911457836842,
+            "3": 92.99778198168926,
+            "4": 92.43628232204499
+          }
+        },
+        "auprc": {
+          "mean": 75.77531304796334,
+          "std": 0.7162840223115552,
+          "values": {
+            "0": 76.22658840899368,
+            "1": 74.8122210366406,
+            "2": 75.61439412191625,
+            "3": 76.8804255436761,
+            "4": 75.34293612859007
+          }
+        },
+        "macro_f1": {
+          "mean": 85.5885748059632,
+          "std": 0.45857571173476996,
+          "values": {
+            "0": 86.10801992675404,
+            "1": 85.01560168686801,
+            "2": 85.20148311540268,
+            "3": 86.13015101670052,
+            "4": 85.48761828409079
+          }
+        }
+      }
+    },
+    {
+      "dataset": "T-Social",
+      "key": "BRACE-v1-ego",
+      "model": "BRACE v1, ego view only",
+      "section": "appendix",
+      "status": "complete",
+      "n": 5,
+      "seeds": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "records": {
+        "0": "tsocial/seed0/record.json",
+        "1": "tsocial/seed1/record.json",
+        "2": "tsocial/seed2/record.json",
+        "3": "tsocial/seed3/record.json",
+        "4": "tsocial/seed4/record.json"
+      },
+      "metrics": {
+        "auroc": {
+          "mean": 67.11135881197683,
+          "std": 0.0,
+          "values": {
+            "0": 67.11135881197683,
+            "1": 67.11135881197683,
+            "2": 67.11135881197683,
+            "3": 67.11135881197683,
+            "4": 67.11135881197683
+          }
+        },
+        "auprc": {
+          "mean": 6.390657349682172,
+          "std": 0.0,
+          "values": {
+            "0": 6.390657349682172,
+            "1": 6.390657349682172,
+            "2": 6.390657349682172,
+            "3": 6.390657349682172,
+            "4": 6.390657349682172
+          }
+        },
+        "macro_f1": {
+          "mean": 54.083762482540976,
+          "std": 0.2754896202674422,
+          "values": {
+            "0": 54.265402791033104,
+            "1": 53.83739059067639,
+            "2": 54.37178532454758,
+            "3": 53.67387727419668,
+            "4": 54.270356432251134
+          }
+        }
+      }
+    }
+  ],
+  "missing_formal": [],
+  "excluded_records": [],
+  "prediction_manifests": [
+    {
+      "path": "results/raw/runs/gad_formal_g1_20261029T141501Z/collection.json",
+      "content": {
+        "tag": "formal_g1_20261029T141501Z",
+        "files": [
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed0/record.json",
+            "sha256": "a95fdb86a1c63d0a618bab260fe704fae341370a1eec618b2f93f76c3a7e1174",
+            "bytes": 30635,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed0/done",
+            "sha256": "fc38053a86608680589b23cc679ecf772699a560b53ad602877f2c57665370ce",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed0/pred_best.npz",
+            "sha256": "69e2623599539a2aca46e4a6bc03e2636cb849c2105fc5161b841d82d9b27403",
+            "bytes": 56122,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed1/record.json",
+            "sha256": "854cf50244066f7a22546e156abea3560cc129ef503794dd0a06598834ff6a29",
+            "bytes": 30623,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed1/done",
+            "sha256": "989cf43cbdd817bc5d2e07d56359ea8128c6cae78b28a28f4c6f78c8a396f61c",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed1/pred_best.npz",
+            "sha256": "aaada9784d0b54beeffa09b5a8db8c4824a7e7365b4dec0049313771af2b008e",
+            "bytes": 55765,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed2/record.json",
+            "sha256": "b021fab584fd6156eb8c4d4c538ef81fbeae590ee44c22fee19706d3512878b2",
+            "bytes": 30642,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed2/done",
+            "sha256": "516692b163e8696e7897af80bd50996e3f1a0eb3f1778ba9afd82002e9f27115",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed2/pred_best.npz",
+            "sha256": "f8420d6df4965bae811e2d23d092147d16ba696d305b784264a7c1f2ef7d4a29",
+            "bytes": 55556,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed3/record.json",
+            "sha256": "b5c862bc54fb14b88a78f86984a94a574ada91b7a55aed912118ff77033fd48f",
+            "bytes": 30616,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed3/done",
+            "sha256": "f65222bdf98d7c74edb49f459f2b89b6bfecc5937fa5add49d306bb3edbc535c",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed3/pred_best.npz",
+            "sha256": "d20c8e201ff59da3320c6c6b21d400906e670f429f07255ad6f26519d5cf7b81",
+            "bytes": 55798,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed4/record.json",
+            "sha256": "1cfce6be7302042ac743466c5b90bbb8a2e36519fde70ef15e108d620e5ae59b",
+            "bytes": 30611,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed4/done",
+            "sha256": "f35a9709904a0e455f26f059a095c28afb05d8c7d17b2a482c5d1637be466818",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/ConsisGAD(GNN)/seed4/pred_best.npz",
+            "sha256": "9e1c214b39752b15e5b2536513afca2d9729b0089a5c3f31cf81c152ab5d4d0c",
+            "bytes": 55804,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed0/record.json",
+            "sha256": "b555ac97bc00ea6134ed3d7cb1473e4ba14517592f3bbff670ac07701b514233",
+            "bytes": 29498,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed0/done",
+            "sha256": "fdd529cfccb91279d01f7439d895290eedf12fc1586b64fa6cdfed76afdb12ed",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed0/pred_best.npz",
+            "sha256": "e6b8ea677bfa75d818aa1c68ff7a9a75618dc5cdb189232dd06e89bcb0120175",
+            "bytes": 55993,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed1/record.json",
+            "sha256": "be7236d06115b82d5dad7f1dd6e61af2aa6cab76f9b58b6c29588421d6ba33d1",
+            "bytes": 29400,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed1/done",
+            "sha256": "046a2edfedebd544fe7c0539f9116b9e7bb431f4132bde368abdea707a51eba6",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed1/pred_best.npz",
+            "sha256": "61d00a60080eb8e832c50fde12e3fc1e4a37ab771d8ca61941485e58831002af",
+            "bytes": 56773,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed2/record.json",
+            "sha256": "3574603cfbe0350b7b16e48ee47c0e559de9dd185de9880a66505a20f1159c67",
+            "bytes": 29408,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed2/done",
+            "sha256": "0eedcbdb112d9e20cacb367f1f322d47df573c20163ae89e79f622c8386c1b71",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed2/pred_best.npz",
+            "sha256": "1b9e4c8b584555b7628f6f184e710b098fc3e2ea0e4b8f2c040be34203e6e675",
+            "bytes": 56017,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed3/record.json",
+            "sha256": "e2ad9e4347e626b72d466de007f3c028665de4b676d85197dc287290cb4dc2ff",
+            "bytes": 29384,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed3/done",
+            "sha256": "7e36100cfa6d8deff6834eaba9179a50e1ef7cfdbe2bf17f7cf793865f9ef20d",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed3/pred_best.npz",
+            "sha256": "94235818674e6fe3388f471a811442e1d9cfea33da5d5eedd9ea68fbe70f5d94",
+            "bytes": 56710,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed4/record.json",
+            "sha256": "543c2064ce5b939dfee33622d9432188e874935e1c2acf9dd788b3045d568396",
+            "bytes": 29344,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed4/done",
+            "sha256": "b3a9f604d01fb54d523f74a155611e188e3390bb2a995fc1b083070b5e109fad",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GAT/seed4/pred_best.npz",
+            "sha256": "35c2a862bc4e603317c1a30699d781acbceb953aa5297e6f52d33abea556c2f0",
+            "bytes": 56716,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed0/record.json",
+            "sha256": "309b32ebc5360e7e69b61c7f9c43fefc488acf3f5387b285524085263f148cc5",
+            "bytes": 29591,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed0/done",
+            "sha256": "448d8c9be5d18fdb8c7e75d72e070fb9cfbfa6b8bf5329d69b481d5ec4d3d802",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed0/pred_best.npz",
+            "sha256": "401e7c9595ce57c09b15dee2550f2e78f3ffeac431156a0654510f9aaa712e3e",
+            "bytes": 57356,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed1/record.json",
+            "sha256": "2d61bf005cadf7d3fa8ceb844cb0d88700eb52114776e951f81ae72073709ed4",
+            "bytes": 29590,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed1/done",
+            "sha256": "150648f7ab89b14e6a7d1210ae6f3156e6ffa8aaa9e1fd962edefbcb256983da",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed1/pred_best.npz",
+            "sha256": "31c3cb5c2a5feb7ab03e7f70275b00a6dffb436b8998746bd6bcc22e09dd62e6",
+            "bytes": 56953,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed2/record.json",
+            "sha256": "b74225f540aa65258015e0be39cb5b42dc8199bf8a5b90c09d7f39046516a92b",
+            "bytes": 29586,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed2/done",
+            "sha256": "bca422cc900b4ffe10a6cc774c17162fa9796d91fa3e5f9c53f7baed776aa475",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed2/pred_best.npz",
+            "sha256": "1753679b633bf0e24035cf276e18cedcd26025db1da9ca68b6a519ba71279cca",
+            "bytes": 57488,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed3/record.json",
+            "sha256": "42c978a96fee597348b284173e89d072c8db89a96b9f79a4d49687eb3390d490",
+            "bytes": 29578,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed3/done",
+            "sha256": "78de41314a8307bbad3359ef031ec592299c025c70745571bbb6953e07579e5a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed3/pred_best.npz",
+            "sha256": "80bb52625a3d7d7f230c8657f82401c58161e1cce53e2658a5fcb67198537821",
+            "bytes": 56876,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed4/record.json",
+            "sha256": "8ceec9d39180817951004d4b3b77dd15f6cde686512e07a9d6851a94f55139af",
+            "bytes": 29605,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed4/done",
+            "sha256": "c87aed5aad1672a44f94dab4d178eb7806cdd16c0980bc2528dc102876dd260a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GATv2/seed4/pred_best.npz",
+            "sha256": "a8e85a3ccd2f34bf4c9279965cb6a1ef7c0c64b6e81d2dbe5bea9215fb280eca",
+            "bytes": 57234,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed0/record.json",
+            "sha256": "898667983833b8d3fd819840dce65a6a13a89e00aebbf536983736452a2028b7",
+            "bytes": 29189,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed0/done",
+            "sha256": "040a775bdc55a8da25bc7389a118e7d2bef9c20e2b1dc2147a905081db413a7b",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed0/pred_best.npz",
+            "sha256": "427030e3090036a7b19f620eac868e9049d89944f8535abd58cb115411e5c5ca",
+            "bytes": 56833,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed1/record.json",
+            "sha256": "fd105f4a8b725e712c9bf54d54d50a9d6dc4f31e8df61a60ba6ddf8e50d0384b",
+            "bytes": 29204,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed1/done",
+            "sha256": "dc0639a95781915cf558fea17eb5fe26b5667be3dc511a1627e5d98fe0731631",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed1/pred_best.npz",
+            "sha256": "a3ed68a8990716b8dc99764347e6d23659a9b623deac8cf14f9d523d6dddd23a",
+            "bytes": 57181,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed2/record.json",
+            "sha256": "26627679a5e775fe8bf32c91af93ab647363085aeaa34fe642478c058e5b2186",
+            "bytes": 29178,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed2/done",
+            "sha256": "b80b00653e5860c1431925b189074c5fbd8f336084c9ba837d6ef3a3ec801360",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed2/pred_best.npz",
+            "sha256": "13eb02c884065e1cf74d0906a384e3d64d608f975770ecb33acef17a8ae47db9",
+            "bytes": 56300,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed3/record.json",
+            "sha256": "d74a6687ed8a9882330b26a455ab54939baa3326ec43ec55d631cb3d5a18479e",
+            "bytes": 29211,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed3/done",
+            "sha256": "9bbdbd1ca36aab8dc86108338b95bbee616bc5ba8dfc2d294460faef3ab5c16c",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed3/pred_best.npz",
+            "sha256": "bca10ce5cbae07c8b313955b66dfe4bc64c6f0a5f6a8ada4c2cf6335c431bc8f",
+            "bytes": 55224,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed4/record.json",
+            "sha256": "047da27ec47489b019cb2a27d30bc5d4f081e88d3ba6d9285e45abe63bc76a66",
+            "bytes": 29173,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed4/done",
+            "sha256": "84394bd0808e139b1d1bbccc20b4c4f45b3653c9eb845c91b6e706f64e9fbaeb",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GCN/seed4/pred_best.npz",
+            "sha256": "437e2f531bbdbb3be4cb902ef246fb1eabb353fd06d1efe981cc55aa28f6004d",
+            "bytes": 57086,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed0/record.json",
+            "sha256": "979619b78f6aee62fb0b4005cfa6398c9ec921379a87379522767c9a9bcf579c",
+            "bytes": 29198,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed0/done",
+            "sha256": "c70149ebede241719ce6dd9fc308425834f3d1a0a59a0ec6b7e20d84d820fb3b",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed0/pred_best.npz",
+            "sha256": "294522bcfb9cd5ba1f55c2a6f7518f4224abb4f831f2905be61447bb9a58706a",
+            "bytes": 52961,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed1/record.json",
+            "sha256": "2354e7c51778121eb382d19ec76ccfe696a3882d73efadb55fed55f59fafaecb",
+            "bytes": 29205,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed1/done",
+            "sha256": "e0eae111cdcf3a6e53fa1cc38ce56c43008285f2b3637efbabe437924f1fee13",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed1/pred_best.npz",
+            "sha256": "b2085a0ce44466e057c927719940fa236e9afdc11c6423d5eddc97554dd4da5e",
+            "bytes": 45456,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed2/record.json",
+            "sha256": "794018710dfee27c33692c97049870eec4ab47b293654007e0afe9e1df522065",
+            "bytes": 29178,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed2/done",
+            "sha256": "df074d18b710ab909b1b3698609c7afe3422a6c48cf40be759ddbde8e51a8a23",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed2/pred_best.npz",
+            "sha256": "6624d8a20e99d2ac3aa8173b34c10dc83a02cb750fe332c3714c96b94c4993d0",
+            "bytes": 48498,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed3/record.json",
+            "sha256": "5b4b6651238190025a5066c73b87f9a12c61fff852fedcb7692193637e9039ce",
+            "bytes": 29195,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed3/done",
+            "sha256": "2262084048d9ea0c0128f422dd14e1f594d054e859460a7108e81f43007287c3",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed3/pred_best.npz",
+            "sha256": "effdc829fb070ece3ace251eac07ec7098d7016051e42eff8105d839af8bf6e5",
+            "bytes": 43850,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed4/record.json",
+            "sha256": "4199778b8755ae0ed7d20f276f2d2e6e64d725b1925df8f58ec23a94a533d568",
+            "bytes": 29216,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed4/done",
+            "sha256": "96dc062613c67cf673bb89e4b535a1e33ecf70ee209153a58d1bb2b1718ba088",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GIN/seed4/pred_best.npz",
+            "sha256": "b47eacf6649fd5253707fcc81744b50ab1a597dd87079cd867ca486cebbd76eb",
+            "bytes": 45304,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed0/record.json",
+            "sha256": "d4aca0f665223a0b3373ff3a89b8f4759a85e8071a4b26335395fae1db8bffa9",
+            "bytes": 29539,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed0/done",
+            "sha256": "726bada2e0c11dddb283fc251138caf21b841960ce598314e0cff238928035ea",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed0/pred_best.npz",
+            "sha256": "225cf1ecdb21b1a9fc792466f093cc37d5fd818629b8cd532c8b48adaf8b0596",
+            "bytes": 57291,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed1/record.json",
+            "sha256": "93efdabd9b090849f6b5342b28c3bd12e7006e59d042e7ecf0efdf8f4552f721",
+            "bytes": 29510,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed1/done",
+            "sha256": "2d65d6c75a58001f441d262d3fbb5819e0fe4391f48e948077e16aca86cffaf4",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed1/pred_best.npz",
+            "sha256": "b75b39574e74f324af4f4debf77da1dc9498c776f6aadfb262376bb41f3078bf",
+            "bytes": 57141,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed2/record.json",
+            "sha256": "90de478a8c016291596726917a21ab4352dcc86691d459ff876249fe868a56ef",
+            "bytes": 29555,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed2/done",
+            "sha256": "ff9cf83867c781e2b7203bb2b13587199bb014873c5265ec9047f28364837a5f",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed2/pred_best.npz",
+            "sha256": "6eedd4de761378df11a9cfa7f079ec6f718e6c00cdbac1012313fadf8850adac",
+            "bytes": 57367,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed3/record.json",
+            "sha256": "e3edf6e6d6483a1de595625183a377e63a0f75315d0ee08b4625265b5bdec502",
+            "bytes": 29525,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed3/done",
+            "sha256": "c4a1a0f3190a22f1c79c2c8022efdbc5207f280a68249c85dd0dc34c6e8ad7a1",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed3/pred_best.npz",
+            "sha256": "4951965a936dc5f4b06b8d6716be3415f1d66d99037d408bec3b7af3925453f8",
+            "bytes": 56544,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed4/record.json",
+            "sha256": "0244878cc7090a0eac441bfe66db372e929c42baa68cd7e232b5a01e96a55627",
+            "bytes": 29542,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed4/done",
+            "sha256": "742a72e550a6b18feb0ce44a7e4e7f4ce954a05bcc470cabd93f252bd27495a2",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/GraphSAGE/seed4/pred_best.npz",
+            "sha256": "dc3af1cb25e6878c307b703fad910820d6db06879f009035aedf117ab8e44486",
+            "bytes": 57082,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed0/record.json",
+            "sha256": "b13fe4091b37fe13800dfe8e591a493008bf24d43a6732aa4a92c79dca8d2be4",
+            "bytes": 29548,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed0/done",
+            "sha256": "41f3e0af41ef355b2a9f041114a139a58bed3041348301391a192999d38187cb",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed0/pred_best.npz",
+            "sha256": "205bee540d17eef4a3c168b19d127ebec87b265dfb9c752b430f617cdd8e4099",
+            "bytes": 56466,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed1/record.json",
+            "sha256": "ce67145935374717323d8a082a95518964708b264ad48ce004797138d4923c21",
+            "bytes": 29550,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed1/done",
+            "sha256": "ade0abe3f35672c829c545f11a98abd68674ff6853a6c2545434c0199e4cfbbd",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed1/pred_best.npz",
+            "sha256": "b68dc3d01de0c36caea035255741fb6664e0fe86e945601ce3a57de154b4d925",
+            "bytes": 56516,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed2/record.json",
+            "sha256": "6115169cc1fcd4c384fbbfb72b355b015ed69d4ddbf36da21e070eb15346b17f",
+            "bytes": 29582,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed2/done",
+            "sha256": "72027bd04911185f42c738cd23f513007437b0f3156d5e43593ca07c57736b64",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed2/pred_best.npz",
+            "sha256": "41153bbc4e27cd873a0ade2690077c530e89bd3ebf6bbf584da725d3b0eb5981",
+            "bytes": 56723,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed3/record.json",
+            "sha256": "40a5e708485573a3dc344d42bb44dc8d807301adce1a55d46266df4e29368f77",
+            "bytes": 29578,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed3/done",
+            "sha256": "284e9866f346c1afe761d4c1a845f655cd3985c81afff71c3245ee260031defa",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed3/pred_best.npz",
+            "sha256": "89a5a0ffcc6e322663f7e18c47be92472cb86bad7633b083910f42f9c6e1a25f",
+            "bytes": 56337,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed4/record.json",
+            "sha256": "93d969aa785ac39f8dae7439bcf6decef935b3bfdefd68e9729744e6c73f9ed0",
+            "bytes": 29567,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed4/done",
+            "sha256": "b572cece9f48883fd02a82209bd8fbfbfb6381147754664ac9d36d2a50a1dfed",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "amazon/MLP/seed4/pred_best.npz",
+            "sha256": "0813fe6ef35e56cf23025266a0e5930861611c60c1f5b836d420e3b7784fa0dc",
+            "bytes": 57319,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed0/record.json",
+            "sha256": "ffc615428e894c5858f578a6323354929edffab7e5a125a2cee6cdf874c9fa26",
+            "bytes": 30591,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed0/done",
+            "sha256": "5b41a94efe41d5acd4f34918da7a909efc3793449a492f21928e11e8a74c2137",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed0/pred_best.npz",
+            "sha256": "59d6d5f1612bdfcdd2e522759bac3fb456364e19b07fbb690f6eca676d4a79cf",
+            "bytes": 308949,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed1/record.json",
+            "sha256": "2d7bb597229ecd8e9ef4a7e21be5ab367eff64445be943f14684847d136c8dab",
+            "bytes": 30600,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed1/done",
+            "sha256": "738a118850aba41d5a768fdde32306dbfc13fe3b296f1ac861e64bfa92b46521",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed1/pred_best.npz",
+            "sha256": "acf7faa91961a10d9ebeefddc29b100c26cf50931eed006c3a611ba5b455b6cb",
+            "bytes": 308238,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed2/record.json",
+            "sha256": "52931d993c17e2c217f20d8cf33c65da19682df9375c88fc2ac4187faf7c74e4",
+            "bytes": 30587,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed2/done",
+            "sha256": "c2bff6dcb0ee9749187f5b69bae5830d332c52a206ebe1b974990ee73448ba28",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed2/pred_best.npz",
+            "sha256": "4825ddc77e66f80f64aa25790384fea6dd04759d0f2c7682aaa2758850980def",
+            "bytes": 308656,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed3/record.json",
+            "sha256": "d24ca2bdaa9ac149c3707b28e1c6af0d208332b9a8890b5fb29842d14933167e",
+            "bytes": 30592,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed3/done",
+            "sha256": "d2b708964a256fed88168c3ba52553023aa752a54fddcf6a41ae5a83e3cd5ad6",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed3/pred_best.npz",
+            "sha256": "03b42a881c47c704ff0fbac3a47480d1f4e0a9e35f6e1b04d7a08507d8b87eb4",
+            "bytes": 308066,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed4/record.json",
+            "sha256": "448d27f01ca7945012a76b290b2cba636d70a070a876922624cfb6cf1e0180a2",
+            "bytes": 30597,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed4/done",
+            "sha256": "3b2d30a7a9f2b24e3f6e816c9d60c089a75ae2e9722aaa255e857ecfd71d3a2f",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/ConsisGAD(GNN)/seed4/pred_best.npz",
+            "sha256": "424c35c7d7d49120540d9781e67d3f4cefc70fe4c19d891f17b229fd33e1858c",
+            "bytes": 308726,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed0/record.json",
+            "sha256": "bf83ccf2c9f8067491b96027862d039b8ac92d7cba1c11b51375a06944b3ba13",
+            "bytes": 29359,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed0/done",
+            "sha256": "d942aa92fd689662a3796789c28d41475f5ccdf48306788c8bc6d2e290ba9c87",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed0/pred_best.npz",
+            "sha256": "61182dab00e15f825012c2794300a25c47f8ce332677d6f28c3f31ff53bd24b5",
+            "bytes": 303631,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed1/record.json",
+            "sha256": "cb2b1aa7dedede669cb5aa930fcaf8ff60b21b2146d92ab2e1f3f1e7e41c89e9",
+            "bytes": 29337,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed1/done",
+            "sha256": "730b991a63bccdd95809c8ad56457a848c9fd104537b7ffd7f8231411ad36618",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed1/pred_best.npz",
+            "sha256": "906200a74a2c19ca60675709791c1ffd88a12cb30a27aac0b0901b0099065eaa",
+            "bytes": 302282,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed2/record.json",
+            "sha256": "9326e8696262b422017ca88363612f3edf09d76fea2631ee3c125a5b49a4a74a",
+            "bytes": 29324,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed2/done",
+            "sha256": "40ae86a5fac51df45d668c56ddd8c757772f958ce0c7afc4e066ce4f92a417e5",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed2/pred_best.npz",
+            "sha256": "1f223a420a1c78baabc015eab287186ce7275309d870937c63788fa2353b7702",
+            "bytes": 303269,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed3/record.json",
+            "sha256": "ba5454b3216b39852c908e9ec1f8429a48fea7e6a9d78164ae6a582e4c603d86",
+            "bytes": 29327,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed3/done",
+            "sha256": "50a34eaa277a9e46803465d46e6be66b8511659045ba40f494a0affddef3a3b6",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed3/pred_best.npz",
+            "sha256": "cc4fbda8675fa10aa0cf979e8d4473f90679deabeebbf20707a7acca2f41b9d0",
+            "bytes": 303389,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed4/record.json",
+            "sha256": "b4970f4e11868b8471e89e4e9320b818066440e334bb9a6a3be904daf7c98daa",
+            "bytes": 29393,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed4/done",
+            "sha256": "965c9be6aefe1300f85efa824d3395c94e01122f5d7997275cb5a5f5acc96170",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GAT/seed4/pred_best.npz",
+            "sha256": "a8d982683d2a05de414ea4f94a8a7ff1063d1ceeb4d4fec9174042a67661d8b2",
+            "bytes": 304945,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed0/record.json",
+            "sha256": "1454ea2d3c6c9b3630012cfc292cf6dd35b7dd44a5cb3660002d6b34184b0370",
+            "bytes": 29543,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed0/done",
+            "sha256": "615bf37819b4dfa85f2224be3f4c86a67e0a62811cefb797b03554ff4163ab12",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed0/pred_best.npz",
+            "sha256": "731df53fbb27d9657f25958ef5c8cd6147f94fa512f14b2d3abbf913503879bb",
+            "bytes": 304000,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed1/record.json",
+            "sha256": "05d9b04be7c8da0d955e073c852152f8931868d3598b2b086d99d8beee6be49a",
+            "bytes": 29543,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed1/done",
+            "sha256": "48861bedcac0b6e16f682757cdc3c19f429e3af583493a970a7643c4a1137178",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed1/pred_best.npz",
+            "sha256": "d1ced5b6f49836a0a3932765380eeed239a99a4c89d7ff90f5987592d989e628",
+            "bytes": 304252,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed2/record.json",
+            "sha256": "e4da46bc4bd0881e3fb7d33be5f7004e9d2edd86685fccaa6e15929d748ace03",
+            "bytes": 29560,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed2/done",
+            "sha256": "b191a801f98920c5acd413e621f107ea791ccee4c6f197b482153a94f16c5114",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed2/pred_best.npz",
+            "sha256": "56eb0f76817c773d798aec965f65c71fe6aee878b6e1fc04d75057d9e0891afe",
+            "bytes": 303596,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed3/record.json",
+            "sha256": "2c038e302e1af82f0836f6cc3ff78c13691e1e22ce8492392e1d2054985f22d4",
+            "bytes": 29548,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed3/done",
+            "sha256": "1e1f993a614205e1b9a49b40d59e19f01eafc78f0d1d3f0cb4f206822aa60cd9",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed3/pred_best.npz",
+            "sha256": "9271c3639196f38c9db94177cb388df1738f099dfa0829b9b14c1461b5a0c3ae",
+            "bytes": 305135,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed4/record.json",
+            "sha256": "a1e79c0447ef587e9dce151a4b1a6f28a69fcd01487f85989805fa871f3f1db2",
+            "bytes": 29553,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed4/done",
+            "sha256": "8eb5ad46787829efa50efefaecb3d2dbec93d797db4fad8956472a94b92e4319",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GATv2/seed4/pred_best.npz",
+            "sha256": "1f1d46e7757b9c3fbb47f0b79d38dfe94faef79121db945377b38b681f7b47d4",
+            "bytes": 304099,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed0/record.json",
+            "sha256": "85cb8f72f5c1ecb860bd5735841ad9bf491efe3d69109b3ec0f6ecb35313e0ce",
+            "bytes": 29242,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed0/done",
+            "sha256": "eadd364949e6e327f1b5cb36338bdfce8bc66edda2b3a2e9afb5aab436be3e39",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed0/pred_best.npz",
+            "sha256": "ecf1b373b51333446bb886f26a679ccd889e751871d2168620a95daffd9e3145",
+            "bytes": 296810,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed1/record.json",
+            "sha256": "d35c4004255d51ac5960e28529ad3be98430a35e11f4e8b7cf3666bd4abcb4d5",
+            "bytes": 29255,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed1/done",
+            "sha256": "7b2b237436ff5187c799c40db1e4490b9fbf7726dda29e14146407421969dc82",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed1/pred_best.npz",
+            "sha256": "6eb1fcb3aced954e9bc9d3c2b2091ac4c79554b6a2ec0f8891ffd0f021b0797f",
+            "bytes": 300107,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed2/record.json",
+            "sha256": "c44d93dede0e31dc96e194943ae3de33897e3dab908b0363ccf88d70b9c09274",
+            "bytes": 29242,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed2/done",
+            "sha256": "b956a3c75c0303f08a0a93a5c04bfa147570536154971f14f2fc9a037cd7f53a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed2/pred_best.npz",
+            "sha256": "2d6f33ff159b54f95a5726649467641151fb51489e1dc10434709702f63ae7eb",
+            "bytes": 299475,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed3/record.json",
+            "sha256": "a4e6bd6651789f446eab0671c70407a7e598542d698e6b2711f79662a6e7d5d8",
+            "bytes": 29265,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed3/done",
+            "sha256": "4862b48aa09bfa95e4292202555c49b69b4c4df940f0812e1ea1f5c286131b1a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed3/pred_best.npz",
+            "sha256": "39a28f18502d928f1f6dc226859a41f2492285a2a25a773e30f09de34acf71e1",
+            "bytes": 297631,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed4/record.json",
+            "sha256": "102a52797cd66cc2bdb372ddbb8786465d643e0300a19a4cc2a9ce26ade8409c",
+            "bytes": 29236,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed4/done",
+            "sha256": "afba7908e4b18ccd686247c7bd3ea3e57e80c251f636f860da39b2e66496c386",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GCN/seed4/pred_best.npz",
+            "sha256": "b7fbde8e4e92db58a3975cf7d6d21bb2a744abd0f172b2e517d66daca515ab1c",
+            "bytes": 287080,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed0/record.json",
+            "sha256": "7de61bcab659647a1d77e3786cfd6d0080c6da15eb846c42852f1680fe96bdcf",
+            "bytes": 29282,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed0/done",
+            "sha256": "d700962d67d5643743a60cd5407d7e70ac7e33538b6f97128b889a801330af28",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed0/pred_best.npz",
+            "sha256": "f8d600f2ca2bc2fb5f68503eff68f937f6f2a09baa7f2a483256ff0718cc13d8",
+            "bytes": 301690,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed1/record.json",
+            "sha256": "4285e7994e3ebd0460be520f1fe261e79123355052cbbdae71588a3deb6df125",
+            "bytes": 29277,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed1/done",
+            "sha256": "4c34ae776ad52df27f1294db231c9c5973c01e718c3ad29fe8958354c8529fdb",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed1/pred_best.npz",
+            "sha256": "e1f2168372ab9b7602191cb8b38c01da2202b33d9d49786a6df64bb90163ecd5",
+            "bytes": 300171,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed2/record.json",
+            "sha256": "24b3d905cd4229d3df0a0939533921c47bef1b761df94849806484aa41ae2623",
+            "bytes": 29275,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed2/done",
+            "sha256": "5534ad894b4c0f73b7f42c5c2751c645c9c35a1e82ef948a279dea022e9f6e44",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed2/pred_best.npz",
+            "sha256": "327f758cc89fa7d434ef047cff863d8d2fd4cc900c1bfa2cb314454768d4433e",
+            "bytes": 301061,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed3/record.json",
+            "sha256": "6e06a48436532d2104fd201840d3d4a4231268008aaaabd4249143f78d07187d",
+            "bytes": 29276,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed3/done",
+            "sha256": "57e5982b5e41a0e74f4ba2f30a00884b26b6b4bb0c87c3f64a47a7aad41ab0ba",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed3/pred_best.npz",
+            "sha256": "ad27c35f876e88f17a8e81a9c83b275b2ab059ea4c2426de37f29fa4f9452eaf",
+            "bytes": 299350,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed4/record.json",
+            "sha256": "b63a4ae991b30014e0292a0908c434216767698bcdc2cba353e571fcbf70c8bc",
+            "bytes": 29272,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed4/done",
+            "sha256": "e68aa132a4b2cb89ca76c1b007f4227020aa9b9ba061985e1333df9d5ebdd830",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GIN/seed4/pred_best.npz",
+            "sha256": "71dc9a38d8e102e167000c0b9ffc55270c2e284902179930ada8ff8170aeef5f",
+            "bytes": 300893,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed0/record.json",
+            "sha256": "9d35913501a5190048d36e74f55638dc139de3839497c2c0db6d14681c4944d2",
+            "bytes": 29349,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed0/done",
+            "sha256": "810f126860bc707196bd2f9c9a0c2265aa56ffa667fe1d86fb64441f6f7c2c8a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed0/pred_best.npz",
+            "sha256": "1c3f570ef0e72fdd4beb61fd988c0e10dcf38dd6074c86323242c70db31eb57a",
+            "bytes": 303529,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed1/record.json",
+            "sha256": "12b37da97151033ab250f53971be4d50eb731999ddb5924025592c5718742743",
+            "bytes": 29347,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed1/done",
+            "sha256": "062b38cfd718289a43731d38c7c9d96ee35539ce0a3f418f4623b00537295b55",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed1/pred_best.npz",
+            "sha256": "f7bd399cf4def4b719d6914788d786de6b717c904b375b9ed5a7f064cb945629",
+            "bytes": 304086,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed2/record.json",
+            "sha256": "99017643de3fdcd56c4c8d80534f82a8fc1ee105af3450b2d54b25fc9c4f1a4c",
+            "bytes": 29338,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed2/done",
+            "sha256": "36e8c51f150fee0ce88d980b5f712d85f78718022d1265ccbf22a06162fed56f",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed2/pred_best.npz",
+            "sha256": "5d45b9cb3aa15fcf125d6fe790987d4fc37cde816c0e3017b04f168d2f973637",
+            "bytes": 304042,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed3/record.json",
+            "sha256": "886192a8e4b2e71704660bf5db430bbb23bbc50c32e215c7270078892c258580",
+            "bytes": 29344,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed3/done",
+            "sha256": "4fbdd5daffb516dcbf7a2f1e41d5ba9f40c83de93a69fc04893e2247d226aefd",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed3/pred_best.npz",
+            "sha256": "c7f83371b7adf6a001a0364422f83715f0fd5090f3dd626a0157b03d05b18450",
+            "bytes": 304508,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed4/record.json",
+            "sha256": "458df7176838f31d17eeef52023bf7cf561dba42d6fb9c59113cb1370c224952",
+            "bytes": 29336,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed4/done",
+            "sha256": "adcdfa4e9cb171b5f519ce8fa43401c7105e875022a245d4b32839586e5afa7d",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/GraphSAGE/seed4/pred_best.npz",
+            "sha256": "b33dd72776be8642ab053501a526b65aed93d8ddaf6f043b5de97f96e8d28419",
+            "bytes": 303552,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed0/record.json",
+            "sha256": "7afb1b862f9ed16cff5d5d7c576fd90a818773d9ee1e86d207d780261294afee",
+            "bytes": 29398,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed0/done",
+            "sha256": "89833d8c7894e98e6b11b83de65883b7a6824f3821754542d0d0d6d3863c6878",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed0/pred_best.npz",
+            "sha256": "5d11179fbbcbd05de387809b98dba87e39bb41e44b7433a38efb60bf96f134f4",
+            "bytes": 303341,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed1/record.json",
+            "sha256": "22244faf33c4ac12bce8321cddb74ce0ea08bab0993725358e09a6d35eb821cb",
+            "bytes": 29389,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed1/done",
+            "sha256": "0a00c7c001d4190675afb5b1ed170420f46a664a48dca0b5c8933f717f219efe",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed1/pred_best.npz",
+            "sha256": "7e2e42107c8c6dfe432c593f32ca84c8701f9e012cc085ce5da2084708608500",
+            "bytes": 302297,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed2/record.json",
+            "sha256": "7bef57299014ce7adcacc3d1e57fab0b890aa22ef032d111c26ed89d29445b16",
+            "bytes": 29433,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed2/done",
+            "sha256": "0d04caf6b81254dbe5106a352ece5572036d2f6116ca06c8cdcac5a817fa4aac",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed2/pred_best.npz",
+            "sha256": "bc183868f88eb7aa9b5e4e895652199c5c0b453f590f5f3acd92ca99107530a3",
+            "bytes": 304441,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed3/record.json",
+            "sha256": "ec441af3796c1cee9c4289f7dd7e49322b225d3bbf77eb9e96c898ea1e2b215f",
+            "bytes": 29393,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed3/done",
+            "sha256": "d92b1374eca26fd62307671c8eba8e40e2e62895132d0f4e32e3121145b5070d",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed3/pred_best.npz",
+            "sha256": "1891771354fa581e666e29c72b6b0b84f4006250478c9bec499e9c932117605e",
+            "bytes": 303310,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed4/record.json",
+            "sha256": "947ead77bdc16c8424941e0170367c214b6890d9f0402c8edf995692d14119de",
+            "bytes": 29387,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed4/done",
+            "sha256": "0f462d74f62859f91706a69875f146f93b7d872021a6bdacbfa644b2b8a7d654",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "yelp/MLP/seed4/pred_best.npz",
+            "sha256": "d2776d3f380b69e1d2e487ddb136026563eab6ed9ab84033640f2439d36b7d5b",
+            "bytes": 302629,
+            "collected": true
+          }
+        ]
+      }
+    },
+    {
+      "path": "results/raw/runs/gad_formal_g2_20261029T153105Z/collection.json",
+      "content": {
+        "tag": "formal_g2_20261029T153105Z",
+        "files": [
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed0/record.json",
+            "sha256": "a8263eb01939faca619c7795452d64b9fe017679ca176ccdd777d26cc265cc42",
+            "bytes": 30875,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed0/done",
+            "sha256": "fdcf91e9ac19806e03c6edea9466fe5a723ad0185a757f23af8f4b37960e3254",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed0/pred_best.npz",
+            "sha256": "a4231da56c45722442fa7ee44fc8d739eb7cafadea842166937f5fbe6f0de45d",
+            "bytes": 252636,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed1/record.json",
+            "sha256": "846c485538aca1db610f53c9b66efc7214be25c1846304d032e10b415f0151e3",
+            "bytes": 30878,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed1/done",
+            "sha256": "c456d465c74cd3d62cfcf3bb625c472ead3bcc475e1d85ae39efe1e63ddbf188",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed1/pred_best.npz",
+            "sha256": "86e82e3addac12e7db6e364fac0673ad36641e61aabfa79d070879897b4ec9e3",
+            "bytes": 252408,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed2/record.json",
+            "sha256": "6089a5555e63c97a86cc0d8c9da9b8e341dde209da996ba34d32b64572e7b829",
+            "bytes": 30880,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed2/done",
+            "sha256": "98caaf017ad851c4ff53c3c269697dc35f1b79138ce1300b4f086edbd9b50bfb",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed2/pred_best.npz",
+            "sha256": "eb9a449ba731e34893fdacef080b55e08b643f868edf80e88d901016442e8401",
+            "bytes": 254443,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed3/record.json",
+            "sha256": "8c320737d013422275d44a982f01052f74154e4b76052c05aaf163b9ae063e6f",
+            "bytes": 30886,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed3/done",
+            "sha256": "876dcbf15aacd14ac385fd44eca95ec35bc5e02442dd86e7c92b04b774cac077",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed3/pred_best.npz",
+            "sha256": "e8225e7848bf5269777266f73b75bec3519e589e90e7b38f7d69b08a724808fd",
+            "bytes": 252661,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed4/record.json",
+            "sha256": "9b83b9c8335ff8db29999f14a62e07355d2ac75e415559a0e651d79af3772f96",
+            "bytes": 30860,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed4/done",
+            "sha256": "2a9977eba180ef44e3c65196dbcb13d4f0140005cfbb7c735f4f2c672ccec61c",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/ConsisGAD(GNN)/seed4/pred_best.npz",
+            "sha256": "029b70dce538c5bb82ea4a910b1ed526c42adc440f3221b1abac3f46c932b12f",
+            "bytes": 254590,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed0/record.json",
+            "sha256": "faa1ca2f3e47831e01c4a8b876d7d83a0a377a63ffcbae1aabc34bf494334932",
+            "bytes": 29971,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed0/done",
+            "sha256": "804b4733b766b196535bf836d43cb1d34f44ae5cf655d62ac8ed5b58428e5248",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed0/pred_best.npz",
+            "sha256": "f1f57c9a17825db346685dbb24377c571f0472bd862d35c3afd0970a9a3fa499",
+            "bytes": 235263,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed1/record.json",
+            "sha256": "6b40ef3ec1e2c3002b9f993d0210ff4d10bb1644ad996c9d9f211a5ff35234b7",
+            "bytes": 29881,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed1/done",
+            "sha256": "936ad0f449e8b22dd72bccc5d43f8d6f764f333d199e04380aec5d58d64292aa",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed1/pred_best.npz",
+            "sha256": "3dd34e26357a23181917b6058fe28697e61b44e471ca74a2544d9718783166e5",
+            "bytes": 161168,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed2/record.json",
+            "sha256": "cdf39f89f2de790942c8dcf607183e835f80841258497c4f909db28e38dbfc81",
+            "bytes": 29888,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed2/done",
+            "sha256": "0f608386f253426d973fd49bb08bb4b7d7f8687125c57894a4b4cc6d013ec66a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed2/pred_best.npz",
+            "sha256": "730e20744f9e1a868bd0cb1bff80968c4320abdd8eb97aed37519aee463d7d03",
+            "bytes": 148756,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed3/record.json",
+            "sha256": "517f2254ef315dc14b020de7fe5737deb58176c803d1263abecc9acaa7a3b418",
+            "bytes": 30033,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed3/done",
+            "sha256": "16840a78d44e05fe95d864fc9c04cf506dd8c7371b776825e74760eefe11413b",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed3/pred_best.npz",
+            "sha256": "7b47dd55335fba9e5156210880ab48d0e8719553574fc4fe91bbcaa6cd146bb5",
+            "bytes": 244847,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed4/record.json",
+            "sha256": "d80c6cb10a85dfa0cc6e617b9621d448bc24bab5274445bd2e4ad6021ccca104",
+            "bytes": 29875,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed4/done",
+            "sha256": "a3d24ffecdb320ac3548e1a36fc4d7cd619dc0a0ec58e909b282ecda522c4e1e",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GAT/seed4/pred_best.npz",
+            "sha256": "1ca65412294234b48879578a0927c5fab7726ff8af5110c97ba69d72941bb22f",
+            "bytes": 156908,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed0/record.json",
+            "sha256": "9aae2508235e39bf8c6090862502d526a77a6f0206e181debe143ecf7b5d8eb3",
+            "bytes": 29894,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed0/done",
+            "sha256": "39a97f5e12d4adf8241b2330354cea91e8c2683bfc49d7c947f70a05ccd60f36",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed0/pred_best.npz",
+            "sha256": "458eaae01847494f7c2f7c41f7de9137d330a34aa8994ac900bdc9d5d45d717d",
+            "bytes": 133376,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed1/record.json",
+            "sha256": "ba499517f12bb285ff6c11ef18682f949b0df3440e6a9f020fa1f1819713bc4c",
+            "bytes": 29974,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed1/done",
+            "sha256": "733ea8644a64c8666dde2e7f9feecb7efa009d391424150ca29e9ca006029975",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed1/pred_best.npz",
+            "sha256": "72da487d9975cac83374549335070a230b6726932d78e3c3a7b0fef42f432898",
+            "bytes": 134118,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed2/record.json",
+            "sha256": "cc762c6f082fe0405973a8c6eb0b1444d9689fb51939121b3ac0d2616464409f",
+            "bytes": 29884,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed2/done",
+            "sha256": "33d77525bb18c34ee2b7fb7ad9bad42ad6fe833e3e09cb27673a442a22cb805b",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed2/pred_best.npz",
+            "sha256": "30aaf7323638245f11de216f38fea17e055b5a11ce2acbcea1c9875a9c631f27",
+            "bytes": 150906,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed3/record.json",
+            "sha256": "19ff3d7273a403cc5573437a44722e6d7e4d256cda041bf46ade98e5045f68a0",
+            "bytes": 30022,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed3/done",
+            "sha256": "83850e84302146db0dfa805bfc5bf2bc026fd9fb1b3034eb65198147e0c886e3",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed3/pred_best.npz",
+            "sha256": "b26012671e64069bd868bc41d97d3699fe63be770e58ba43f5bc709d16a3a620",
+            "bytes": 232728,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed4/record.json",
+            "sha256": "64489e4ee191eb9d3819b9003f64044117d2818f3357d065114c2aaa773e8be8",
+            "bytes": 30014,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed4/done",
+            "sha256": "9e75861c6631e79a786f0825237f4d8c6b7b77d199679b01b67820ea3af78a4c",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GATv2/seed4/pred_best.npz",
+            "sha256": "794bc18a06e7f06509155daa9c969b9efbfef61fac13fd93ab42fb6396f7081c",
+            "bytes": 233078,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed0/record.json",
+            "sha256": "cb376e64569c1976a50b80a6bbae37000a5aff43b0202e0d4e9d3d5ee37fddc4",
+            "bytes": 29907,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed0/done",
+            "sha256": "f7a04868701d36b6f5a7e36d21e9994f11a9372954bca671f99a590d1f03fa31",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed0/pred_best.npz",
+            "sha256": "1e2cd13fe21a1266142257f4659364bd6f1dba098bfa3aec8b239551dcef6e7c",
+            "bytes": 215015,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed1/record.json",
+            "sha256": "c0e52a55ecff058490999e25bc6a0bfa847cfcf237dcebcb31bcd9925a50082e",
+            "bytes": 29881,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed1/done",
+            "sha256": "9ac4dc0bdeaeb3bf08fc30c0e3a451b0b19bd1c5e47869a02bdd8fbd0824a407",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed1/pred_best.npz",
+            "sha256": "8ca3a8123a7188caf80dcf77899fd8094510302b4f48ccf1933b7c65fdad07be",
+            "bytes": 208580,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed2/record.json",
+            "sha256": "198c9de2b3b8e10bcec4d17850866be825f5b5d69a279dbbfc8f43e40c8b0ac4",
+            "bytes": 29893,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed2/done",
+            "sha256": "936ef2d60364d69ed0f27b7604457f5d0d83b335c5dceb134d9d646e44144110",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed2/pred_best.npz",
+            "sha256": "eb9b64410070aaaee86e4ac89bc1347c7c7b35b8e29f4180fd2c08f1b7a9e4e6",
+            "bytes": 236696,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed3/record.json",
+            "sha256": "40c5936bff6b49b61e90dbd5fa91f1dfafdcd44f5b1f9a90290f488b35b891f1",
+            "bytes": 29899,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed3/done",
+            "sha256": "812b07dc327c5c297f093741aa4019a0706e8ab8cb728595b16545381efa554b",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed3/pred_best.npz",
+            "sha256": "6d116ba9af294c57157136fc2fdc92f59458bed58ec433196290e134c926f17d",
+            "bytes": 229315,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed4/record.json",
+            "sha256": "a11ad790a5f06948a3cd754595bdf489f3970177971e459bb01ce111362c0653",
+            "bytes": 29875,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed4/done",
+            "sha256": "9f1220ff7c65c718eab493e53745a001bfda23f64d77f016b7dc2890473ec4dc",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GCN/seed4/pred_best.npz",
+            "sha256": "ead1533a81ac3a7722c9ed0bc94da61ec6face0332f7d6d210f67163da500ddf",
+            "bytes": 189154,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed0/record.json",
+            "sha256": "5be6da648436f31dae48aeee04e0d16e2fd7fbfb1814d2a24f93ab6f80bb4583",
+            "bytes": 29899,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed0/done",
+            "sha256": "d31a35c3e9ed7afba6370c49a0a0e5dc8a353f48f346430f4268e6a70d635a96",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed0/pred_best.npz",
+            "sha256": "74404d5708f3dd793c58f482374b70da62c9420e1ff84b2430efbeb9347919c1",
+            "bytes": 148484,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed1/record.json",
+            "sha256": "014930407a3ace7b08c49b96e2c68dee4e7205b922cec19de4d407eafb824423",
+            "bytes": 29902,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed1/done",
+            "sha256": "131e881597a9217e97ca701d61cf826c78393c0bc58ed04f8341a81fb5b70418",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed1/pred_best.npz",
+            "sha256": "21d874dcc60f93a50c8166c9084806f51c503a6171acbc6a90a0e1e15d03811f",
+            "bytes": 189024,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed2/record.json",
+            "sha256": "997bd55150f72a7ef690e72a1e66e4ac08506792afb7fdf9ee7cd90d2671a0fd",
+            "bytes": 29955,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed2/done",
+            "sha256": "37558273c68245638d5b5e3fee61a88e103ce23b7d5650ad9532909b7a730407",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed2/pred_best.npz",
+            "sha256": "d14bb14591cc619825f380bb78545f61e0c7ea11ae715062ce89b67a76fa8aee",
+            "bytes": 144164,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed3/record.json",
+            "sha256": "6877431b733d74800e50643e105042c63a04266f59cb72631141645115bb0784",
+            "bytes": 29900,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed3/done",
+            "sha256": "bf7a0806fbd0668ea8fefb96b8d937de43ce68e767401e8d423bbb9cf3525161",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed3/pred_best.npz",
+            "sha256": "964c9d95b925f3a77ac4620bab6032b526da99faf531c014616de41440dd05a8",
+            "bytes": 145190,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed4/record.json",
+            "sha256": "653bb20c1d2934892ffd304e958fce8679e771af4143d8e066d0e127b4d3e1f2",
+            "bytes": 29939,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed4/done",
+            "sha256": "2e61a395c9da90eb46910b2a3afe8f4297cab886d6ef9188187c0d113bc94cd7",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GIN/seed4/pred_best.npz",
+            "sha256": "09f4d861ac17629219f909e9cda4d2e49dfcc5fb9289e67dfcff7c1be8d1466a",
+            "bytes": 172600,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed0/record.json",
+            "sha256": "b673de1cadbd27409a63a6d1e4b7d6b0f193f5cdf6f7c24ae30b185178ebac11",
+            "bytes": 30218,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed0/done",
+            "sha256": "c78ccc9888dbda1b0919097651974d1f8e9612bb187cf08f0e9241b3ef9824f4",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed0/pred_best.npz",
+            "sha256": "d67f46124a894f6a18fa3363d16fc1ef9327c018d91c47079239d58328bed778",
+            "bytes": 221839,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed1/record.json",
+            "sha256": "f8a9d5bf018aa2668fa7c62b6e16a4f15f92edf97df6e05ab668cfa49ab0556f",
+            "bytes": 30232,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed1/done",
+            "sha256": "58f63c86c153c85d0e0923ab795340933e1d5fdd60d5f30a00eeeb2249b2a07b",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed1/pred_best.npz",
+            "sha256": "c0993f25baf85d0a608bd3637dc3361f793aff16e61580d20be7e5b81d8d589d",
+            "bytes": 232410,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed2/record.json",
+            "sha256": "a859f7f73df8f16ed392d721effda8204344d83ffa72eb4a5fb9094b1a2d5f9a",
+            "bytes": 30242,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed2/done",
+            "sha256": "b1c225c6ec60c8225d0a6d0ae2c104c541d444a9d38e6df7cb29956bca2b4ac5",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed2/pred_best.npz",
+            "sha256": "b20eb1ae5b7d875210e27c6f2bba92f7da2faf87da5f98b5bc20d648c3f0d321",
+            "bytes": 216682,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed3/record.json",
+            "sha256": "78b8c805a9221107d2ae304835cefba671ae55b7b7830b475306e3bc2939387a",
+            "bytes": 30235,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed3/done",
+            "sha256": "78b9244ff13ae11d6e3e3187a592c348b8a29f503c848368c7790aa5ac954633",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed3/pred_best.npz",
+            "sha256": "8f525e6cbfd65bacff8722d3d4c2d2624c56c9354ae928a0b1e7e25109fe36ab",
+            "bytes": 217107,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed4/record.json",
+            "sha256": "dc65a25987a6bd401976feca32969874611e18816cbe0f02b5df733a915c428c",
+            "bytes": 30262,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed4/done",
+            "sha256": "fbf3267472714358d7f546d1ff88d9e3c39d6ce5847aea0074a722568d44c6fb",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/GraphSAGE/seed4/pred_best.npz",
+            "sha256": "f35d3b1b4c2996bfb98eeace6e8509feeca70829e6485032c5ce4220700c0d0b",
+            "bytes": 238946,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed0/record.json",
+            "sha256": "ef02c8bb8c0a44ddb0ececc52ede628c20f412d4b085a1bf3b4e149d1d462740",
+            "bytes": 30179,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed0/done",
+            "sha256": "d4ee3124791c9d0e33a4f4ac0f441a011c3ec57986d69ae33e7ccaad20758d60",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed0/pred_best.npz",
+            "sha256": "ea6a578979362112a3ed03aa32dd10279ec9385b6a47b888040123337abaa85a",
+            "bytes": 239319,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed1/record.json",
+            "sha256": "754c3d7572aa1000b7e2cfc0a682a4d41cf6e26941c148216b5ccfcc4996fe6c",
+            "bytes": 30214,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed1/done",
+            "sha256": "3980f5b603cde59b243b863c451c3d450a35e287e306a43f088eb45936f97b1d",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed1/pred_best.npz",
+            "sha256": "fe75f647e48f73ffbe585f8f79bc6034f5a30b81383ad8585c24eeac7c79f43d",
+            "bytes": 239879,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed2/record.json",
+            "sha256": "5c700ae2519da4e945c3aee4f3c57ca8d1f523de3983fe11fe1e62c04098a68d",
+            "bytes": 30170,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed2/done",
+            "sha256": "d5bb47b87d788966c715ea45e6c9ea4c62d833d55de5854b8a67024645ab163a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed2/pred_best.npz",
+            "sha256": "0ded6bd4da96e5846a305ba31e1149ebec31c6cfb106079e5dcc7a9e0586c52a",
+            "bytes": 250707,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed3/record.json",
+            "sha256": "a1c35c223eb8a5fac68cd21776412e60aa90d036335c066b002408c5d5b67e3c",
+            "bytes": 30169,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed3/done",
+            "sha256": "5bbe4e73eb7955dab75320e6dac3b4fa1ff86f48948144cdffde3c137e0d1a3a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed3/pred_best.npz",
+            "sha256": "ce7aaeaf84d13fbbef9fa449987229538d3a03736a508bbf4ae7b964f580ac04",
+            "bytes": 235204,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed4/record.json",
+            "sha256": "065b1b7370442976d56dbef761abdf109d2a14dae7bbecaa8ad7f863cc8d1c53",
+            "bytes": 30180,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed4/done",
+            "sha256": "f23554ee841bc9604b01266794b32dd77af8acf322b9b80c120406bd11506024",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tfinance/MLP/seed4/pred_best.npz",
+            "sha256": "c37fa3cf597250cb81b7155156005c5ae976ffa5d919c533559b2154cb3f95b2",
+            "bytes": 246289,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed0/record.json",
+            "sha256": "c063e208fc21e0575d5ad1dc591f99b785f0cc2c91cf8a8d83a9118d9b5dcc6c",
+            "bytes": 30935,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed0/done",
+            "sha256": "a4c65f05dce7b68760af5ebb62e3a068e31dc304ba660752d20231beca589cb3",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed0/pred_best.npz",
+            "sha256": "27dbf2cf6afc4f6703cca7a189df8b949ef5398976da565173955029a1462808",
+            "bytes": 43981013,
+            "collected": false
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed1/record.json",
+            "sha256": "aec6f773aeade7c9976b62aad17951f65fcb343d23d34183248f44f6ceff8973",
+            "bytes": 30922,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed1/done",
+            "sha256": "425294e14529411c2c799e5717ea903050b58b399ec478d9968fe9d4d490f457",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed1/pred_best.npz",
+            "sha256": "4e4b118335b073afc16592fbf28c15f3efce150e13dbc8c89503132ffdd58121",
+            "bytes": 43870207,
+            "collected": false
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed2/record.json",
+            "sha256": "2df1c018d0734ddc4dd89328dfab5fe77603b9f2816ad343fa9d678bf494928f",
+            "bytes": 30916,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed2/done",
+            "sha256": "a7e0ca8932e5759aeac1f05d4da3bdcd1e5e0be56db44aef7f5d2055aa1b5cb4",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed2/pred_best.npz",
+            "sha256": "50ece4de8b6900cc131109e635c41da7a98995c91737ab3b96b669545f3d4c4a",
+            "bytes": 43930390,
+            "collected": false
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed3/record.json",
+            "sha256": "23d2c9c1387a8e282ae4e8dc5ed5fe13a1c01530b3c5d88da49869d214800a8d",
+            "bytes": 30922,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed3/done",
+            "sha256": "d44800fbb5093ac6656e350f50e7c08f3458d2633eebabaf71641640ffdff61d",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed3/pred_best.npz",
+            "sha256": "b0101f5b51ef620bbc61cd8612a00898e6db1dda28fe1b1025850e41f37a60d7",
+            "bytes": 43872630,
+            "collected": false
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed4/record.json",
+            "sha256": "5a8d1a3711767c4e3f123c9f27881fbdbad6ecfa84fddad4eccefd12e721931e",
+            "bytes": 30919,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed4/done",
+            "sha256": "d7dd7485e5680069977290ca741ca6125f1a11cf89740871f3576c06d8b68a68",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/ConsisGAD(GNN)/seed4/pred_best.npz",
+            "sha256": "099ea820ea39ff307f11dc996ee39acfb53c21ce5f58db90660feb6ecda0ea07",
+            "bytes": 43839976,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GAT/seed0/record.json",
+            "sha256": "44c6559f0180ae852d288efa9c5198beed130173acdda7bbcb421097aeb10399",
+            "bytes": 30218,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed0/done",
+            "sha256": "a3d3a934505cb89b19dfbe6201dbc021f24f69dab90e7f3ce16e71ae16afa93d",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed0/pred_best.npz",
+            "sha256": "17a2a58abeaf11eea875c121e5e6ffc13a16bc1778620fd49f68865985813e7c",
+            "bytes": 25399086,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GAT/seed1/record.json",
+            "sha256": "7c265db80ccf7fa3fcaba66825a40a4dcb3bd61137fdd420814c820b31b7286a",
+            "bytes": 29905,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed1/done",
+            "sha256": "d6676fd87a6e723dbf3cf6db8d58d7e34ce8fd48e34a1af7680c6a1b20dc30b1",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed1/pred_best.npz",
+            "sha256": "a5ca1f1ca1007121925a1943e85b558dd461538d5d9842f42a365a5bdfaa2ab0",
+            "bytes": 25649136,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GAT/seed2/record.json",
+            "sha256": "40ba1d49156bee9dfa99647390db8b38763ba1c833dfe8b9eec5239276d2ad00",
+            "bytes": 29892,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed2/done",
+            "sha256": "1029831d1c313ced365efd8a01a92221fce41c6339d9459ebad1f3decbbf2015",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed2/pred_best.npz",
+            "sha256": "88a56f06c000e40cb818cd25a0817da5a37b88f4bf37974ea2b360a7d86f08e2",
+            "bytes": 24868272,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GAT/seed3/record.json",
+            "sha256": "ddea523f43f0557fea424638f3dcd89fbd28c6902db64e8f9bcb33b7d94dc410",
+            "bytes": 30139,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed3/done",
+            "sha256": "20489e761e1e1355f205f683d33add284a72caec49e81aa949f71cdeaf8d7636",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed3/pred_best.npz",
+            "sha256": "0beca21f5df7cd5809a86e835fab5c8ba1be9f68fa9ff4bf7d3cf8e7d084ab16",
+            "bytes": 37163929,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GAT/seed4/record.json",
+            "sha256": "150aa50b4bfb184124e945a7c9547c077cca84c62c9ad4ac0b1ab4d3531d60c8",
+            "bytes": 29889,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed4/done",
+            "sha256": "b51b43f9d775f574d103d891012c72e88299069ee4617520c70a3603f08ebc19",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GAT/seed4/pred_best.npz",
+            "sha256": "0a32ce31c99018d696baa92f1c50fe82336cc8c011d3321b068143dc2aa9c3d2",
+            "bytes": 28439473,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GATv2/seed0/record.json",
+            "sha256": "418659ab84295b9aaee3bcbd25610f2c64ee352cccb8630d4882512d473dd1cb",
+            "bytes": 30021,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed0/done",
+            "sha256": "aff9c6a9627e2b3b000ca46134e26072965dd4b72bacb8043f97463d99d78772",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed0/pred_best.npz",
+            "sha256": "d3d0217a431e56e6e316a901ad222f0c574ef3efd320017dce5f87bad941a944",
+            "bytes": 25425846,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GATv2/seed1/record.json",
+            "sha256": "a59c709068544563953071e0c74057de5e55e0c92896d3e58bcf7cb1959540e8",
+            "bytes": 30332,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed1/done",
+            "sha256": "0a5a307a090f3dd85997808c43ea036927f00dc02fee2b94d8a0f739194f5974",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed1/pred_best.npz",
+            "sha256": "0069da0f8c8382fa1d502ce15fb440a117269c35b2601914fedb1b3914b13494",
+            "bytes": 26073392,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GATv2/seed2/record.json",
+            "sha256": "002bb80300c97f3a2b42a6d3100133737da9acc37adfd96209d585b8e585f6df",
+            "bytes": 30279,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed2/done",
+            "sha256": "0a4388b4205192c1d41a520e9f28d6748358e6bc1885dea17597dba692925ca6",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed2/pred_best.npz",
+            "sha256": "ddfde7e17de1feb695f49f41915e15b0b3d210aefa298aeed69289bb5cec2735",
+            "bytes": 28960974,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GATv2/seed3/record.json",
+            "sha256": "1f351f3b03a2559328c73d5a35e282484771519c8a7acbf179d53608edb04926",
+            "bytes": 30090,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed3/done",
+            "sha256": "ac0a01c006cc18988bea87612546efbffd249a7ab358800bfb17070dcf006bda",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed3/pred_best.npz",
+            "sha256": "a970ba55c8e05d231bc3f260a1f1bc5622fa8821ed0c0c60e5fb1e301c463f84",
+            "bytes": 25112852,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GATv2/seed4/record.json",
+            "sha256": "2eb5557efbf3a300efdcae25dcca75aa94f1e062d235c54223b5527af1066a67",
+            "bytes": 30167,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed4/done",
+            "sha256": "774edda49518f6bdc2087edad73165ea85c73c5c29573f579424147da833eee9",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GATv2/seed4/pred_best.npz",
+            "sha256": "26d06ac656e52356e19f1ea88032f74aae05abf84566bd23e6fd376e94486c34",
+            "bytes": 41582835,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GCN/seed0/record.json",
+            "sha256": "590391b977fbc4a1b2f7bf55316509d8a4209a56b36ec932a4574eeb1c4e95da",
+            "bytes": 29991,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed0/done",
+            "sha256": "bca1ed9ff75b11c4692810f532dccd6877f6a4e87a56d448c496a8dd8812c019",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed0/pred_best.npz",
+            "sha256": "4c248c9bd25907e1847ae0b295f4c75a637137762a2eba7e5aa3b75eaa7f8f1b",
+            "bytes": 38455887,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GCN/seed1/record.json",
+            "sha256": "6a4606a35db9852fe9adf1a3c862e3e060eb48249a6fa51ee9e17d15f6928a82",
+            "bytes": 29979,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed1/done",
+            "sha256": "df476391d7b982b21dfafc9bc020892d04279000791641ade6ea0e97d83017ac",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed1/pred_best.npz",
+            "sha256": "b8e374e4d90fc570ee9cf94f72db56b1eb91b9b34b2e8cf9421397d8ae4f5c44",
+            "bytes": 36121057,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GCN/seed2/record.json",
+            "sha256": "dc952b1ff5f75e04685ff401c63d05fa0a015bad16ba66ff1e2d07ed1688e352",
+            "bytes": 30123,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed2/done",
+            "sha256": "269793a2da017f1cc68a9260294dd2a6ead3024f29e1bc9415ee9dcfdc248a2d",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed2/pred_best.npz",
+            "sha256": "831ac8743791db30ee75775e0efc16ee3108f5661838dab903e4ac1da6cef311",
+            "bytes": 35050907,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GCN/seed3/record.json",
+            "sha256": "2fcac41c794fb2cf1b61f0b14ff095d5e279e6b1f7bb25e1b9f31a0f47221d32",
+            "bytes": 29984,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed3/done",
+            "sha256": "e805bf116cdc68253f61b1f79a38cddea51481fcb719b57ad9fca79598612bfd",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed3/pred_best.npz",
+            "sha256": "f9601651c3a63b68cfb27cc457ee7a1b8327e6dec08e160630582999cb3d9d78",
+            "bytes": 36930587,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GCN/seed4/record.json",
+            "sha256": "7d2dd6d89fa232d951c39caafafa19820627677daec2ee0ab179c5ff0fb84d2d",
+            "bytes": 29988,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed4/done",
+            "sha256": "f32c6f123c0a0af8aa286569d728950010b25c0ef575bf6a986fb1b38fda2946",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GCN/seed4/pred_best.npz",
+            "sha256": "8bc755ad4212c7b0c248ef4c1af2c14663bf50ebc15147fbd72ea0ff1dd52788",
+            "bytes": 30765699,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GIN/seed0/record.json",
+            "sha256": "ef219382ec8c17925fe35a96036a3f2ba464ad20fa0386edb38293b0e20dccd3",
+            "bytes": 29993,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed0/done",
+            "sha256": "989b8d221bf6fb688c08e5725098b4c0068d2dad6f3877b63c7e46064b0d5300",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed0/pred_best.npz",
+            "sha256": "76f536a5577b47e66941bf3940cf40dcbf44fcf0aa1993ff3091f925f3629705",
+            "bytes": 28628721,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GIN/seed1/record.json",
+            "sha256": "1aa714bb9a7d2a3a5234304365c6c1bbbb984d9e9f0b3446f5a2458b12531c04",
+            "bytes": 29928,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed1/done",
+            "sha256": "145ba0322440454fe6dd8e223a248c2f4891714cb57b57b454da0844359f7a0a",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed1/pred_best.npz",
+            "sha256": "ab6bcc7b693456456cb3827624fdcc82c2c33b75b8fe636f7d6c80136891ffd7",
+            "bytes": 29798524,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GIN/seed2/record.json",
+            "sha256": "7487cbb95ce10cc67c62f906d0855d4b992a42548f69785d5a2a0321bb257d88",
+            "bytes": 30064,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed2/done",
+            "sha256": "ba5909efe1e40b5a2951db69601a15aa598982933ff9529900a2a906f8c4b4ba",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed2/pred_best.npz",
+            "sha256": "7952e408842a557d78bd3d31d9865c2f8f4687914829363958fa04ce698e2512",
+            "bytes": 27044553,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GIN/seed3/record.json",
+            "sha256": "5766a6e00138503fe0ef6f681091d527b0d5e5963c9d448c05c83086d0034947",
+            "bytes": 30013,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed3/done",
+            "sha256": "17b1dbe549f8fc2e5547f255633fdd0bfa33819bca612b7dfbcda96b5adbb0f9",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed3/pred_best.npz",
+            "sha256": "abbed8aa73f108243944a33238fe8d77ea662636f6095d353b55098177312a5d",
+            "bytes": 28800656,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GIN/seed4/record.json",
+            "sha256": "9c3c58c3fb5cc2e2e94c3910d67782748dbc1d3e02e4692c3462e0d8899d052c",
+            "bytes": 30071,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed4/done",
+            "sha256": "87f8d06315afcefc5227ef571f3762b9e25763c6a9ea8245a4b429a6e1304b24",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GIN/seed4/pred_best.npz",
+            "sha256": "0f57c2d7e55733377c6959ae25266880a3f56b326216cc0371a7465a8685c78f",
+            "bytes": 29346207,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed0/record.json",
+            "sha256": "a9aec04cbce2272c00c2e31c18e20854e3ebf5894121d6bfcf85dc0ea7748284",
+            "bytes": 30195,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed0/done",
+            "sha256": "5a77e9a7d90c8147715237314a9acac6b78f932abe89e3ee564c7e1946e8fbe2",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed0/pred_best.npz",
+            "sha256": "d9329f2fd1a0ad77a24aa84ba17914091ff3d327f515ad4c404b9a6754370ecd",
+            "bytes": 35039022,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed1/record.json",
+            "sha256": "40785f5253f33dbfc5667cd8a525a54a8f5cc8f9ea7bcef6ab20faeeaf0f207e",
+            "bytes": 30176,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed1/done",
+            "sha256": "ca10db330fe281ab1650c7c86cf1a397167de76b3dc8eb16859ea690036df764",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed1/pred_best.npz",
+            "sha256": "4e1ff03b249eabf71bf9c67e6943ac5305d1a4a815c33261d612bdca1abe3774",
+            "bytes": 35592789,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed2/record.json",
+            "sha256": "b343eb912e5fdd1d9b5345db001caa37c6052dcb1bdd260d8d63a3adfde91446",
+            "bytes": 30187,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed2/done",
+            "sha256": "e7d3e42b19938162c7e1c91dc60f3a0b1aa604e4836d1f1d8c7942012c22ba77",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed2/pred_best.npz",
+            "sha256": "37ea603136a965905d1446facdfcc8e3e3d07c95e6f5a7ffd39e7f9079a3a7f9",
+            "bytes": 34052494,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed3/record.json",
+            "sha256": "5901e7ccd35d771b27f3e335b659bb962767a5b0636e3e55f41598fb9f2c837d",
+            "bytes": 30200,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed3/done",
+            "sha256": "7d978763807c3d0dbe00ca76420db6f90b6d3a8b7b129d84d726d2396e3b0c13",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed3/pred_best.npz",
+            "sha256": "d72e128158a28004b94b099263925f826560c5594dbba3a091852f3d40a76e74",
+            "bytes": 33480811,
+            "collected": false
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed4/record.json",
+            "sha256": "28a6c59fc50e6d5fb50a9bda500f8a540ba773ea4d017e058cf003dcc4b23b7a",
+            "bytes": 30197,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed4/done",
+            "sha256": "c35accb27408d772096e4643678f681f11a40abfeeceb7c61e6fe121dfa762e5",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/GraphSAGE/seed4/pred_best.npz",
+            "sha256": "d656fe9fe251b6f9d3b5a6bdee925a147bac27ee804a90ca78fffe3a62f22ee5",
+            "bytes": 35059424,
+            "collected": false
+          },
+          {
+            "path": "tsocial/MLP/seed0/record.json",
+            "sha256": "9754755130734aeeb8c00b7dcf8cc2ca32104c7b0ff7ff262215144a2ac56ba7",
+            "bytes": 29995,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed0/done",
+            "sha256": "dfd773a0b2df0ea851f75e7b91c252c4ef7b38b912780b1ec0f798dc47fad0eb",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed0/pred_best.npz",
+            "sha256": "bde7988b8aec1032d8d9fc1d5b3af7f838628c23cc46039bdc2488a5422ba364",
+            "bytes": 42285043,
+            "collected": false
+          },
+          {
+            "path": "tsocial/MLP/seed1/record.json",
+            "sha256": "ca8da890606cbd4d5e2882862f2e89435d2079034bd713e49eb07e55e36bdc39",
+            "bytes": 29978,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed1/done",
+            "sha256": "10d094a3d8906e70d4592606e6e31f43142507562ac2799c2fd649b94adddfe2",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed1/pred_best.npz",
+            "sha256": "0d4b8343f1ded3d48ce2184fb9a59d5ad5ebac8aa131efa3ad862e6309700abc",
+            "bytes": 40330950,
+            "collected": false
+          },
+          {
+            "path": "tsocial/MLP/seed2/record.json",
+            "sha256": "2d1a158e0b97651b7628696385edf7410fc16a2afa50fb33e8427291f18cedb9",
+            "bytes": 29967,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed2/done",
+            "sha256": "0dbc7f36ff13ce69ed0fac01b0b6e5f4bf6b2850ed4c5593e912d96749602ba2",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed2/pred_best.npz",
+            "sha256": "4a805a013169c56fdfb9d593618f3da92fa3106a5271a4c64078f8019959a5d9",
+            "bytes": 42720367,
+            "collected": false
+          },
+          {
+            "path": "tsocial/MLP/seed3/record.json",
+            "sha256": "a9bcbf907f15e682bd5f4861324ed0b45be63ef03c86cece593e6cc75282f0eb",
+            "bytes": 29961,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed3/done",
+            "sha256": "110ff9b7f86fe7b8fd420ebf5677c2db72b5790eadb52a828e38fde9d72241ce",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed3/pred_best.npz",
+            "sha256": "62fe9494edca0a561748d462aa51518b9a796f4feb9b69f849e05d3593931de8",
+            "bytes": 41607142,
+            "collected": false
+          },
+          {
+            "path": "tsocial/MLP/seed4/record.json",
+            "sha256": "7ef397902e19e304ada1db186fa6b1b555aa8cf3e803aa14a8e307c9e4d150cc",
+            "bytes": 29960,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed4/done",
+            "sha256": "8bd967891a17178816ef6a5cc6c1b314396453ced21245965252670f3789efce",
+            "bytes": 33,
+            "collected": true
+          },
+          {
+            "path": "tsocial/MLP/seed4/pred_best.npz",
+            "sha256": "d61a73bf69478da8e09b04121207c95b85f4d634aa142a91d14bd873d47bf634",
+            "bytes": 41345277,
+            "collected": false
+          }
+        ]
+      }
+    },
+    {
+      "path": "results/raw/runs/brace_b2_20261029T170051Z/tsocial/pred_manifest.json",
+      "content": {
+        "tsocial/seed0/pred.npz": {
+          "bytes": 1491594266,
+          "sha256": "c8798c782e38d73e426806827c16a1ee1fe37cb8a02c3f32b53b7b863d36cccf",
+          "location": "./public_gad/runs/brace_b2_20261029T170051Z/tsocial/seed0/pred.npz"
+        },
+        "tsocial/seed1/pred.npz": {
+          "bytes": 1493790170,
+          "sha256": "be8c451c58f8860f6d57ae121a848350654f43af0eb5b3fbd4c63a3c2a1f572e",
+          "location": "./public_gad/runs/brace_b2_20261029T170051Z/tsocial/seed1/pred.npz"
+        },
+        "tsocial/seed2/pred.npz": {
+          "bytes": 1493202734,
+          "sha256": "bb5ab16fd7f5d5b3667fc724364b780fdf1e917de4510654e9a0829a31f4cfcc",
+          "location": "./public_gad/runs/brace_b2_20261029T170051Z/tsocial/seed2/pred.npz"
+        },
+        "tsocial/seed3/pred.npz": {
+          "bytes": 1490664764,
+          "sha256": "fff3cb33bdc80ac0475ad8ffce0cdd9d1032bec8c7097b07b41c39dff45f9666",
+          "location": "./public_gad/runs/brace_b2_20261029T170051Z/tsocial/seed3/pred.npz"
+        },
+        "tsocial/seed4/pred.npz": {
+          "bytes": 1491485879,
+          "sha256": "108e97eef2acd97a8640835beda1984ed3a30e9819c23c4902db35cbf790bce4",
+          "location": "./public_gad/runs/brace_b2_20261029T170051Z/tsocial/seed4/pred.npz"
+        }
+      }
+    }
+  ]
+}

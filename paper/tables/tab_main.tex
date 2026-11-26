@@ -1,0 +1,39 @@
+\scriptsize
+\setlength{\tabcolsep}{2.9pt}
+\begin{tabular}{@{}lcccccccc@{}}
+\toprule
+ & \multicolumn{4}{c}{Annual dev MF1} & \multicolumn{2}{c}{2019--22 Mean} & \multicolumn{2}{c}{2023 (held out)} \\
+\cmidrule(lr){2-5}\cmidrule(lr){6-7}\cmidrule(lr){8-9}
+Method & 2019 & 2020 & 2021 & 2022 & MF1 & Acc & MF1 & Acc \\
+\midrule
+\multicolumn{9}{@{}l}{\emph{Graph models (estimated $\mathcal{G}_{t-2}\to\mathcal{G}_{t-1}$)}} \\
+TGAR~\cite{tgar} & 52.28 & 60.51 & 57.55 & 64.04 & 58.59 & 67.66 & 63.81 & 68.49 \\
+HFTCRNet~\cite{hftcrnet} & 51.47 & 60.39 & 57.11 & 64.64 & 58.40 & 63.93 & 66.78 & 68.01 \\
+GCN~\cite{kipf2017gcn} & 40.11 & 47.53 & 48.70 & 51.40 & 46.93 & 60.65 & 52.22 & 58.90 \\
+GAT~\cite{velickovic2018gat} & 44.05 & 54.75 & 53.04 & 56.21 & 52.01 & 63.77 & 57.23 & 63.29 \\
+BWGNN\textsuperscript{\textdagger}~\cite{tang2022bwgnn} & 51.78 & 60.84 & 58.20 & 66.12 & 59.23 & 66.82 & 65.90 & 68.54 \\
+GraphSAGE\textsuperscript{\textdagger}~\cite{hamilton2017graphsage} & 50.00 & 58.76 & 57.18 & 61.17 & 56.78 & 67.31 & 62.02 & 67.35 \\
+GPR-GNN\textsuperscript{\textdagger}~\cite{chien2021gprgnn} & 32.61 & 31.15 & 27.05 & 21.47 & 28.07 & 48.22 & 30.54 & 46.24 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{@{}l}{\emph{Tabular \& reference baselines (argmax)}} \\
+Persistence & 51.09 & 59.80 & 57.28 & 66.54 & 58.68 & 63.41 & 68.95 & 69.58 \\
+Support LR & 60.12 & 60.77 & 58.92 & 70.70 & 62.63 & 66.86 & 72.37 & 75.11 \\
+LightGBM, default & 36.05 & 56.95 & 61.37 & 56.62 & 52.75 & 57.66 & 53.57 & 51.78 \\
+LightGBM, tuned & 44.88 & 55.15 & 61.93 & 60.69 & 55.66 & 62.11 & 56.37 & 55.02 \\
+TabPFN v2, lag rows & 64.13 & 63.06 & 66.42 & 73.05 & 66.67 & 70.90 & 75.23 & 77.43 \\
+TabPFN v2, level rows & 63.87 & 62.84 & 65.36 & 72.58 & 66.16 & 70.53 & 75.07 & 77.34 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{@{}l}{\emph{Output-aligned single-learner controls}} \\
+LightGBM, tuned + R2 + D* & 60.30 & 63.08 & 67.56 & 74.69 & 66.41 & 71.33 & 74.07 & 77.19 \\
+TabPFN v2, lag + Stage 2 & 67.31 & 65.04 & 67.90 & 74.45 & 68.67 & 73.75 & 75.58 & 77.85 \\
+\addlinespace[1.5pt]
+\multicolumn{9}{@{}l}{\emph{Ours (Stage-1 history/multi-view + Stage-2 calibration \& F1)}} \\
+BRACE & 67.95 & 65.80 & 69.69 & 75.99 & 69.86 & 74.62 & \runnerup{76.15} & 78.36 \\
+BRACE-2.6\textsuperscript{\textdagger} & \runnerup{68.50} & \runnerup{65.92} & \best{70.64} & \runnerup{76.32} & \runnerup{70.34} & \runnerup{74.98} & \best{76.79} & \best{79.01} \\
+BRACE-LimiX\textsuperscript{\textdagger} & 68.26 & 65.86 & 70.14 & 76.01 & 70.07 & 74.78 & \runnerup{76.15} & \runnerup{78.43} \\
+BRACE-Ultra-Bank\textsuperscript{\textdaggerdbl} & \best{68.73} & \best{66.12} & \runnerup{70.62} & \best{76.34} & \best{70.45} & \best{75.02} & -- & -- \\
+\midrule
+BRACE $-$ best pub. & +3.80 & +2.74 & +3.27 & +2.94 & \multicolumn{2}{c}{+3.18 (36/36)} & \multicolumn{2}{c}{+0.89 (9/9)} \\
+BRACE $-$ Stage-2 TabPFN & +0.65 & +0.76 & +1.79 & +1.54 & \multicolumn{2}{c}{+1.18 (35/36)} & \multicolumn{2}{c}{+0.56 (9/9)} \\
+\bottomrule
+\end{tabular}
